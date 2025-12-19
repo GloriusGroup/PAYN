@@ -1,0 +1,1 @@
+from payn.RegModel.regmodel import RegModel
