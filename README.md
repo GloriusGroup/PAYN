@@ -9,8 +9,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
-[![Code Style: Google](https://img.shields.io/badge/code%20style-google-blueviolet.svg)](https://github.com/google/styleguide/blob/gh-pages/pyguide.md)
+[![Docs](https://img.shields.io/badge/docs-v1.0.0-blue.svg)](https://GloriusGroup.github.io/PAYN/)
 [![Testing](https://img.shields.io/badge/tests-passing-brightgreen.svg)](tests/)
+[![Code Style: Google](https://img.shields.io/badge/code%20style-google-blueviolet.svg)](https://github.com/google/styleguide/blob/gh-pages/pyguide.md)
 [![Preprint](https://img.shields.io/badge/ChemRxiv-Preprint-b31b1b.svg)](https://doi.org/10.26434/chemrxiv-2025-hq4rx)
 
 </div>
@@ -18,6 +19,7 @@
 <p align="center">
   <a href="#description">Description</a> •
   <a href="#key-features">Key Features</a> •
+  <a href="#documentation">Documentation</a> •
   <a href="#installation">Installation</a> •
   <a href="#quick-start">Quick Start</a> •
   <a href="#module-architecture">Architecture</a> •
@@ -48,7 +50,7 @@ Full documentation, including API references, is available online at [**https://
 
 ## Installation
 
-PAYN requires **Python 3.12**. We strongly recommend using [Poetry](https://python-poetry.org/) for strict dependency management and reproducibility.
+PAYN requires **Python 3.12**. We assume the use of [Poetry](https://python-poetry.org/) for strict dependency management and reproducibility.
 
 ### Poetry (Recommended)
 
