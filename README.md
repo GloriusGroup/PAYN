@@ -3,7 +3,7 @@
 <div align="center">
   <img src="docs/spy_logo.png" alt="PAYN Logo" width="600"/>
   <br>
-<em><b>Data augmentation for negative data of organic reactions<br>for improved machine learning yield predictions.</b></em></div>
+<em><b>Data augmentation of negative data of organic reactions<br>for improved machine learning yield predictions.</b></em></div>
 
 <div align="center">
 
@@ -35,11 +35,16 @@ PAYN leverages **Positive-Unlabeled (PU) Learning** and the **Spy Technique** to
 ## Key Features
 
 * **Spy-Based PU Learning:** Implements controlled-ratio splitting and dynamic thresholding to identify reliable negatives with high precision.
-* **Featurization:** Supports **ECFP**, our proprietary Multi-Feature Fingerprinting (**MFF**) with automated bit condensation and custom, pregenerated Features.
+* **Featurization:** Supports **ECFP**, our proprietary Multi-Feature Fingerprinting (**MFF**) with automated bit condensation and custom, pregenerated features.
 * **Reproducible Configuration:** "Config-as-Code" architecture using hierarchical YAML/JSON files and strict schema validation.
-* **Automated Optimization:** Integrated Bayesian Optimization (via **Optuna**) for both CatBoost classifiers (Spy Model) and regressors (Yield Prediction Model).
-* **Scientific Logging:** Centralized **MLflow** integration for artifact serialization, hyperparameter tracking, and reproducibility snapshots.
+* **Automated Optimization:** Integrated Bayesian Optimization (via Optuna) for both CatBoost classifiers (Spy Model) and regressors (Yield Prediction Model).
+* **Scientific Logging:** Centralized MLflow integration for artifact serialization, hyperparameter tracking, and reproducibility snapshots.
 * **HPC Ready:** Automatic detection of SLURM environments for optimized thread allocation.
+
+## Documentation
+Full documentation, including API references, is available online at [**https://GloriusGroup.github.io/PAYN/**](https://GloriusGroup.github.io/PAYN/).
+
+
 
 ## Installation
 
@@ -49,7 +54,7 @@ PAYN requires **Python 3.12**. We strongly recommend using [Poetry](https://pyth
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/FlorianBoser/PAYN.git](https://github.com/FlorianBoser/PAYN.git)
+    git clone https://github.com/GloriusGroup/PAYN.git
     cd PAYN
     ```
 
@@ -74,10 +79,10 @@ Ensure you have a `config.yaml` defined in the root directory.
 
 ```bash
 # Run with default config
-python run_spy.py
+poetry run python run_spy.py
 
 # Run with CLI overrides (e.g., changing the spy tolerance)
-python run_spy.py --spy_splitting_spy_tolerance 0.10
+poetry run python run_spy.py --spy_splitting_spy_tolerance 0.10
 ```
 
 **3. View Results:**
@@ -98,7 +103,7 @@ The repository is structured into modular components to enforce a strict separat
 | **`payn.Logging`** | Centralizes experimental tracking via MLflow, enforcing artifact serialization and parameter provenance. |
 | **`payn.DataSchema`** | Enforces runtime schema validation and mathematically verifies index disjointness to prevent data leakage. |
 | **`payn.Featurisation`** | Orchestrates SMILES-to-Fingerprint transformation, supporting ECFP, Multi-Feature Fingerprinting (MFF) and custom precalculated features. |
-| **`payn.Splitting`** | Reproducibly partitions nd cross validates data using Random, Scaffold, or Butina clustering strategies. |
+| **`payn.Splitting`** | Reproducibly partitions and cross validates data using Random, Scaffold, or Butina clustering strategies. |
 | **`payn.SpySplitting`** | Transforms fully labeled data into PU data and injects known positives ("Spies") into Unlabeled set. |
 | **`payn.AugmentationModels`** | Contains the `SpyModel` for PU classification and the engine for identifying **Reliable Negatives** via dynamic thresholding. |
 | **`payn.Optimization`** | Performs hyperparameter tuning (Bayesian TPE or Grid Search) with deterministic state handling for reproducibility. |
@@ -121,15 +126,6 @@ poetry run pytest tests/
 ```
 
 
-## Documentation
-Full documentation, including API references and developer guides, is available online.
-To serve the documentation locally: 
-
-```bash
-poetry run mkdocs serve
-```
-
-Navigate to http://127.0.0.1:8000/ in your browser.
 
 
 ## License
@@ -164,6 +160,6 @@ Preprint is available free of charge:
   journal = {ChemRxiv},
   year = {2025},
   doi = {10.26434/chemrxiv-2025-hq4rx},
-  url = {[https://doi.org/10.26434/chemrxiv-2025-hq4rx](https://doi.org/10.26434/chemrxiv-2025-hq4rx)}
+  url = {https://doi.org/10.26434/chemrxiv-2025-hq4rx}
 }
 ```
