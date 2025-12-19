@@ -6,23 +6,23 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Documentation for the Positivity Is All You Need (PAYN) project">
+        <meta name="description" content="Documentation for the Positivity Is All You Need (PAYN) framework.">
       
       
-        <meta name="author" content="Florian Boser and Jan C. Spieß from the Glorius Group, University of Münster">
+        <meta name="author" content="Florian Boser, Jan C. Spies, Frank Glorius">
       
       
-        <link rel="canonical" href="https://florianboser.github.io/PAYN/usage/config/">
+        <link rel="canonical" href="https://GloriusGroup.github.io/PAYN/usage/config/">
       
       
         <link rel="prev" href="../install/">
       
       
-        <link rel="next" href="../../developer_guide/naming_conventions/">
+        <link rel="next" href="../naming_convention/">
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.44">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.14">
     
     
       
@@ -30,7 +30,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.0253249f.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
       
       
 
@@ -61,7 +64,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="purple">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -70,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#configuration-guide" class="md-skip">
+        <a href="#configuration-reference" class="md-skip">
           Skip to content
         </a>
       
@@ -113,16 +123,44 @@
       </div>
     </div>
     
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="lime"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
     
-      <label class="md-header__button md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-      </label>
-      <div class="md-search" data-md-component="search" role="dialog">
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
@@ -154,6 +192,7 @@
     </div>
   </div>
 </div>
+      
     
     
   </nav>
@@ -202,8 +241,10 @@
       <a href="../.." class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     Home
+    
   </span>
   
 
@@ -224,6 +265,7 @@
     
     
     
+    
     <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
@@ -234,8 +276,10 @@
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
     Usage Guide
+    
   </span>
   
 
@@ -259,8 +303,10 @@
       <a href="../install/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     Installation
+    
   </span>
   
 
@@ -289,8 +335,10 @@
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
   
+  
   <span class="md-ellipsis">
     Configuration
+    
   </span>
   
 
@@ -300,8 +348,10 @@
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
+  
   <span class="md-ellipsis">
     Configuration
+    
   </span>
   
 
@@ -323,80 +373,92 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#general-settings" class="md-nav__link">
+  <a href="#1-general-settings" class="md-nav__link">
     <span class="md-ellipsis">
-      General Settings
+      1. General Settings
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#dataset-settings" class="md-nav__link">
+  <a href="#2-dataset-settings" class="md-nav__link">
     <span class="md-ellipsis">
-      Dataset Settings
+      2. Dataset Settings
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#featurisation-settings" class="md-nav__link">
+  <a href="#3-featurisation" class="md-nav__link">
     <span class="md-ellipsis">
-      Featurisation Settings
+      3. Featurisation
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#splitting-settings" class="md-nav__link">
+  <a href="#4-meta-columns-internal" class="md-nav__link">
     <span class="md-ellipsis">
-      Splitting Settings
+      4. Meta Columns (Internal)
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#spy-splitting-settings" class="md-nav__link">
+  <a href="#5-splitting-strategy-outer" class="md-nav__link">
     <span class="md-ellipsis">
-      Spy Splitting Settings
+      5. Splitting Strategy (Outer)
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#model-settings" class="md-nav__link">
+  <a href="#6-spy-splitting-inner" class="md-nav__link">
     <span class="md-ellipsis">
-      Model Settings
+      6. Spy Splitting (Inner)
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#summary" class="md-nav__link">
+  <a href="#7-spy-model-configuration" class="md-nav__link">
     <span class="md-ellipsis">
-      Summary
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Summary">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#tips-for-using-configyaml" class="md-nav__link">
-    <span class="md-ellipsis">
-      Tips for Using config.yaml
+      7. Spy Model Configuration
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#8-regression-model-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Regression Model Configuration
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-optimization-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Optimization Settings
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-catboost-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. CatBoost Parameters
+    </span>
+  </a>
   
 </li>
       
@@ -409,48 +471,6 @@
 
               
             
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Developer Guide
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            Developer Guide
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
               
                 
   
@@ -458,11 +478,13 @@
   
   
     <li class="md-nav__item">
-      <a href="../../developer_guide/naming_conventions/" class="md-nav__link">
+      <a href="../naming_convention/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Naming Conventions
+    Naming Convention
+    
   </span>
   
 
@@ -489,26 +511,31 @@
     
     
     
+    
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
+  
   
   <span class="md-ellipsis">
     API Reference
+    
   </span>
   
 
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             API Reference
           </label>
@@ -524,8 +551,79 @@
       <a href="../../reference/payn.configloader/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    ConfigLoader
+    Configuration
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/payn.logging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Logging
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/payn.data_loader/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Data Loader
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/payn.data_schema/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Data Schema
+    
   </span>
   
 
@@ -545,29 +643,10 @@
       <a href="../../reference/payn.featurisation/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     Featurisation
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../reference/payn.visualisation/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Visualisation
+    
   </span>
   
 
@@ -587,8 +666,10 @@
       <a href="../../reference/payn.splitting/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Data Splitting
+    Splitting Strategy
+    
   </span>
   
 
@@ -608,8 +689,148 @@
       <a href="../../reference/payn.spysplitting/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Spy Splitting
+    Spy Injection
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/payn.augmentation_models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Augmentation Models
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/payn.optimization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Optimization
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/payn.recombination/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Data Recombination
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/payn.reg_model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Regression Model
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/payn.evaluator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Evaluation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/payn.visualisation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Visualisation
+    
   </span>
   
 
@@ -633,31 +854,13 @@
   
   
     <li class="md-nav__item">
-      <a href="../../faq/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    FAQ
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../license/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     License
+    
   </span>
   
 
@@ -693,80 +896,92 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#general-settings" class="md-nav__link">
+  <a href="#1-general-settings" class="md-nav__link">
     <span class="md-ellipsis">
-      General Settings
+      1. General Settings
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#dataset-settings" class="md-nav__link">
+  <a href="#2-dataset-settings" class="md-nav__link">
     <span class="md-ellipsis">
-      Dataset Settings
+      2. Dataset Settings
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#featurisation-settings" class="md-nav__link">
+  <a href="#3-featurisation" class="md-nav__link">
     <span class="md-ellipsis">
-      Featurisation Settings
+      3. Featurisation
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#splitting-settings" class="md-nav__link">
+  <a href="#4-meta-columns-internal" class="md-nav__link">
     <span class="md-ellipsis">
-      Splitting Settings
+      4. Meta Columns (Internal)
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#spy-splitting-settings" class="md-nav__link">
+  <a href="#5-splitting-strategy-outer" class="md-nav__link">
     <span class="md-ellipsis">
-      Spy Splitting Settings
+      5. Splitting Strategy (Outer)
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#model-settings" class="md-nav__link">
+  <a href="#6-spy-splitting-inner" class="md-nav__link">
     <span class="md-ellipsis">
-      Model Settings
+      6. Spy Splitting (Inner)
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#summary" class="md-nav__link">
+  <a href="#7-spy-model-configuration" class="md-nav__link">
     <span class="md-ellipsis">
-      Summary
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Summary">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#tips-for-using-configyaml" class="md-nav__link">
-    <span class="md-ellipsis">
-      Tips for Using config.yaml
+      7. Spy Model Configuration
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#8-regression-model-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Regression Model Configuration
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-optimization-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Optimization Settings
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-catboost-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. CatBoost Parameters
+    </span>
+  </a>
   
 </li>
       
@@ -785,89 +1000,449 @@
                   
 
 
-<h1 id="configuration-guide">Configuration Guide</h1>
-<p>This guide provides detailed information about the <code>config.yaml</code> file used in the PAYN project. The configuration file allows you to specify various settings for experiment tracking, dataset paths, featurization methods, data splitting strategies, and model parameters. Below, each section of the configuration file is explained in detail.</p>
-<h2 id="general-settings">General Settings</h2>
-<pre><code class="language-yaml">general:
-  user: &quot;FBS&quot;
-  experiment_id: &quot;001_dev&quot;
-  random_seed: 42
-</code></pre>
-<ul>
-<li><strong><code>user</code></strong>: This specifies the user or team name conducting the experiment. It is used for tracking experiments in tools like MLflow.</li>
-<li><strong><code>experiment_id</code></strong>: A unique identifier for each experiment run. This helps in tracking and organizing experiments.</li>
-<li><strong><code>random_seed</code></strong>: The random seed for reproducibility. Setting a fixed value ensures that data splits and other random operations yield the same results each time.</li>
-</ul>
-<h2 id="dataset-settings">Dataset Settings</h2>
-<pre><code class="language-yaml">dataset:
-  dataset_path: &quot;C:/Users/flori/Doktorarbeit/06_PAYN/PAYN/datasets/Dreher_and_Doyle_input_data.xlsx&quot;
-  data_set_columns: ['Aryl halide', 'Ligand', 'Base', 'Additive']
-  yield_classification_threshold: 0.5
-</code></pre>
-<ul>
-<li><strong><code>dataset_path</code></strong>: Path to the dataset file that contains input data for training and testing. In this case, it's an Excel file containing the chemical components.</li>
-<li><strong><code>data_set_columns</code></strong>: Columns to be used for data featurization. This lists specific chemical components (<code>'Aryl halide'</code>, <code>'Ligand'</code>, <code>'Base'</code>, and <code>'Additive'</code>) that are processed for building fingerprints.</li>
-<li><strong><code>yield_classification_threshold</code></strong>: Threshold to classify yield values into positive and negative classes. Any yield value greater than or equal to <code>0.5</code> (50%) is classified as positive, and below <code>0.5</code> as negative.</li>
-</ul>
-<h2 id="featurisation-settings">Featurisation Settings</h2>
-<pre><code class="language-yaml">featurisation:
-  method: &quot;ECFP&quot;
-  ECFP_bit_length: 2048
-  ECFP_radius: 2
-  condense_bits: true
-</code></pre>
-<ul>
-<li><strong><code>method</code></strong>: The featurization method used for generating molecular fingerprints. Currently, <code>"ECFP"</code> (Extended Connectivity Fingerprints) is selected, which is commonly used in cheminformatics for chemical structure representation.</li>
-<li><strong><code>ECFP_bit_length</code></strong>: The length of the ECFP fingerprint. A higher bit length (like <code>2048</code>) gives more detailed features, allowing for more precise differentiation of chemical structures.</li>
-<li><strong><code>ECFP_radius</code></strong>: The radius used for generating the ECFP fingerprint, which determines the size of the chemical neighborhood considered for each atom in the molecule.</li>
-<li><strong><code>condense_bits</code></strong>: A boolean indicating whether to condense the bits of the fingerprint by removing invariant bits (those that are always <code>0</code> or <code>1</code>). This can reduce the size of the fingerprint and improve computational efficiency.</li>
-</ul>
-<h2 id="splitting-settings">Splitting Settings</h2>
-<pre><code class="language-yaml">splitting:
-  cross_validation_folds: 5
-  test_size: 0.1
-  validation_size: 0.1
-</code></pre>
-<ul>
-<li><strong><code>cross_validation_folds</code></strong>: Number of folds for cross-validation. This determines how many times the dataset is split into training and validation sets, and each fold is used as the validation set once.</li>
-<li><strong><code>test_size</code></strong>: Proportion of the entire dataset reserved for testing. Here, <code>0.1</code> means that 10% of the data will be used as a test set.</li>
-<li><strong><code>validation_size</code></strong>: Proportion of the training set reserved for validation within each fold. It ensures that a part of the training data is used to evaluate the model during training.</li>
-</ul>
-<h2 id="spy-splitting-settings">Spy Splitting Settings</h2>
-<pre><code class="language-yaml">spy_splitting:
-  spy_test_size: 0.1
-  spy_validation_size: 0.1
-  spy_rate: 0.2
-  spy_tolerance: 0.05
-  unlabeled_ratio: 0.2
-</code></pre>
-<ul>
-<li><strong><code>spy_test_size</code></strong>: Fraction of the spy data reserved for the test set, similar to the main data splitting.</li>
-<li><strong><code>spy_validation_size</code></strong>: Fraction of the spy data reserved for validation, applied within the spy model.</li>
-<li><strong><code>spy_rate</code></strong>: Proportion of positive samples infiltrated as spies into the unlabeled data. Spies help in estimating the properties of the unlabeled data and improve the robustness of the positive-unlabeled learning approach.</li>
-<li><strong><code>spy_tolerance</code></strong>: Tolerance level for spies. This parameter helps control how similar the spy samples must be to the positive samples.</li>
-<li><strong><code>unlabeled_ratio</code></strong>: The fraction of positive and negative data to assign as unlabeled. Unlabeled data is important in the positive-unlabeled learning approach.</li>
-</ul>
-<h2 id="model-settings">Model Settings</h2>
-<pre><code class="language-yaml">models:
-  bayes_iterations: 50
-  max_depth: 10
-  max_iterations: 10000
-</code></pre>
-<ul>
-<li><strong><code>bayes_iterations</code></strong>: Number of iterations for Bayesian optimization during hyperparameter tuning. Bayesian optimization is used to efficiently find the best set of hyperparameters.</li>
-<li><strong><code>max_depth</code></strong>: Maximum depth of decision trees used in models, such as Random Forests or Gradient Boosted Trees. This controls the complexity of the model, helping prevent overfitting.</li>
-<li><strong><code>max_iterations</code></strong>: Maximum number of iterations allowed during model training. This is used to limit training time, ensuring that models do not train indefinitely.</li>
-</ul>
-<h2 id="summary">Summary</h2>
-<p>The <code>config.yaml</code> file contains all the necessary parameters for configuring the PAYN project. The modularity of this file allows you to easily adjust the dataset, featurization, splitting strategy, and model parameters without needing to change the main code. This flexibility is especially important during the development phase when fine-tuning the performance of the model.</p>
-<h3 id="tips-for-using-configyaml">Tips for Using <code>config.yaml</code></h3>
-<ul>
-<li><strong>Reproducibility</strong>: Always set a fixed <code>random_seed</code> for reproducibility. This helps in achieving the same results across different runs.</li>
-<li><strong>Experiment Tracking</strong>: You can change <code>experiment_id</code> for every new experiment to track results effectively.</li>
-<li><strong>Adapt Parameters</strong>: Depending on the dataset size and chemical features, you may need to adjust the <code>ECFP_bit_length</code>, <code>spy_rate</code>, and <code>max_depth</code> parameters to achieve optimal results.</li>
-</ul>
-<p>Feel free to edit the configuration values as per your experiment needs. This documentation aims to provide a comprehensive overview of each parameter, making it easy for anyone working on the PAYN project to understand and adjust the configurations.</p>
+
+<h1 id="configuration-reference">Configuration Reference</h1>
+<p>The <code>config.yaml</code> file controls the entire lifecycle of the PAYN framework. All parameters are organized by module below.</p>
+<h2 id="1-general-settings">1. General Settings</h2>
+<p><strong>Key:</strong> <code>general</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>user</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"Maria"</code></td>
+<td style="text-align: left;">User or team name used for tagging experiments.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>experiment_id</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"001"</code></td>
+<td style="text-align: left;">Unique identifier to group related runs.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>random_seed</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: left;"><code>42</code></td>
+<td style="text-align: left;">Global random seed for reproducibility.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>verbose</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: left;"><code>200</code></td>
+<td style="text-align: left;">Logging verbosity level.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>usage_mode</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"training"</code></td>
+<td style="text-align: left;">Pipeline mode. Options: <code>"training"</code> (fully labled data) or <code>"inference"</code> (experimental!).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-dataset-settings">2. Dataset Settings</h2>
+<p><strong>Key:</strong> <code>dataset</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>file_path</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"./data.xlsx"</code></td>
+<td style="text-align: left;">Path to the input dataset (Excel or CSV).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>sheet_name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"Sheet 1"</code></td>
+<td style="text-align: left;">Name of the sheet to load (if Excel).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>input_columns</code></td>
+<td style="text-align: left;"><code>list</code></td>
+<td style="text-align: left;"><code>["Nucleophile", "Electrophile"]</code></td>
+<td style="text-align: left;">Specific feature columns to use. If empty <code>[]</code>, auto-detects all non-meta columns.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>absence_flag</code></td>
+<td style="text-align: left;"><code>list</code></td>
+<td style="text-align: left;"><code>[]</code></td>
+<td style="text-align: left;">Values in raw data to treat as missing/null (e.g., <code>["NaN"]</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>target_column</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"Output"</code></td>
+<td style="text-align: left;">Name of the yield column (target variable).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>yield_limit</code></td>
+<td style="text-align: left;"><code>float</code></td>
+<td style="text-align: left;"><code>100</code></td>
+<td style="text-align: left;">Maximum yield value (e.g., <code>100</code> for %, <code>1.0</code> for fraction).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>yield_classification_threshold</code></td>
+<td style="text-align: left;"><code>float</code></td>
+<td style="text-align: left;"><code>0.2</code></td>
+<td style="text-align: left;">Threshold to binarize yield (e.g., <code>0.2</code> = 20% cutoff for Positive class).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-featurisation">3. Featurisation</h2>
+<p><strong>Key:</strong> <code>featurisation</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>method</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"ecfp"</code></td>
+<td style="text-align: left;">Vector generation method. Options include <code>"ecfp"</code> or <code>"mff"</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ECFP_bit_length</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: left;"><code>2048</code></td>
+<td style="text-align: left;">Length of the fingerprint bit vector.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ECFP_radius</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: left;"><code>2</code></td>
+<td style="text-align: left;">Radius for Morgan fingerprints (e.g., <code>2</code> = ECFP4).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>condense_bits</code></td>
+<td style="text-align: left;"><code>bool</code></td>
+<td style="text-align: left;"><code>True</code></td>
+<td style="text-align: left;">If <code>True</code>, removes zero-variance columns to reduce sparsity.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>existing_feature_columns</code></td>
+<td style="text-align: left;"><code>list</code></td>
+<td style="text-align: left;"><code>[]</code></td>
+<td style="text-align: left;">Columns containing pre-calculated features (e.g., DFT properties).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>combined_features_column_name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"FP_combined"</code></td>
+<td style="text-align: left;">Name of the final concatenated feature vector column.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-meta-columns-internal">4. Meta Columns (Internal)</h2>
+<p><strong>Key:</strong> <code>meta_columns</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Default</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>meta_true_label_bin</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"true_bin"</code></td>
+<td style="text-align: left;">Ground truth binary label derived from yield.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>meta_data_point_role</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"true_role"</code></td>
+<td style="text-align: left;">Role in the Outer Split (train/val/test).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>meta_mod_label_bin</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"spy_inf_bin"</code></td>
+<td style="text-align: left;">Modified label after Spy infiltration ($s$).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>meta_mod_data_point_role</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"spy_inf_role"</code></td>
+<td style="text-align: left;">Role in the Inner/Spy Split (spy/unlabeled).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>meta_mod_probability_1</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"spy_inf_prob_1"</code></td>
+<td style="text-align: left;">Probability of belonging to positive class after Spy infiltration.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>meta_mod_prediction_class</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"spy_inf_pred_label"</code></td>
+<td style="text-align: left;">Predicted class label after Spy infiltration.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>meta_augmented_bin</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"augm_bin"</code></td>
+<td style="text-align: left;">Binary label after Augmentation.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>meta_augmented_role</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"augm_role"</code></td>
+<td style="text-align: left;">Role in Regression (<code>known_positive</code> or <code>aug_neg</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>meta_augmented_target</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"augm_yield"</code></td>
+<td style="text-align: left;">Target variable for regression (Reliable Negatives assigned 0).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="5-splitting-strategy-outer">5. Splitting Strategy (Outer)</h2>
+<p><strong>Key:</strong> <code>splitting</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>cross_validation_folds</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: left;"><code>5</code></td>
+<td style="text-align: left;">Number of cross-validation folds.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>test_size</code></td>
+<td style="text-align: left;"><code>float</code></td>
+<td style="text-align: left;"><code>0.1</code></td>
+<td style="text-align: left;">Fraction of data reserved for testing (ignored for Scaffold splits).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>validation_size</code></td>
+<td style="text-align: left;"><code>float</code></td>
+<td style="text-align: left;"><code>0.1</code></td>
+<td style="text-align: left;">Fraction of training data used for validation.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-spy-splitting-inner">6. Spy Splitting (Inner)</h2>
+<p><strong>Key:</strong> <code>spy_splitting</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>spy_rate</code></td>
+<td style="text-align: left;"><code>float</code></td>
+<td style="text-align: left;"><code>0.2</code></td>
+<td style="text-align: left;">Percentage of positive training data masked as "Spies".</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>spy_tolerance</code></td>
+<td style="text-align: left;"><code>float</code></td>
+<td style="text-align: left;"><code>0.05</code></td>
+<td style="text-align: left;">Probability threshold tolerance for detecting spies.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ratio_positives_to_unlabeled</code></td>
+<td style="text-align: left;"><code>float</code></td>
+<td style="text-align: left;"><code>0.5</code></td>
+<td style="text-align: left;">Target ratio of Positives to Unlabeled data.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-spy-model-configuration">7. Spy Model Configuration</h2>
+<p><strong>Key:</strong> <code>spy_model</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>eval_metric</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"MCC"</code></td>
+<td style="text-align: left;">Metric to optimize during training.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>all_metrics</code></td>
+<td style="text-align: left;"><code>list</code></td>
+<td style="text-align: left;"><code>['Accuracy', ...]</code></td>
+<td style="text-align: left;">List of metrics to log during evaluation.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>training_target_column_name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"spy_inf_bin"</code></td>
+<td style="text-align: left;">The column used as the target for training.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>validation_target_column_name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"true_bin"</code></td>
+<td style="text-align: left;">The column used as the target for validation.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>metric_manipulation</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"Recall"</code></td>
+<td style="text-align: left;">Metric to prioritize for augmented negatives (or <code>None</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>target_value</code></td>
+<td style="text-align: left;"><code>float</code></td>
+<td style="text-align: left;"><code>0.5</code></td>
+<td style="text-align: left;">Target score for the manipulated metric.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="8-regression-model-configuration">8. Regression Model Configuration</h2>
+<p><strong>Key:</strong> <code>reg_model</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>eval_metric</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"MAE"</code></td>
+<td style="text-align: left;">Metric to optimize during regression training.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>all_metrics</code></td>
+<td style="text-align: left;"><code>list</code></td>
+<td style="text-align: left;"><code>['MAE', 'R2']</code></td>
+<td style="text-align: left;">List of metrics to log.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>training_target_column_name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"augm_yield"</code></td>
+<td style="text-align: left;">The column used as the target for training.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>validation_target_column_name</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"Output"</code></td>
+<td style="text-align: left;">The column used as the target for validation.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="9-optimization-settings">9. Optimization Settings</h2>
+<p><strong>Key:</strong> <code>optimisation</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>type</code></td>
+<td style="text-align: left;"><code>str</code></td>
+<td style="text-align: left;"><code>"Bayesian"</code></td>
+<td style="text-align: left;">Optimization strategy.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>search_space</code></td>
+<td style="text-align: left;"><code>list</code></td>
+<td style="text-align: left;"><code>["depth", ...]</code></td>
+<td style="text-align: left;">List of hyperparameters to tune.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>iterations</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: left;"><code>50</code></td>
+<td style="text-align: left;">Number of optimization trials to run.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="10-catboost-parameters">10. CatBoost Parameters</h2>
+<p><strong>Key:</strong> <code>catboost</code></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parameter</th>
+<th style="text-align: left;">Type</th>
+<th style="text-align: left;">Example</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>max_depth</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: left;"><code>12</code></td>
+<td style="text-align: left;">Maximum tree depth.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>max_iterations</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: left;"><code>10000</code></td>
+<td style="text-align: left;">Maximum number of boosting rounds.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>min_learning_rate</code></td>
+<td style="text-align: left;"><code>float</code></td>
+<td style="text-align: left;"><code>0.00001</code></td>
+<td style="text-align: left;">Minimum learning rate limit.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>max_bin</code></td>
+<td style="text-align: left;"><code>int</code></td>
+<td style="text-align: left;"><code>254</code></td>
+<td style="text-align: left;">Maximum number of splits for numerical features.</td>
+</tr>
+</tbody>
+</table>
 
 
 
@@ -914,10 +1489,12 @@
     </div>
     
     
-    <script id="__config" type="application/json">{"base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.expand", "content.code.copy"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      <script src="../../assets/javascripts/bundle.13a4f30d.min.js"></script>
       
     
   </body>

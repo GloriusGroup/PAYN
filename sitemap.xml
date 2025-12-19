@@ -1,51 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://florianboser.github.io/PAYN/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/faq/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/license/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/license/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.augmentation_models/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/developer_guide/naming_conventions/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.configloader/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/reference/naming/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.data_loader/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/reference/payn.configloader/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.data_schema/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/reference/payn.featurisation/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.evaluator/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/reference/payn.splitting/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.featurisation/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/reference/payn.spysplitting/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.logging/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/reference/payn.visualisation/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.optimization/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/usage/config/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.recombination/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
     <url>
-         <loc>https://florianboser.github.io/PAYN/usage/install/</loc>
-         <lastmod>2024-11-06</lastmod>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.reg_model/</loc>
+         <lastmod>2025-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.splitting/</loc>
+         <lastmod>2025-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.spysplitting/</loc>
+         <lastmod>2025-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://GloriusGroup.github.io/PAYN/reference/payn.visualisation/</loc>
+         <lastmod>2025-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://GloriusGroup.github.io/PAYN/usage/config/</loc>
+         <lastmod>2025-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://GloriusGroup.github.io/PAYN/usage/install/</loc>
+         <lastmod>2025-12-19</lastmod>
+    </url>
+    <url>
+         <loc>https://GloriusGroup.github.io/PAYN/usage/naming_convention/</loc>
+         <lastmod>2025-12-19</lastmod>
     </url>
 </urlset>

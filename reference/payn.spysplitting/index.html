@@ -6,31 +6,34 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Documentation for the Positivity Is All You Need (PAYN) project">
+        <meta name="description" content="Documentation for the Positivity Is All You Need (PAYN) framework.">
       
       
-        <meta name="author" content="Florian Boser and Jan C. Spieß from the Glorius Group, University of Münster">
+        <meta name="author" content="Florian Boser, Jan C. Spies, Frank Glorius">
       
       
-        <link rel="canonical" href="https://florianboser.github.io/PAYN/reference/payn.spysplitting/">
+        <link rel="canonical" href="https://GloriusGroup.github.io/PAYN/reference/payn.spysplitting/">
       
       
         <link rel="prev" href="../payn.splitting/">
       
       
-        <link rel="next" href="../../faq/">
+        <link rel="next" href="../payn.augmentation_models/">
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.44">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.14">
     
     
       
-        <title>Spy Splitting - PAYN Documentation</title>
+        <title>Spy Injection - PAYN Documentation</title>
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.0253249f.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
       
       
 
@@ -61,7 +64,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="purple">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -70,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#spy-splitting-module" class="md-skip">
+        <a href="#spy-injection-and-pu-generation-paynsplittingspysplitting" class="md-skip">
           Skip to content
         </a>
       
@@ -106,23 +116,51 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Spy Splitting
+              Spy Injection
             
           </span>
         </div>
       </div>
     </div>
     
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="lime"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
     
-      <label class="md-header__button md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-      </label>
-      <div class="md-search" data-md-component="search" role="dialog">
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
@@ -154,6 +192,7 @@
     </div>
   </div>
 </div>
+      
     
     
   </nav>
@@ -202,8 +241,10 @@
       <a href="../.." class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     Home
+    
   </span>
   
 
@@ -222,18 +263,23 @@
     
     
     
+    
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
     Usage Guide
+    
   </span>
   
 
@@ -257,8 +303,10 @@
       <a href="../../usage/install/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     Installation
+    
   </span>
   
 
@@ -278,8 +326,10 @@
       <a href="../../usage/config/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     Configuration
+    
   </span>
   
 
@@ -288,48 +338,6 @@
   
 
               
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Developer Guide
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            Developer Guide
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
             
               
                 
@@ -338,11 +346,13 @@
   
   
     <li class="md-nav__item">
-      <a href="../../developer_guide/naming_conventions/" class="md-nav__link">
+      <a href="../../usage/naming_convention/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Naming Conventions
+    Naming Convention
+    
   </span>
   
 
@@ -371,26 +381,29 @@
     
     
     
+    
     <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
+  
   
   <span class="md-ellipsis">
     API Reference
+    
   </span>
   
 
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_4">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             API Reference
           </label>
@@ -406,8 +419,79 @@
       <a href="../payn.configloader/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    ConfigLoader
+    Configuration
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.logging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Logging
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.data_loader/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Data Loader
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.data_schema/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Data Schema
+    
   </span>
   
 
@@ -427,29 +511,10 @@
       <a href="../payn.featurisation/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     Featurisation
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../payn.visualisation/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Visualisation
+    
   </span>
   
 
@@ -469,8 +534,10 @@
       <a href="../payn.splitting/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Data Splitting
+    Splitting Strategy
+    
   </span>
   
 
@@ -493,14 +560,14 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
-        
-      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
   
+  
   <span class="md-ellipsis">
-    Spy Splitting
+    Spy Injection
+    
   </span>
   
 
@@ -510,8 +577,10 @@
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
+  
   <span class="md-ellipsis">
-    Spy Splitting
+    Spy Injection
+    
   </span>
   
 
@@ -523,14 +592,21 @@
   
   
   
-    
-  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#spy-injection-and-pu-generation-paynsplittingspysplitting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spy injection and PU generation (payn.Splitting.SpySplitting)
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#payn.Splitting.spysplitting.SpySplitting" class="md-nav__link">
@@ -551,9 +627,27 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#payn.Splitting.spysplitting.SpySplitting.split_data" class="md-nav__link">
+  <a href="#payn.Splitting.spysplitting.SpySplitting.from_config" class="md-nav__link">
     <span class="md-ellipsis">
-      split_data
+      from_config
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#payn.Splitting.spysplitting.SpySplitting.split_data_with_controlled_PU_ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      split_data_with_controlled_PU_ratio
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#payn.Splitting.spysplitting.SpySplitting.split_data_with_original_PU_ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      split_data_with_original_PU_ratio
     </span>
   </a>
   
@@ -577,6 +671,144 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.augmentation_models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Augmentation Models
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.optimization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Optimization
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.recombination/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Data Recombination
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.reg_model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Regression Model
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.evaluator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Evaluation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.visualisation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Visualisation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -591,31 +823,13 @@
   
   
     <li class="md-nav__item">
-      <a href="../../faq/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    FAQ
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../license/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     License
+    
   </span>
   
 
@@ -641,14 +855,21 @@
   
   
   
-    
-  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#spy-injection-and-pu-generation-paynsplittingspysplitting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spy injection and PU generation (payn.Splitting.SpySplitting)
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#payn.Splitting.spysplitting.SpySplitting" class="md-nav__link">
@@ -669,9 +890,27 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#payn.Splitting.spysplitting.SpySplitting.split_data" class="md-nav__link">
+  <a href="#payn.Splitting.spysplitting.SpySplitting.from_config" class="md-nav__link">
     <span class="md-ellipsis">
-      split_data
+      from_config
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#payn.Splitting.spysplitting.SpySplitting.split_data_with_controlled_PU_ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      split_data_with_controlled_PU_ratio
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#payn.Splitting.spysplitting.SpySplitting.split_data_with_original_PU_ratio" class="md-nav__link">
+    <span class="md-ellipsis">
+      split_data_with_original_PU_ratio
     </span>
   </a>
   
@@ -701,7 +940,18 @@
                   
 
 
-<h1 id="spy-splitting-module">Spy Splitting Module</h1>
+
+  <h1>Spy Injection</h1>
+
+<h2 id="spy-injection-and-pu-generation-paynsplittingspysplitting">Spy injection and PU generation (<code>payn.Splitting.SpySplitting</code>)</h2>
+<p>Transforms the standard fully labeled dataset (Positive/Negative) into a Positive-Unlabeled (PU) format suitable for the Spy technique. It simulates a scenario where only a subset of positives are known, and the rest are hidden within a pool of unlabeled data.</p>
+<p>Two different PU partitioning strategies are implemented:</p>
+<ul>
+<li><strong>Controlled Ratio</strong> (<code>split_data_with_controlled_PU_ratio</code>): Enforces a strict ratio between known positives and the unlabeled pool by partitioning the dataset and discarding excess negatives. This allows for controlled experimentation on the impact of class imbalance. This partitioning is the default within this work.</li>
+<li><strong>Original Ratio</strong> (<code>split_data_with_original_PU_ratio</code>): Preserves all negative data and mixes in a calculated subset of positives to achieve a target "unlabeled positive concentration".</li>
+<li><strong>Spy Infiltration:</strong> A user-defined fraction (<code>spy_rate</code>, typically 15-20%) of the known positive training set is randomly sampled (deterministically via <code>random_state</code>) and moved into the Unlabeled set.</li>
+</ul>
+<p>These "Spies" have their labels changed to 0 (Negative, <code>s = 0</code>) within the model training context but retain their metadata role as unlabeled spy (<code>y = 1</code>). They serve as anchors: since the model should have classified them as positive, their predicted probability distribution helps identify other hidden positives and therefore the calculation of a new threshold.</p>
 
 
 <div class="doc doc-object doc-class">
@@ -712,6 +962,20 @@
     <div class="doc doc-contents first">
 
 
+        <p>Class for splitting data for Spy model training (PU Learning).</p>
+
+
+<details class="naming-convention" open>
+  <summary>Naming Convention</summary>
+  <ul>
+<li>true_ : Unmodified data, known positive/negative data from ground truth.</li>
+<li>spy_inf_ : Spy_positive data infused into (training) data.</li>
+<li>augmen_ : Augmented negatives identified by the spy model.</li>
+</ul>
+</details>        <p>This class splits the input dataset into a training set (true positives) and an unlabeled set
+(combining a fraction of positives with negatives). Then, a subset of positives is designated as spies
+and infiltrated into the unlabeled set.</p>
+
 
 
 
@@ -719,10 +983,7 @@
 
               <details class="quote">
                 <summary>Source code in <code>payn\Splitting\spysplitting.py</code></summary>
-                <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">  6</span>
-<span class="normal">  7</span>
-<span class="normal">  8</span>
-<span class="normal">  9</span>
+                <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">  9</span>
 <span class="normal"> 10</span>
 <span class="normal"> 11</span>
 <span class="normal"> 12</span>
@@ -814,102 +1075,463 @@
 <span class="normal"> 98</span>
 <span class="normal"> 99</span>
 <span class="normal">100</span>
-<span class="normal">101</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">class</span> <span class="nc">SpySplitting</span><span class="p">:</span>
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">positive_label</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span><span class="p">,</span> <span class="n">test_size</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span> <span class="n">val_size</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
-                 <span class="n">unlabeled_ratio</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.2</span><span class="p">,</span> <span class="n">spy_rate</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.2</span><span class="p">,</span> <span class="n">random_state</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">42</span><span class="p">):</span>
+<span class="normal">101</span>
+<span class="normal">102</span>
+<span class="normal">103</span>
+<span class="normal">104</span>
+<span class="normal">105</span>
+<span class="normal">106</span>
+<span class="normal">107</span>
+<span class="normal">108</span>
+<span class="normal">109</span>
+<span class="normal">110</span>
+<span class="normal">111</span>
+<span class="normal">112</span>
+<span class="normal">113</span>
+<span class="normal">114</span>
+<span class="normal">115</span>
+<span class="normal">116</span>
+<span class="normal">117</span>
+<span class="normal">118</span>
+<span class="normal">119</span>
+<span class="normal">120</span>
+<span class="normal">121</span>
+<span class="normal">122</span>
+<span class="normal">123</span>
+<span class="normal">124</span>
+<span class="normal">125</span>
+<span class="normal">126</span>
+<span class="normal">127</span>
+<span class="normal">128</span>
+<span class="normal">129</span>
+<span class="normal">130</span>
+<span class="normal">131</span>
+<span class="normal">132</span>
+<span class="normal">133</span>
+<span class="normal">134</span>
+<span class="normal">135</span>
+<span class="normal">136</span>
+<span class="normal">137</span>
+<span class="normal">138</span>
+<span class="normal">139</span>
+<span class="normal">140</span>
+<span class="normal">141</span>
+<span class="normal">142</span>
+<span class="normal">143</span>
+<span class="normal">144</span>
+<span class="normal">145</span>
+<span class="normal">146</span>
+<span class="normal">147</span>
+<span class="normal">148</span>
+<span class="normal">149</span>
+<span class="normal">150</span>
+<span class="normal">151</span>
+<span class="normal">152</span>
+<span class="normal">153</span>
+<span class="normal">154</span>
+<span class="normal">155</span>
+<span class="normal">156</span>
+<span class="normal">157</span>
+<span class="normal">158</span>
+<span class="normal">159</span>
+<span class="normal">160</span>
+<span class="normal">161</span>
+<span class="normal">162</span>
+<span class="normal">163</span>
+<span class="normal">164</span>
+<span class="normal">165</span>
+<span class="normal">166</span>
+<span class="normal">167</span>
+<span class="normal">168</span>
+<span class="normal">169</span>
+<span class="normal">170</span>
+<span class="normal">171</span>
+<span class="normal">172</span>
+<span class="normal">173</span>
+<span class="normal">174</span>
+<span class="normal">175</span>
+<span class="normal">176</span>
+<span class="normal">177</span>
+<span class="normal">178</span>
+<span class="normal">179</span>
+<span class="normal">180</span>
+<span class="normal">181</span>
+<span class="normal">182</span>
+<span class="normal">183</span>
+<span class="normal">184</span>
+<span class="normal">185</span>
+<span class="normal">186</span>
+<span class="normal">187</span>
+<span class="normal">188</span>
+<span class="normal">189</span>
+<span class="normal">190</span>
+<span class="normal">191</span>
+<span class="normal">192</span>
+<span class="normal">193</span>
+<span class="normal">194</span>
+<span class="normal">195</span>
+<span class="normal">196</span>
+<span class="normal">197</span>
+<span class="normal">198</span>
+<span class="normal">199</span>
+<span class="normal">200</span>
+<span class="normal">201</span>
+<span class="normal">202</span>
+<span class="normal">203</span>
+<span class="normal">204</span>
+<span class="normal">205</span>
+<span class="normal">206</span>
+<span class="normal">207</span>
+<span class="normal">208</span>
+<span class="normal">209</span>
+<span class="normal">210</span>
+<span class="normal">211</span>
+<span class="normal">212</span>
+<span class="normal">213</span>
+<span class="normal">214</span>
+<span class="normal">215</span>
+<span class="normal">216</span>
+<span class="normal">217</span>
+<span class="normal">218</span>
+<span class="normal">219</span>
+<span class="normal">220</span>
+<span class="normal">221</span>
+<span class="normal">222</span>
+<span class="normal">223</span>
+<span class="normal">224</span>
+<span class="normal">225</span>
+<span class="normal">226</span>
+<span class="normal">227</span>
+<span class="normal">228</span>
+<span class="normal">229</span>
+<span class="normal">230</span>
+<span class="normal">231</span>
+<span class="normal">232</span>
+<span class="normal">233</span>
+<span class="normal">234</span>
+<span class="normal">235</span>
+<span class="normal">236</span>
+<span class="normal">237</span>
+<span class="normal">238</span>
+<span class="normal">239</span>
+<span class="normal">240</span>
+<span class="normal">241</span>
+<span class="normal">242</span>
+<span class="normal">243</span>
+<span class="normal">244</span>
+<span class="normal">245</span>
+<span class="normal">246</span>
+<span class="normal">247</span>
+<span class="normal">248</span>
+<span class="normal">249</span>
+<span class="normal">250</span>
+<span class="normal">251</span>
+<span class="normal">252</span>
+<span class="normal">253</span>
+<span class="normal">254</span>
+<span class="normal">255</span>
+<span class="normal">256</span>
+<span class="normal">257</span>
+<span class="normal">258</span>
+<span class="normal">259</span>
+<span class="normal">260</span>
+<span class="normal">261</span>
+<span class="normal">262</span>
+<span class="normal">263</span>
+<span class="normal">264</span>
+<span class="normal">265</span>
+<span class="normal">266</span>
+<span class="normal">267</span>
+<span class="normal">268</span>
+<span class="normal">269</span>
+<span class="normal">270</span>
+<span class="normal">271</span>
+<span class="normal">272</span>
+<span class="normal">273</span>
+<span class="normal">274</span>
+<span class="normal">275</span>
+<span class="normal">276</span>
+<span class="normal">277</span>
+<span class="normal">278</span>
+<span class="normal">279</span>
+<span class="normal">280</span>
+<span class="normal">281</span>
+<span class="normal">282</span>
+<span class="normal">283</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">SpySplitting</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Class for splitting data for Spy model training (PU Learning).</span>
+
+<span class="sd">    Naming Convention:</span>
+<span class="sd">        - true_ : Unmodified data, known positive/negative data from ground truth.</span>
+<span class="sd">        - spy_inf_ : Spy_positive data infused into (training) data.</span>
+<span class="sd">        - augmen_ : Augmented negatives identified by the spy model.</span>
+
+<span class="sd">    This class splits the input dataset into a training set (true positives) and an unlabeled set</span>
+<span class="sd">    (combining a fraction of positives with negatives). Then, a subset of positives is designated as spies</span>
+<span class="sd">    and infiltrated into the unlabeled set.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">true_label_column</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">modified_label_column_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">modified_role_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                 <span class="n">application_mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">positive_label</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span><span class="p">,</span><span class="n">unlabeled_positives_ratio</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.2</span><span class="p">,</span><span class="n">ratio_positives_to_unlabeled</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">,</span>
+                 <span class="n">spy_rate</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.2</span><span class="p">,</span> <span class="n">random_state</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">42</span><span class="p">,</span> <span class="n">logger</span><span class="p">:</span> <span class="n">Logger</span> <span class="o">=</span> <span class="kc">None</span><span class="p">):</span>
 <span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
 <span class="sd">        Initialize the SpySplitting class.</span>
 
 <span class="sd">        Args:</span>
 <span class="sd">            data (pd.DataFrame): The input dataset.</span>
+<span class="sd">            true_label_column (str): Name of the column containing the true labels of the data.</span>
+<span class="sd">            modified_label_column_name (str): Name of the column for the modified labels of the data.</span>
+<span class="sd">            modified_role_column_name (str): Name of the column for the modified roles of the data points.</span>
+<span class="sd">            application_mode (str, optional): Application mode (e.g., &#39;training&#39;).</span>
 <span class="sd">            positive_label (int): Label for positive data points.</span>
-<span class="sd">            test_size (float): Proportion of data for test split.</span>
-<span class="sd">            val_size (float): Proportion of data for validation split.</span>
-<span class="sd">            unlabeled_ratio (float): Proportion of positive and negative data to assign as unlabeled.</span>
+<span class="sd">            unlabeled_positives_ratio (float): Proportion of positive and negative data to assign as unlabeled.</span>
+<span class="sd">            ratio_positives_to_unlabeled (float): Proportion of positive data to assign as unlabeled.</span>
 <span class="sd">            spy_rate (float): Proportion of positive samples to infiltrate as spies.</span>
 <span class="sd">            random_state (int): Seed for reproducibility.</span>
+<span class="sd">            logger (Logger, optional): Instance of Logger class for logging purposes.</span>
+
 <span class="sd">        &quot;&quot;&quot;</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span> <span class="o">=</span> <span class="n">true_label_column</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">modified_label_column_name</span> <span class="o">=</span> <span class="n">modified_label_column_name</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span> <span class="o">=</span> <span class="n">positive_label</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">test_size</span> <span class="o">=</span> <span class="n">test_size</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">val_size</span> <span class="o">=</span> <span class="n">val_size</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_ratio</span> <span class="o">=</span> <span class="n">unlabeled_ratio</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_positives_ratio</span> <span class="o">=</span> <span class="n">unlabeled_positives_ratio</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">ratio_positives_to_unlabeled</span> <span class="o">=</span> <span class="n">ratio_positives_to_unlabeled</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">spy_rate</span> <span class="o">=</span> <span class="n">spy_rate</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">random_state</span> <span class="o">=</span> <span class="n">random_state</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">logger</span> <span class="o">=</span> <span class="n">logger</span>
+        <span class="c1">#Optional Parameters for data splitting and infiltration</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">modified_role_column_name</span> <span class="o">=</span> <span class="n">modified_role_column_name</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">application_mode</span> <span class="o">=</span> <span class="n">application_mode</span>
 
-    <span class="k">def</span> <span class="nf">split_data</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="c1"># Initialize the modified label column as a copy of the true label column</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">modified_label_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span>
+
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">from_config</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">positive_label</span><span class="p">:</span><span class="nb">int</span><span class="p">,</span> <span class="n">config</span><span class="p">:</span> <span class="nb">dict</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">logger</span><span class="p">:</span> <span class="n">Logger</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">&quot;SpySplitting&quot;</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Perform initial splitting of data into known positives and negatives, unlabeled, and test sets.</span>
+<span class="sd">        Alternative constructor that creates a SpySplitting instance from a config object.</span>
+
+<span class="sd">        Args:</span>
+<span class="sd">            positive_label (int): The integer label representing the positive class.</span>
+<span class="sd">            config (dict): Configuration dictionary containing splitting parameters.</span>
+<span class="sd">            data (pd.DataFrame): The input dataset.</span>
+<span class="sd">            logger (Logger, optional): Logger instance for logging purposes.</span>
 
 <span class="sd">        Returns:</span>
-<span class="sd">            dict: Splits of data, with keys [&#39;train&#39;, &#39;validation&#39;, &#39;test&#39;, &#39;unlabeled&#39;].</span>
+<span class="sd">            SpySplitting: An instance of the SpySplitting class.</span>
 <span class="sd">        &quot;&quot;&quot;</span>
-        <span class="c1"># Separate known positives and negatives</span>
-        <span class="n">positive_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="s2">&quot;Reality_Bin&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span><span class="p">]</span>
-        <span class="n">negative_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="s2">&quot;Reality_Bin&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span><span class="p">]</span>
+        <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span>
+            <span class="n">data</span><span class="o">=</span><span class="n">data</span><span class="p">,</span>
+            <span class="n">true_label_column</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;meta_columns&quot;</span><span class="p">][</span><span class="s2">&quot;meta_true_label_bin&quot;</span><span class="p">],</span>
+            <span class="n">modified_label_column_name</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;meta_columns&quot;</span><span class="p">][</span><span class="s2">&quot;meta_mod_label_bin&quot;</span><span class="p">],</span>
+            <span class="n">positive_label</span><span class="o">=</span><span class="n">positive_label</span><span class="p">,</span>
+            <span class="n">ratio_positives_to_unlabeled</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;spy_splitting&quot;</span><span class="p">][</span><span class="s2">&quot;ratio_positives_to_unlabeled&quot;</span><span class="p">],</span>
+            <span class="n">spy_rate</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;spy_splitting&quot;</span><span class="p">][</span><span class="s2">&quot;spy_rate&quot;</span><span class="p">],</span>
+            <span class="n">random_state</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;general&quot;</span><span class="p">][</span><span class="s2">&quot;random_seed&quot;</span><span class="p">],</span>
+            <span class="n">logger</span><span class="o">=</span><span class="n">logger</span><span class="p">,</span>
+            <span class="n">modified_role_column_name</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;meta_columns&quot;</span><span class="p">][</span><span class="s2">&quot;meta_mod_data_point_role&quot;</span><span class="p">],</span>
+        <span class="p">)</span>
 
-        <span class="c1"># Split off test set with natural distribution of positive and negative data</span>
-        <span class="n">test_positive</span> <span class="o">=</span> <span class="n">positive_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">test_size</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-        <span class="n">test_negative</span> <span class="o">=</span> <span class="n">negative_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">test_size</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-        <span class="n">test_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">test_positive</span><span class="p">,</span> <span class="n">test_negative</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-        <span class="c1"># test_data = pd.concat([</span>
-        <span class="c1">#     positive_data.sample(frac=self.test_size, random_state=self.random_state),</span>
-        <span class="c1">#     negative_data.sample(frac=self.test_size, random_state=self.random_state)</span>
-        <span class="c1"># ]).sample(frac=1, random_state=self.random_state)</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">split_data_with_controlled_PU_ratio</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">meta_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">schema</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span>
+        <span class="nb">str</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Splits data by partitioning the *entire* (P+N) dataset into a &#39;Labeled&#39;</span>
+<span class="sd">        chunk and an &#39;Unlabeled&#39; chunk.</span>
 
-        <span class="c1"># Remaining data for training</span>
-        <span class="n">positive_data</span> <span class="o">=</span> <span class="n">positive_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">test_positive</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
-        <span class="n">negative_data</span> <span class="o">=</span> <span class="n">negative_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">test_negative</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+<span class="sd">        Note:</span>
+<span class="sd">            A portion of known negatives from the &#39;Labeled&#39; chunk is DISCARDED to maintain</span>
+<span class="sd">            the specific `ratio_positives_to_unlabeled`.</span>
 
-        <span class="c1"># Split training positives and negatives into train, validation, and unlabeled sets</span>
-        <span class="n">pos_train</span><span class="p">,</span> <span class="n">pos_validation</span> <span class="o">=</span> <span class="n">train_test_split</span><span class="p">(</span><span class="n">positive_data</span><span class="p">,</span> <span class="n">test_size</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">val_size</span><span class="p">,</span>
-                                                     <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-        <span class="n">unlabeled_positives</span> <span class="o">=</span> <span class="n">pos_train</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_ratio</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-        <span class="n">pos_train</span> <span class="o">=</span> <span class="n">pos_train</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">unlabeled_positives</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+<span class="sd">        Args:</span>
+<span class="sd">            meta_column_name (str, optional): Column name to label datapoint roles.</span>
+<span class="sd">            schema (DataSchema, optional): Optional DataSchema instance for validating output.</span>
 
-        <span class="n">unlabeled_negatives</span> <span class="o">=</span> <span class="n">negative_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_ratio</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-        <span class="n">unlabeled_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">unlabeled_positives</span><span class="p">,</span> <span class="n">unlabeled_negatives</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
-                                                                                      <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+<span class="sd">        Returns:</span>
+<span class="sd">            dict: Dictionary containing:</span>
+<span class="sd">                - &quot;train&quot; (pd.DataFrame): Known positives for training.</span>
+<span class="sd">                - &quot;unlabeled&quot; (pd.DataFrame): Combined unlabeled set (subset of P + all N).</span>
+
+<span class="sd">        Raises:</span>
+<span class="sd">            ValueError: If the calculated split ratio is invalid (not between 0 and 1).</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">meta_column_name</span> <span class="o">=</span> <span class="n">meta_column_name</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">modified_role_column_name</span>
+
+        <span class="n">positives_in_all_ratio</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">/</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+
+        <span class="n">recalculated_split_ratio</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">ratio_positives_to_unlabeled</span> <span class="o">/</span> <span class="p">(</span>
+                    <span class="n">positives_in_all_ratio</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">ratio_positives_to_unlabeled</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="mi">0</span> <span class="o">&lt;</span> <span class="n">recalculated_split_ratio</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">&quot;Calculated split_ratio is </span><span class="si">{</span><span class="n">recalculated_split_ratio</span><span class="si">}</span><span class="s2">, which is not between 0 and 1. Check your config.&quot;</span><span class="p">)</span>
+
+        <span class="c1"># Partition the entire dataset</span>
+        <span class="n">labeled_train_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="n">recalculated_split_ratio</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+
+        <span class="c1"># The remaining data becomes the Unlabeled set</span>
+        <span class="n">unlabeled_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">labeled_train_data</span><span class="o">.</span><span class="n">index</span><span class="p">)</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+        <span class="c1"># Process the labels of Unlabeled set</span>
+        <span class="n">unlabeled_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span>
+            <span class="n">unlabeled_data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">,</span>
+            <span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;unlabeled negative&#39;</span>
+        <span class="n">unlabeled_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span>
+            <span class="n">unlabeled_data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span><span class="p">,</span>
+            <span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;unlabeled positive&#39;</span>
+
+        <span class="c1"># Process the Labeled set</span>
+        <span class="c1"># Identify negatives that ended up in the labeled partition (to be discarded)</span>
+        <span class="n">labeled_negative_train_data</span> <span class="o">=</span> <span class="n">labeled_train_data</span><span class="p">[</span><span class="n">labeled_train_data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">]</span>
+        <span class="c1"># Keep only the positives for training set</span>
+        <span class="n">pos_train_data</span> <span class="o">=</span> <span class="n">labeled_train_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">labeled_negative_train_data</span><span class="o">.</span><span class="n">index</span><span class="p">)</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>  <span class="c1"># This is the final P set</span>
+        <span class="n">pos_train_data</span><span class="p">[</span><span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;true positive&#39;</span>
+        <span class="n">pos_train_data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">modified_label_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>
+
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_message</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">&quot;Split by partitioning: Discarded </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">labeled_negative_train_data</span><span class="p">)</span><span class="si">}</span><span class="s2"> known negative samples.&quot;</span><span class="p">)</span>
+
+        <span class="c1"># (Validation and Logging)</span>
+        <span class="k">if</span> <span class="n">schema</span><span class="p">:</span>
+            <span class="n">validate_dataframe</span><span class="p">(</span><span class="n">df</span><span class="o">=</span><span class="n">unlabeled_data</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="n">schema</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">application_mode</span><span class="p">)</span>
+            <span class="n">validate_split_integrity</span><span class="p">(</span><span class="n">input_dfs</span><span class="o">=</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">],</span>
+                                     <span class="n">output_dfs</span><span class="o">=</span><span class="p">[</span><span class="n">pos_train_data</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">,</span> <span class="n">labeled_negative_train_data</span><span class="p">])</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_spysplit_data</span><span class="p">(</span><span class="n">train_data</span><span class="o">=</span><span class="n">pos_train_data</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="o">=</span><span class="n">unlabeled_data</span><span class="p">)</span>
 
         <span class="k">return</span> <span class="p">{</span>
-            <span class="s2">&quot;train&quot;</span><span class="p">:</span> <span class="n">pos_train</span><span class="p">,</span>
-            <span class="s2">&quot;validation&quot;</span><span class="p">:</span> <span class="n">pos_validation</span><span class="p">,</span>
-            <span class="s2">&quot;test&quot;</span><span class="p">:</span> <span class="n">test_data</span><span class="p">,</span>
+            <span class="s2">&quot;train&quot;</span><span class="p">:</span> <span class="n">pos_train_data</span><span class="p">,</span>
             <span class="s2">&quot;unlabeled&quot;</span><span class="p">:</span> <span class="n">unlabeled_data</span>
         <span class="p">}</span>
 
-    <span class="k">def</span> <span class="nf">spy_infiltration</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">train_data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">]:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">split_data_with_original_PU_ratio</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">meta_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">schema</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span>
+        <span class="nb">str</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">]:</span>
 <span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Infiltrate spies into the unlabeled data, returning modified train and spy data.</span>
+<span class="sd">        Splits data by building an unlabeled set from ALL negatives and a subset of positives.</span>
+<span class="sd">        The goal is to achieve a specific &#39;unlabeled_positives_ratio&#39; (concentration) in the U set.</span>
+<span class="sd">        No data is discarded.</span>
 
 <span class="sd">        Args:</span>
-<span class="sd">            train_data (pd.DataFrame): The known positive training data.</span>
-<span class="sd">            unlabeled_data (pd.DataFrame): The unlabeled data to infiltrate.</span>
+<span class="sd">            meta_column_name (str, optional): Column name to label datapoint roles.</span>
+<span class="sd">            schema (DataSchema, optional): Optional DataSchema instance for validating output.</span>
 
 <span class="sd">        Returns:</span>
-<span class="sd">            Tuple[pd.DataFrame, pd.DataFrame]: Training data with spies, and true labels.</span>
+<span class="sd">            dict: Dictionary containing:</span>
+<span class="sd">                - &quot;train&quot; (pd.DataFrame): Known positives for training.</span>
+<span class="sd">                - &quot;unlabeled&quot; (pd.DataFrame): Combined unlabeled set.</span>
+
+<span class="sd">        Raises:</span>
+<span class="sd">            ValueError: If there are insufficient true positives to satisfy the requested ratio.</span>
 <span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">meta_column_name</span> <span class="o">=</span> <span class="n">meta_column_name</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">modified_role_column_name</span>
+
+        <span class="c1"># Separate known positives and negatives</span>
+        <span class="n">true_positive_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+        <span class="n">true_negative_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">!=</span> <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+        <span class="c1"># Recalculate the unlabeled_positives_ratio to add the correct number of positives to negatives,</span>
+        <span class="c1"># while respecting the ratio provided. A 20% ratio means 20 positives for every 80 negatives, i.e., 0.25 of the unlabeled data should be positive.</span>
+        <span class="n">recalculated_unlabeled_positives_ratio</span> <span class="o">=</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_positives_ratio</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_positives_ratio</span><span class="p">)</span>
+
+        <span class="c1"># Unlabeled data is generated from positive and negative data</span>
+        <span class="n">number_unlabeled_positives</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">recalculated_unlabeled_positives_ratio</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">true_negative_data</span><span class="p">))</span>
+        <span class="k">if</span> <span class="n">number_unlabeled_positives</span> <span class="o">&gt;=</span> <span class="n">true_positive_data</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+                <span class="sa">f</span><span class="s2">&quot;You are trying to sample </span><span class="si">{</span><span class="n">number_unlabeled_positives</span><span class="si">}</span><span class="s2"> unlabeled positives, but there are only </span><span class="si">{</span><span class="n">true_positive_data</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2"> true positives.&quot;</span><span class="p">)</span>
+
+        <span class="c1"># Sample the positives for the Unlabeled set</span>
+        <span class="n">unlabeled_true_positives</span> <span class="o">=</span> <span class="n">true_positive_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="n">number_unlabeled_positives</span><span class="p">,</span>
+                                                             <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+
+        <span class="c1"># Remaining positives form the positive training set</span>
+        <span class="n">true_pos_train</span> <span class="o">=</span> <span class="n">true_positive_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">unlabeled_true_positives</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+
+        <span class="c1"># Label datapoint roles</span>
+        <span class="n">true_pos_train</span> <span class="o">=</span> <span class="n">true_pos_train</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+        <span class="n">unlabeled_true_positives</span> <span class="o">=</span> <span class="n">unlabeled_true_positives</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+        <span class="n">true_negative_data</span> <span class="o">=</span> <span class="n">true_negative_data</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+        <span class="n">true_pos_train</span><span class="p">[</span><span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;true positive&quot;</span>
+        <span class="n">unlabeled_true_positives</span><span class="p">[</span><span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;unlabeled positive&quot;</span>
+        <span class="n">true_negative_data</span><span class="p">[</span><span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;unlabeled negative&quot;</span>
+
+        <span class="c1"># Combine unlabeled parts and shuffle</span>
+        <span class="n">unlabeled_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">unlabeled_true_positives</span><span class="p">,</span> <span class="n">true_negative_data</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+                                                                                          <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+
+        <span class="c1"># Embedded validation: ensure the unlabeled data conforms to the expected schema.</span>
+        <span class="k">if</span> <span class="n">schema</span><span class="p">:</span>
+            <span class="n">validate_dataframe</span><span class="p">(</span><span class="n">df</span><span class="o">=</span><span class="n">unlabeled_data</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="n">schema</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;training&quot;</span><span class="p">)</span>
+            <span class="n">validate_split_integrity</span><span class="p">(</span><span class="n">input_dfs</span><span class="o">=</span><span class="p">[</span><span class="n">true_positive_data</span><span class="p">,</span> <span class="n">true_negative_data</span><span class="p">],</span>
+                                     <span class="n">output_dfs</span><span class="o">=</span><span class="p">[</span><span class="n">true_pos_train</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">])</span>
+            <span class="c1"># Likely this method will only be used for training, not inference</span>
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_message</span><span class="p">(</span><span class="s2">&quot;Unlabeled split validated against schema in SpySplitting.&quot;</span><span class="p">)</span>
+        <span class="c1"># Log datasets as artifacts to MLflow using Logger</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_spysplit_data</span><span class="p">(</span><span class="n">train_data</span><span class="o">=</span><span class="n">true_pos_train</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="o">=</span><span class="n">unlabeled_data</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="p">{</span>
+            <span class="s2">&quot;train&quot;</span><span class="p">:</span> <span class="n">true_pos_train</span><span class="p">,</span>
+            <span class="s2">&quot;unlabeled&quot;</span><span class="p">:</span> <span class="n">unlabeled_data</span>
+        <span class="p">}</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">spy_infiltration</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">true_pos_train_data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span>
+                         <span class="n">meta_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">application_mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                         <span class="n">schema</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Infiltrate spies into the unlabeled data, returning a new spy-infused training set.</span>
+
+<span class="sd">        Selects a subset of the True Positive training data, re-labels them as &quot;Spy&quot;,</span>
+<span class="sd">        sets their label to 0 (Negative), and mixes them into the Unlabeled pool.</span>
+
+<span class="sd">        Args:</span>
+<span class="sd">            true_pos_train_data (pd.DataFrame): Known positive training data.</span>
+<span class="sd">            unlabeled_data (pd.DataFrame): Unlabeled data to be infiltrated with spies.</span>
+<span class="sd">            meta_column_name (str, optional): Column name to assign spy role labels.</span>
+<span class="sd">            application_mode (str, optional): Application mode for schema validation.</span>
+<span class="sd">            schema (DataSchema, optional): Optional DataSchema instance for validating output.</span>
+
+<span class="sd">        Returns:</span>
+<span class="sd">            pd.DataFrame: The spy-infused training dataset (Positives + Unlabeled w/ Spies).</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">meta_column_name</span> <span class="o">=</span> <span class="n">meta_column_name</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">modified_role_column_name</span>
+        <span class="n">application_mode</span> <span class="o">=</span> <span class="n">application_mode</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">application_mode</span>
+
         <span class="c1"># Sample a subset of spies from positive training data</span>
-        <span class="n">spies</span> <span class="o">=</span> <span class="n">train_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">spy_rate</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-        <span class="n">train_data</span> <span class="o">=</span> <span class="n">train_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">spies</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+        <span class="n">number_spies</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">spy_rate</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">true_pos_train_data</span><span class="p">))</span>
 
-        <span class="c1"># Mark spies in unlabeled data</span>
-        <span class="n">spies</span><span class="p">[</span><span class="s2">&quot;Spy_Infiltrated_Bin&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>  <span class="c1"># Spy label</span>
-        <span class="n">unlabeled_data</span><span class="p">[</span><span class="s2">&quot;Spy_Infiltrated_Bin&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>  <span class="c1"># Regular unlabeled data</span>
+        <span class="n">spies</span> <span class="o">=</span> <span class="n">true_pos_train_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="n">number_spies</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+        <span class="c1"># Remove spies from the clean Positive set (creating the final &quot;P&quot; set)</span>
+        <span class="n">true_pos_train_data</span> <span class="o">=</span> <span class="n">true_pos_train_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">spies</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
 
-        <span class="c1"># Combine spies with unlabeled data</span>
-        <span class="n">spy_infiltrated_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">spies</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+        <span class="n">spies</span> <span class="o">=</span> <span class="n">spies</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+        <span class="c1"># Mark spies as negatives (Label = 0) to simulate unlabeled status</span>
+        <span class="n">spies</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">modified_label_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="n">spies</span><span class="p">[</span><span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;unlabeled spy&quot;</span>
 
-        <span class="c1"># Generate semi-true labels (ground truth for testing scenario)</span>
-        <span class="n">spies</span><span class="p">[</span><span class="s2">&quot;Semitrue_Bin&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>  <span class="c1"># Label for actual spies</span>
-        <span class="n">unlabeled_data</span><span class="p">[</span><span class="s2">&quot;Semitrue_Bin&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>  <span class="c1"># Non-spy unlabeled data</span>
+        <span class="c1"># Ensure unlabeled data remains marked as negative.</span>
+        <span class="n">unlabeled_data</span> <span class="o">=</span> <span class="n">unlabeled_data</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+        <span class="n">unlabeled_data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">modified_label_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
 
-        <span class="c1"># Combine to create training data and true labels for testing</span>
-        <span class="n">true_training_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">train_data</span><span class="p">,</span> <span class="n">spies</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-        <span class="n">true_training_data</span> <span class="o">=</span> <span class="n">true_training_data</span><span class="o">.</span><span class="n">drop</span><span class="p">([</span><span class="s2">&quot;Spy_Infiltrated_Bin&quot;</span><span class="p">],</span>
-                                                     <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>  <span class="c1"># Remove spy indicator for regular training</span>
+        <span class="c1"># Combine spies with unlabeled data to create the spy-infiltrated dataset</span>
+        <span class="n">spy_inf_train_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">spies</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">,</span> <span class="n">true_pos_train_data</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+                                                                                            <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
 
-        <span class="k">return</span> <span class="n">spy_infiltrated_data</span><span class="p">,</span> <span class="n">true_training_data</span>
+        <span class="c1"># Validate spy-infused data if a schema is provided.</span>
+        <span class="k">if</span> <span class="n">schema</span><span class="p">:</span>
+            <span class="n">validate_dataframe</span><span class="p">(</span><span class="n">df</span><span class="o">=</span><span class="n">spy_inf_train_data</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="n">schema</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="n">application_mode</span><span class="p">)</span>
+            <span class="n">validate_split_integrity</span><span class="p">(</span><span class="n">input_dfs</span><span class="o">=</span><span class="p">[</span><span class="n">true_pos_train_data</span><span class="p">,</span> <span class="n">spies</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">],</span>
+                                     <span class="n">output_dfs</span><span class="o">=</span><span class="p">[</span><span class="n">spy_inf_train_data</span><span class="p">])</span>
+
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_message</span><span class="p">(</span><span class="s2">&quot;Spy infiltration output validated against schema in SpySplitting.&quot;</span><span class="p">)</span>
+
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_spy_infiltrated_data</span><span class="p">(</span><span class="n">spy_inf_train_data</span><span class="p">,</span> <span class="n">spies</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="n">spy_inf_train_data</span>
 </code></pre></div></td></tr></table></div>
               </details>
 
@@ -929,7 +1551,7 @@
 
 
 <h2 id="payn.Splitting.spysplitting.SpySplitting.__init__" class="doc doc-heading">
-            <code class="highlight language-python"><span class="fm">__init__</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">positive_label</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">test_size</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span> <span class="n">val_size</span><span class="o">=</span><span class="mf">0.1</span><span class="p">,</span> <span class="n">unlabeled_ratio</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span> <span class="n">spy_rate</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span></code>
+            <code class="highlight language-python"><span class="fm">__init__</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">true_label_column</span><span class="p">,</span> <span class="n">modified_label_column_name</span><span class="p">,</span> <span class="n">modified_role_column_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">application_mode</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">positive_label</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">unlabeled_positives_ratio</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span> <span class="n">ratio_positives_to_unlabeled</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">spy_rate</span><span class="o">=</span><span class="mf">0.2</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span> <span class="n">logger</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
 
 </h2>
 
@@ -968,10 +1590,74 @@
           </tr>
           <tr class="doc-section-item">
             <td>
+                <code>true_label_column</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Name of the column containing the true labels of the data.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>modified_label_column_name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Name of the column for the modified labels of the data.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>modified_role_column_name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Name of the column for the modified roles of the data points.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>application_mode</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Application mode (e.g., 'training').</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
                 <code>positive_label</code>
             </td>
             <td>
-                  <code>int</code>
+                  <code><span title="int">int</span></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -984,42 +1670,10 @@
           </tr>
           <tr class="doc-section-item">
             <td>
-                <code>test_size</code>
+                <code>unlabeled_positives_ratio</code>
             </td>
             <td>
-                  <code>float</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Proportion of data for test split.</p>
-              </div>
-            </td>
-            <td>
-                  <code>0.1</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>val_size</code>
-            </td>
-            <td>
-                  <code>float</code>
-            </td>
-            <td>
-              <div class="doc-md-description">
-                <p>Proportion of data for validation split.</p>
-              </div>
-            </td>
-            <td>
-                  <code>0.1</code>
-            </td>
-          </tr>
-          <tr class="doc-section-item">
-            <td>
-                <code>unlabeled_ratio</code>
-            </td>
-            <td>
-                  <code>float</code>
+                  <code><span title="float">float</span></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1032,10 +1686,26 @@
           </tr>
           <tr class="doc-section-item">
             <td>
+                <code>ratio_positives_to_unlabeled</code>
+            </td>
+            <td>
+                  <code><span title="float">float</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Proportion of positive data to assign as unlabeled.</p>
+              </div>
+            </td>
+            <td>
+                  <code>0.5</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
                 <code>spy_rate</code>
             </td>
             <td>
-                  <code>float</code>
+                  <code><span title="float">float</span></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1051,7 +1721,7 @@
                 <code>random_state</code>
             </td>
             <td>
-                  <code>int</code>
+                  <code><span title="int">int</span></code>
             </td>
             <td>
               <div class="doc-md-description">
@@ -1062,88 +1732,20 @@
                   <code>42</code>
             </td>
           </tr>
-      </tbody>
-    </table>
-
-            <details class="quote">
-              <summary>Source code in <code>payn\Splitting\spysplitting.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 7</span>
-<span class="normal"> 8</span>
-<span class="normal"> 9</span>
-<span class="normal">10</span>
-<span class="normal">11</span>
-<span class="normal">12</span>
-<span class="normal">13</span>
-<span class="normal">14</span>
-<span class="normal">15</span>
-<span class="normal">16</span>
-<span class="normal">17</span>
-<span class="normal">18</span>
-<span class="normal">19</span>
-<span class="normal">20</span>
-<span class="normal">21</span>
-<span class="normal">22</span>
-<span class="normal">23</span>
-<span class="normal">24</span>
-<span class="normal">25</span>
-<span class="normal">26</span>
-<span class="normal">27</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">positive_label</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span><span class="p">,</span> <span class="n">test_size</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span> <span class="n">val_size</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.1</span><span class="p">,</span>
-             <span class="n">unlabeled_ratio</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.2</span><span class="p">,</span> <span class="n">spy_rate</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.2</span><span class="p">,</span> <span class="n">random_state</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">42</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Initialize the SpySplitting class.</span>
-
-<span class="sd">    Args:</span>
-<span class="sd">        data (pd.DataFrame): The input dataset.</span>
-<span class="sd">        positive_label (int): Label for positive data points.</span>
-<span class="sd">        test_size (float): Proportion of data for test split.</span>
-<span class="sd">        val_size (float): Proportion of data for validation split.</span>
-<span class="sd">        unlabeled_ratio (float): Proportion of positive and negative data to assign as unlabeled.</span>
-<span class="sd">        spy_rate (float): Proportion of positive samples to infiltrate as spies.</span>
-<span class="sd">        random_state (int): Seed for reproducibility.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
-    <span class="bp">self</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span>
-    <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span> <span class="o">=</span> <span class="n">positive_label</span>
-    <span class="bp">self</span><span class="o">.</span><span class="n">test_size</span> <span class="o">=</span> <span class="n">test_size</span>
-    <span class="bp">self</span><span class="o">.</span><span class="n">val_size</span> <span class="o">=</span> <span class="n">val_size</span>
-    <span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_ratio</span> <span class="o">=</span> <span class="n">unlabeled_ratio</span>
-    <span class="bp">self</span><span class="o">.</span><span class="n">spy_rate</span> <span class="o">=</span> <span class="n">spy_rate</span>
-    <span class="bp">self</span><span class="o">.</span><span class="n">random_state</span> <span class="o">=</span> <span class="n">random_state</span>
-</code></pre></div></td></tr></table></div>
-            </details>
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="payn.Splitting.spysplitting.SpySplitting.split_data" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">split_data</span><span class="p">()</span></code>
-
-</h2>
-
-
-    <div class="doc doc-contents ">
-
-        <p>Perform initial splitting of data into known positives and negatives, unlabeled, and test sets.</p>
-
-
-    <p><span class="doc-section-title">Returns:</span></p>
-    <table>
-      <thead>
-        <tr>
-<th>Name</th>          <th>Type</th>
-          <th>Description</th>
-        </tr>
-      </thead>
-      <tbody>
           <tr class="doc-section-item">
-<td><code>dict</code></td>            <td>
+            <td>
+                <code>logger</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="payn.Logging.logging.Logger" href="../payn.logging/#payn.Logging.Logger">Logger</a></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Splits of data, with keys ['train', 'validation', 'test', 'unlabeled'].</p>
+                <p>Instance of Logger class for logging purposes.</p>
               </div>
+            </td>
+            <td>
+                  <code>None</code>
             </td>
           </tr>
       </tbody>
@@ -1151,7 +1753,13 @@
 
             <details class="quote">
               <summary>Source code in <code>payn\Splitting\spysplitting.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">29</span>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span>
+<span class="normal">26</span>
+<span class="normal">27</span>
+<span class="normal">28</span>
+<span class="normal">29</span>
 <span class="normal">30</span>
 <span class="normal">31</span>
 <span class="normal">32</span>
@@ -1179,57 +1787,41 @@
 <span class="normal">54</span>
 <span class="normal">55</span>
 <span class="normal">56</span>
-<span class="normal">57</span>
-<span class="normal">58</span>
-<span class="normal">59</span>
-<span class="normal">60</span>
-<span class="normal">61</span>
-<span class="normal">62</span>
-<span class="normal">63</span>
-<span class="normal">64</span>
-<span class="normal">65</span>
-<span class="normal">66</span>
-<span class="normal">67</span>
-<span class="normal">68</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span> <span class="nf">split_data</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="normal">57</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">true_label_column</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">modified_label_column_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">modified_role_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+             <span class="n">application_mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">positive_label</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span><span class="p">,</span><span class="n">unlabeled_positives_ratio</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.2</span><span class="p">,</span><span class="n">ratio_positives_to_unlabeled</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">,</span>
+             <span class="n">spy_rate</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.2</span><span class="p">,</span> <span class="n">random_state</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">42</span><span class="p">,</span> <span class="n">logger</span><span class="p">:</span> <span class="n">Logger</span> <span class="o">=</span> <span class="kc">None</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Perform initial splitting of data into known positives and negatives, unlabeled, and test sets.</span>
+<span class="sd">    Initialize the SpySplitting class.</span>
 
-<span class="sd">    Returns:</span>
-<span class="sd">        dict: Splits of data, with keys [&#39;train&#39;, &#39;validation&#39;, &#39;test&#39;, &#39;unlabeled&#39;].</span>
+<span class="sd">    Args:</span>
+<span class="sd">        data (pd.DataFrame): The input dataset.</span>
+<span class="sd">        true_label_column (str): Name of the column containing the true labels of the data.</span>
+<span class="sd">        modified_label_column_name (str): Name of the column for the modified labels of the data.</span>
+<span class="sd">        modified_role_column_name (str): Name of the column for the modified roles of the data points.</span>
+<span class="sd">        application_mode (str, optional): Application mode (e.g., &#39;training&#39;).</span>
+<span class="sd">        positive_label (int): Label for positive data points.</span>
+<span class="sd">        unlabeled_positives_ratio (float): Proportion of positive and negative data to assign as unlabeled.</span>
+<span class="sd">        ratio_positives_to_unlabeled (float): Proportion of positive data to assign as unlabeled.</span>
+<span class="sd">        spy_rate (float): Proportion of positive samples to infiltrate as spies.</span>
+<span class="sd">        random_state (int): Seed for reproducibility.</span>
+<span class="sd">        logger (Logger, optional): Instance of Logger class for logging purposes.</span>
+
 <span class="sd">    &quot;&quot;&quot;</span>
-    <span class="c1"># Separate known positives and negatives</span>
-    <span class="n">positive_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="s2">&quot;Reality_Bin&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span><span class="p">]</span>
-    <span class="n">negative_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="s2">&quot;Reality_Bin&quot;</span><span class="p">]</span> <span class="o">!=</span> <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span><span class="p">]</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span> <span class="o">=</span> <span class="n">true_label_column</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">modified_label_column_name</span> <span class="o">=</span> <span class="n">modified_label_column_name</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span> <span class="o">=</span> <span class="n">positive_label</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_positives_ratio</span> <span class="o">=</span> <span class="n">unlabeled_positives_ratio</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">ratio_positives_to_unlabeled</span> <span class="o">=</span> <span class="n">ratio_positives_to_unlabeled</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">spy_rate</span> <span class="o">=</span> <span class="n">spy_rate</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">random_state</span> <span class="o">=</span> <span class="n">random_state</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">logger</span> <span class="o">=</span> <span class="n">logger</span>
+    <span class="c1">#Optional Parameters for data splitting and infiltration</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">modified_role_column_name</span> <span class="o">=</span> <span class="n">modified_role_column_name</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">application_mode</span> <span class="o">=</span> <span class="n">application_mode</span>
 
-    <span class="c1"># Split off test set with natural distribution of positive and negative data</span>
-    <span class="n">test_positive</span> <span class="o">=</span> <span class="n">positive_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">test_size</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-    <span class="n">test_negative</span> <span class="o">=</span> <span class="n">negative_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">test_size</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-    <span class="n">test_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">test_positive</span><span class="p">,</span> <span class="n">test_negative</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-    <span class="c1"># test_data = pd.concat([</span>
-    <span class="c1">#     positive_data.sample(frac=self.test_size, random_state=self.random_state),</span>
-    <span class="c1">#     negative_data.sample(frac=self.test_size, random_state=self.random_state)</span>
-    <span class="c1"># ]).sample(frac=1, random_state=self.random_state)</span>
-
-    <span class="c1"># Remaining data for training</span>
-    <span class="n">positive_data</span> <span class="o">=</span> <span class="n">positive_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">test_positive</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
-    <span class="n">negative_data</span> <span class="o">=</span> <span class="n">negative_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">test_negative</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
-
-    <span class="c1"># Split training positives and negatives into train, validation, and unlabeled sets</span>
-    <span class="n">pos_train</span><span class="p">,</span> <span class="n">pos_validation</span> <span class="o">=</span> <span class="n">train_test_split</span><span class="p">(</span><span class="n">positive_data</span><span class="p">,</span> <span class="n">test_size</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">val_size</span><span class="p">,</span>
-                                                 <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-    <span class="n">unlabeled_positives</span> <span class="o">=</span> <span class="n">pos_train</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_ratio</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-    <span class="n">pos_train</span> <span class="o">=</span> <span class="n">pos_train</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">unlabeled_positives</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
-
-    <span class="n">unlabeled_negatives</span> <span class="o">=</span> <span class="n">negative_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_ratio</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-    <span class="n">unlabeled_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">unlabeled_positives</span><span class="p">,</span> <span class="n">unlabeled_negatives</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
-                                                                                  <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-
-    <span class="k">return</span> <span class="p">{</span>
-        <span class="s2">&quot;train&quot;</span><span class="p">:</span> <span class="n">pos_train</span><span class="p">,</span>
-        <span class="s2">&quot;validation&quot;</span><span class="p">:</span> <span class="n">pos_validation</span><span class="p">,</span>
-        <span class="s2">&quot;test&quot;</span><span class="p">:</span> <span class="n">test_data</span><span class="p">,</span>
-        <span class="s2">&quot;unlabeled&quot;</span><span class="p">:</span> <span class="n">unlabeled_data</span>
-    <span class="p">}</span>
+    <span class="c1"># Initialize the modified label column as a copy of the true label column</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">modified_label_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span>
 </code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -1239,15 +1831,19 @@
 <div class="doc doc-object doc-function">
 
 
-<h2 id="payn.Splitting.spysplitting.SpySplitting.spy_infiltration" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">spy_infiltration</span><span class="p">(</span><span class="n">train_data</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">)</span></code>
+<h2 id="payn.Splitting.spysplitting.SpySplitting.from_config" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">from_config</span><span class="p">(</span><span class="n">positive_label</span><span class="p">,</span> <span class="n">config</span><span class="p">,</span> <span class="n">data</span><span class="p">,</span> <span class="n">logger</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-classmethod"><code>classmethod</code></small>
+  </span>
 
 </h2>
 
 
     <div class="doc doc-contents ">
 
-        <p>Infiltrate spies into the unlabeled data, returning modified train and spy data.</p>
+        <p>Alternative constructor that creates a SpySplitting instance from a config object.</p>
 
 
 <p><span class="doc-section-title">Parameters:</span></p>
@@ -1263,14 +1859,711 @@
       <tbody>
           <tr class="doc-section-item">
             <td>
-                <code>train_data</code>
+                <code>positive_label</code>
+            </td>
+            <td>
+                  <code><span title="int">int</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The integer label representing the positive class.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>config</code>
+            </td>
+            <td>
+                  <code><span title="dict">dict</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Configuration dictionary containing splitting parameters.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>data</code>
             </td>
             <td>
                   <code><span title="pandas.DataFrame">DataFrame</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>The known positive training data.</p>
+                <p>The input dataset.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>logger</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="payn.Logging.logging.Logger" href="../payn.logging/#payn.Logging.Logger">Logger</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Logger instance for logging purposes.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+<th>Name</th>          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+<td><code>SpySplitting</code></td>            <td>
+                  <code><a class="autorefs autorefs-internal" title="payn.Splitting.spysplitting.SpySplitting" href="#payn.Splitting.spysplitting.SpySplitting">SpySplitting</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>An instance of the SpySplitting class.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+            <details class="quote">
+              <summary>Source code in <code>payn\Splitting\spysplitting.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">59</span>
+<span class="normal">60</span>
+<span class="normal">61</span>
+<span class="normal">62</span>
+<span class="normal">63</span>
+<span class="normal">64</span>
+<span class="normal">65</span>
+<span class="normal">66</span>
+<span class="normal">67</span>
+<span class="normal">68</span>
+<span class="normal">69</span>
+<span class="normal">70</span>
+<span class="normal">71</span>
+<span class="normal">72</span>
+<span class="normal">73</span>
+<span class="normal">74</span>
+<span class="normal">75</span>
+<span class="normal">76</span>
+<span class="normal">77</span>
+<span class="normal">78</span>
+<span class="normal">79</span>
+<span class="normal">80</span>
+<span class="normal">81</span>
+<span class="normal">82</span>
+<span class="normal">83</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">from_config</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">positive_label</span><span class="p">:</span><span class="nb">int</span><span class="p">,</span> <span class="n">config</span><span class="p">:</span> <span class="nb">dict</span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">logger</span><span class="p">:</span> <span class="n">Logger</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">&quot;SpySplitting&quot;</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Alternative constructor that creates a SpySplitting instance from a config object.</span>
+
+<span class="sd">    Args:</span>
+<span class="sd">        positive_label (int): The integer label representing the positive class.</span>
+<span class="sd">        config (dict): Configuration dictionary containing splitting parameters.</span>
+<span class="sd">        data (pd.DataFrame): The input dataset.</span>
+<span class="sd">        logger (Logger, optional): Logger instance for logging purposes.</span>
+
+<span class="sd">    Returns:</span>
+<span class="sd">        SpySplitting: An instance of the SpySplitting class.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span>
+        <span class="n">data</span><span class="o">=</span><span class="n">data</span><span class="p">,</span>
+        <span class="n">true_label_column</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;meta_columns&quot;</span><span class="p">][</span><span class="s2">&quot;meta_true_label_bin&quot;</span><span class="p">],</span>
+        <span class="n">modified_label_column_name</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;meta_columns&quot;</span><span class="p">][</span><span class="s2">&quot;meta_mod_label_bin&quot;</span><span class="p">],</span>
+        <span class="n">positive_label</span><span class="o">=</span><span class="n">positive_label</span><span class="p">,</span>
+        <span class="n">ratio_positives_to_unlabeled</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;spy_splitting&quot;</span><span class="p">][</span><span class="s2">&quot;ratio_positives_to_unlabeled&quot;</span><span class="p">],</span>
+        <span class="n">spy_rate</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;spy_splitting&quot;</span><span class="p">][</span><span class="s2">&quot;spy_rate&quot;</span><span class="p">],</span>
+        <span class="n">random_state</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;general&quot;</span><span class="p">][</span><span class="s2">&quot;random_seed&quot;</span><span class="p">],</span>
+        <span class="n">logger</span><span class="o">=</span><span class="n">logger</span><span class="p">,</span>
+        <span class="n">modified_role_column_name</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;meta_columns&quot;</span><span class="p">][</span><span class="s2">&quot;meta_mod_data_point_role&quot;</span><span class="p">],</span>
+    <span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="payn.Splitting.spysplitting.SpySplitting.split_data_with_controlled_PU_ratio" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">split_data_with_controlled_PU_ratio</span><span class="p">(</span><span class="n">meta_column_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Splits data by partitioning the <em>entire</em> (P+N) dataset into a 'Labeled'
+chunk and an 'Unlabeled' chunk.</p>
+
+
+<details class="note" open>
+  <summary>Note</summary>
+  <p>A portion of known negatives from the 'Labeled' chunk is DISCARDED to maintain
+the specific <code>ratio_positives_to_unlabeled</code>.</p>
+</details>
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>meta_column_name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Column name to label datapoint roles.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>schema</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="payn.DataSchema.dataschema.DataSchema" href="../payn.data_schema/#payn.DataSchema.DataSchema">DataSchema</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional DataSchema instance for validating output.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+<th>Name</th>          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+<td><code>dict</code></td>            <td>
+                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="pandas.DataFrame">DataFrame</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Dictionary containing:
+- "train" (pd.DataFrame): Known positives for training.
+- "unlabeled" (pd.DataFrame): Combined unlabeled set (subset of P + all N).</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<p><span class="doc-section-title">Raises:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="ValueError">ValueError</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If the calculated split ratio is invalid (not between 0 and 1).</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+            <details class="quote">
+              <summary>Source code in <code>payn\Splitting\spysplitting.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 85</span>
+<span class="normal"> 86</span>
+<span class="normal"> 87</span>
+<span class="normal"> 88</span>
+<span class="normal"> 89</span>
+<span class="normal"> 90</span>
+<span class="normal"> 91</span>
+<span class="normal"> 92</span>
+<span class="normal"> 93</span>
+<span class="normal"> 94</span>
+<span class="normal"> 95</span>
+<span class="normal"> 96</span>
+<span class="normal"> 97</span>
+<span class="normal"> 98</span>
+<span class="normal"> 99</span>
+<span class="normal">100</span>
+<span class="normal">101</span>
+<span class="normal">102</span>
+<span class="normal">103</span>
+<span class="normal">104</span>
+<span class="normal">105</span>
+<span class="normal">106</span>
+<span class="normal">107</span>
+<span class="normal">108</span>
+<span class="normal">109</span>
+<span class="normal">110</span>
+<span class="normal">111</span>
+<span class="normal">112</span>
+<span class="normal">113</span>
+<span class="normal">114</span>
+<span class="normal">115</span>
+<span class="normal">116</span>
+<span class="normal">117</span>
+<span class="normal">118</span>
+<span class="normal">119</span>
+<span class="normal">120</span>
+<span class="normal">121</span>
+<span class="normal">122</span>
+<span class="normal">123</span>
+<span class="normal">124</span>
+<span class="normal">125</span>
+<span class="normal">126</span>
+<span class="normal">127</span>
+<span class="normal">128</span>
+<span class="normal">129</span>
+<span class="normal">130</span>
+<span class="normal">131</span>
+<span class="normal">132</span>
+<span class="normal">133</span>
+<span class="normal">134</span>
+<span class="normal">135</span>
+<span class="normal">136</span>
+<span class="normal">137</span>
+<span class="normal">138</span>
+<span class="normal">139</span>
+<span class="normal">140</span>
+<span class="normal">141</span>
+<span class="normal">142</span>
+<span class="normal">143</span>
+<span class="normal">144</span>
+<span class="normal">145</span>
+<span class="normal">146</span>
+<span class="normal">147</span>
+<span class="normal">148</span>
+<span class="normal">149</span>
+<span class="normal">150</span>
+<span class="normal">151</span>
+<span class="normal">152</span>
+<span class="normal">153</span>
+<span class="normal">154</span>
+<span class="normal">155</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">split_data_with_controlled_PU_ratio</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">meta_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">schema</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span>
+    <span class="nb">str</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Splits data by partitioning the *entire* (P+N) dataset into a &#39;Labeled&#39;</span>
+<span class="sd">    chunk and an &#39;Unlabeled&#39; chunk.</span>
+
+<span class="sd">    Note:</span>
+<span class="sd">        A portion of known negatives from the &#39;Labeled&#39; chunk is DISCARDED to maintain</span>
+<span class="sd">        the specific `ratio_positives_to_unlabeled`.</span>
+
+<span class="sd">    Args:</span>
+<span class="sd">        meta_column_name (str, optional): Column name to label datapoint roles.</span>
+<span class="sd">        schema (DataSchema, optional): Optional DataSchema instance for validating output.</span>
+
+<span class="sd">    Returns:</span>
+<span class="sd">        dict: Dictionary containing:</span>
+<span class="sd">            - &quot;train&quot; (pd.DataFrame): Known positives for training.</span>
+<span class="sd">            - &quot;unlabeled&quot; (pd.DataFrame): Combined unlabeled set (subset of P + all N).</span>
+
+<span class="sd">    Raises:</span>
+<span class="sd">        ValueError: If the calculated split ratio is invalid (not between 0 and 1).</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">meta_column_name</span> <span class="o">=</span> <span class="n">meta_column_name</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">modified_role_column_name</span>
+
+    <span class="n">positives_in_all_ratio</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">/</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+
+    <span class="n">recalculated_split_ratio</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">ratio_positives_to_unlabeled</span> <span class="o">/</span> <span class="p">(</span>
+                <span class="n">positives_in_all_ratio</span> <span class="o">+</span> <span class="bp">self</span><span class="o">.</span><span class="n">ratio_positives_to_unlabeled</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="mi">0</span> <span class="o">&lt;</span> <span class="n">recalculated_split_ratio</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">&quot;Calculated split_ratio is </span><span class="si">{</span><span class="n">recalculated_split_ratio</span><span class="si">}</span><span class="s2">, which is not between 0 and 1. Check your config.&quot;</span><span class="p">)</span>
+
+    <span class="c1"># Partition the entire dataset</span>
+    <span class="n">labeled_train_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="n">recalculated_split_ratio</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+
+    <span class="c1"># The remaining data becomes the Unlabeled set</span>
+    <span class="n">unlabeled_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">labeled_train_data</span><span class="o">.</span><span class="n">index</span><span class="p">)</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+    <span class="c1"># Process the labels of Unlabeled set</span>
+    <span class="n">unlabeled_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span>
+        <span class="n">unlabeled_data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">,</span>
+        <span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;unlabeled negative&#39;</span>
+    <span class="n">unlabeled_data</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span>
+        <span class="n">unlabeled_data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span><span class="p">,</span>
+        <span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;unlabeled positive&#39;</span>
+
+    <span class="c1"># Process the Labeled set</span>
+    <span class="c1"># Identify negatives that ended up in the labeled partition (to be discarded)</span>
+    <span class="n">labeled_negative_train_data</span> <span class="o">=</span> <span class="n">labeled_train_data</span><span class="p">[</span><span class="n">labeled_train_data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">]</span>
+    <span class="c1"># Keep only the positives for training set</span>
+    <span class="n">pos_train_data</span> <span class="o">=</span> <span class="n">labeled_train_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">labeled_negative_train_data</span><span class="o">.</span><span class="n">index</span><span class="p">)</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>  <span class="c1"># This is the final P set</span>
+    <span class="n">pos_train_data</span><span class="p">[</span><span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;true positive&#39;</span>
+    <span class="n">pos_train_data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">modified_label_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>
+
+    <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_message</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">&quot;Split by partitioning: Discarded </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">labeled_negative_train_data</span><span class="p">)</span><span class="si">}</span><span class="s2"> known negative samples.&quot;</span><span class="p">)</span>
+
+    <span class="c1"># (Validation and Logging)</span>
+    <span class="k">if</span> <span class="n">schema</span><span class="p">:</span>
+        <span class="n">validate_dataframe</span><span class="p">(</span><span class="n">df</span><span class="o">=</span><span class="n">unlabeled_data</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="n">schema</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">application_mode</span><span class="p">)</span>
+        <span class="n">validate_split_integrity</span><span class="p">(</span><span class="n">input_dfs</span><span class="o">=</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">],</span>
+                                 <span class="n">output_dfs</span><span class="o">=</span><span class="p">[</span><span class="n">pos_train_data</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">,</span> <span class="n">labeled_negative_train_data</span><span class="p">])</span>
+    <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_spysplit_data</span><span class="p">(</span><span class="n">train_data</span><span class="o">=</span><span class="n">pos_train_data</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="o">=</span><span class="n">unlabeled_data</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="p">{</span>
+        <span class="s2">&quot;train&quot;</span><span class="p">:</span> <span class="n">pos_train_data</span><span class="p">,</span>
+        <span class="s2">&quot;unlabeled&quot;</span><span class="p">:</span> <span class="n">unlabeled_data</span>
+    <span class="p">}</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="payn.Splitting.spysplitting.SpySplitting.split_data_with_original_PU_ratio" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">split_data_with_original_PU_ratio</span><span class="p">(</span><span class="n">meta_column_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Splits data by building an unlabeled set from ALL negatives and a subset of positives.
+The goal is to achieve a specific 'unlabeled_positives_ratio' (concentration) in the U set.
+No data is discarded.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>meta_column_name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Column name to label datapoint roles.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>schema</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="payn.DataSchema.dataschema.DataSchema" href="../payn.data_schema/#payn.DataSchema.DataSchema">DataSchema</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional DataSchema instance for validating output.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+<th>Name</th>          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+<td><code>dict</code></td>            <td>
+                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="pandas.DataFrame">DataFrame</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Dictionary containing:
+- "train" (pd.DataFrame): Known positives for training.
+- "unlabeled" (pd.DataFrame): Combined unlabeled set.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<p><span class="doc-section-title">Raises:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="ValueError">ValueError</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If there are insufficient true positives to satisfy the requested ratio.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+            <details class="quote">
+              <summary>Source code in <code>payn\Splitting\spysplitting.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">157</span>
+<span class="normal">158</span>
+<span class="normal">159</span>
+<span class="normal">160</span>
+<span class="normal">161</span>
+<span class="normal">162</span>
+<span class="normal">163</span>
+<span class="normal">164</span>
+<span class="normal">165</span>
+<span class="normal">166</span>
+<span class="normal">167</span>
+<span class="normal">168</span>
+<span class="normal">169</span>
+<span class="normal">170</span>
+<span class="normal">171</span>
+<span class="normal">172</span>
+<span class="normal">173</span>
+<span class="normal">174</span>
+<span class="normal">175</span>
+<span class="normal">176</span>
+<span class="normal">177</span>
+<span class="normal">178</span>
+<span class="normal">179</span>
+<span class="normal">180</span>
+<span class="normal">181</span>
+<span class="normal">182</span>
+<span class="normal">183</span>
+<span class="normal">184</span>
+<span class="normal">185</span>
+<span class="normal">186</span>
+<span class="normal">187</span>
+<span class="normal">188</span>
+<span class="normal">189</span>
+<span class="normal">190</span>
+<span class="normal">191</span>
+<span class="normal">192</span>
+<span class="normal">193</span>
+<span class="normal">194</span>
+<span class="normal">195</span>
+<span class="normal">196</span>
+<span class="normal">197</span>
+<span class="normal">198</span>
+<span class="normal">199</span>
+<span class="normal">200</span>
+<span class="normal">201</span>
+<span class="normal">202</span>
+<span class="normal">203</span>
+<span class="normal">204</span>
+<span class="normal">205</span>
+<span class="normal">206</span>
+<span class="normal">207</span>
+<span class="normal">208</span>
+<span class="normal">209</span>
+<span class="normal">210</span>
+<span class="normal">211</span>
+<span class="normal">212</span>
+<span class="normal">213</span>
+<span class="normal">214</span>
+<span class="normal">215</span>
+<span class="normal">216</span>
+<span class="normal">217</span>
+<span class="normal">218</span>
+<span class="normal">219</span>
+<span class="normal">220</span>
+<span class="normal">221</span>
+<span class="normal">222</span>
+<span class="normal">223</span>
+<span class="normal">224</span>
+<span class="normal">225</span>
+<span class="normal">226</span>
+<span class="normal">227</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">split_data_with_original_PU_ratio</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">meta_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">schema</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span>
+    <span class="nb">str</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Splits data by building an unlabeled set from ALL negatives and a subset of positives.</span>
+<span class="sd">    The goal is to achieve a specific &#39;unlabeled_positives_ratio&#39; (concentration) in the U set.</span>
+<span class="sd">    No data is discarded.</span>
+
+<span class="sd">    Args:</span>
+<span class="sd">        meta_column_name (str, optional): Column name to label datapoint roles.</span>
+<span class="sd">        schema (DataSchema, optional): Optional DataSchema instance for validating output.</span>
+
+<span class="sd">    Returns:</span>
+<span class="sd">        dict: Dictionary containing:</span>
+<span class="sd">            - &quot;train&quot; (pd.DataFrame): Known positives for training.</span>
+<span class="sd">            - &quot;unlabeled&quot; (pd.DataFrame): Combined unlabeled set.</span>
+
+<span class="sd">    Raises:</span>
+<span class="sd">        ValueError: If there are insufficient true positives to satisfy the requested ratio.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">meta_column_name</span> <span class="o">=</span> <span class="n">meta_column_name</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">modified_role_column_name</span>
+
+    <span class="c1"># Separate known positives and negatives</span>
+    <span class="n">true_positive_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="n">true_negative_data</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">true_label_column</span><span class="p">]</span> <span class="o">!=</span> <span class="bp">self</span><span class="o">.</span><span class="n">positive_label</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+    <span class="c1"># Recalculate the unlabeled_positives_ratio to add the correct number of positives to negatives,</span>
+    <span class="c1"># while respecting the ratio provided. A 20% ratio means 20 positives for every 80 negatives, i.e., 0.25 of the unlabeled data should be positive.</span>
+    <span class="n">recalculated_unlabeled_positives_ratio</span> <span class="o">=</span> <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_positives_ratio</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="bp">self</span><span class="o">.</span><span class="n">unlabeled_positives_ratio</span><span class="p">)</span>
+
+    <span class="c1"># Unlabeled data is generated from positive and negative data</span>
+    <span class="n">number_unlabeled_positives</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">recalculated_unlabeled_positives_ratio</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">true_negative_data</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">number_unlabeled_positives</span> <span class="o">&gt;=</span> <span class="n">true_positive_data</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+            <span class="sa">f</span><span class="s2">&quot;You are trying to sample </span><span class="si">{</span><span class="n">number_unlabeled_positives</span><span class="si">}</span><span class="s2"> unlabeled positives, but there are only </span><span class="si">{</span><span class="n">true_positive_data</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2"> true positives.&quot;</span><span class="p">)</span>
+
+    <span class="c1"># Sample the positives for the Unlabeled set</span>
+    <span class="n">unlabeled_true_positives</span> <span class="o">=</span> <span class="n">true_positive_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="n">number_unlabeled_positives</span><span class="p">,</span>
+                                                         <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+
+    <span class="c1"># Remaining positives form the positive training set</span>
+    <span class="n">true_pos_train</span> <span class="o">=</span> <span class="n">true_positive_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">unlabeled_true_positives</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+
+    <span class="c1"># Label datapoint roles</span>
+    <span class="n">true_pos_train</span> <span class="o">=</span> <span class="n">true_pos_train</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="n">unlabeled_true_positives</span> <span class="o">=</span> <span class="n">unlabeled_true_positives</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="n">true_negative_data</span> <span class="o">=</span> <span class="n">true_negative_data</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+
+    <span class="n">true_pos_train</span><span class="p">[</span><span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;true positive&quot;</span>
+    <span class="n">unlabeled_true_positives</span><span class="p">[</span><span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;unlabeled positive&quot;</span>
+    <span class="n">true_negative_data</span><span class="p">[</span><span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;unlabeled negative&quot;</span>
+
+    <span class="c1"># Combine unlabeled parts and shuffle</span>
+    <span class="n">unlabeled_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">unlabeled_true_positives</span><span class="p">,</span> <span class="n">true_negative_data</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+                                                                                      <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+
+    <span class="c1"># Embedded validation: ensure the unlabeled data conforms to the expected schema.</span>
+    <span class="k">if</span> <span class="n">schema</span><span class="p">:</span>
+        <span class="n">validate_dataframe</span><span class="p">(</span><span class="n">df</span><span class="o">=</span><span class="n">unlabeled_data</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="n">schema</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;training&quot;</span><span class="p">)</span>
+        <span class="n">validate_split_integrity</span><span class="p">(</span><span class="n">input_dfs</span><span class="o">=</span><span class="p">[</span><span class="n">true_positive_data</span><span class="p">,</span> <span class="n">true_negative_data</span><span class="p">],</span>
+                                 <span class="n">output_dfs</span><span class="o">=</span><span class="p">[</span><span class="n">true_pos_train</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">])</span>
+        <span class="c1"># Likely this method will only be used for training, not inference</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_message</span><span class="p">(</span><span class="s2">&quot;Unlabeled split validated against schema in SpySplitting.&quot;</span><span class="p">)</span>
+    <span class="c1"># Log datasets as artifacts to MLflow using Logger</span>
+    <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_spysplit_data</span><span class="p">(</span><span class="n">train_data</span><span class="o">=</span><span class="n">true_pos_train</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="o">=</span><span class="n">unlabeled_data</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="p">{</span>
+        <span class="s2">&quot;train&quot;</span><span class="p">:</span> <span class="n">true_pos_train</span><span class="p">,</span>
+        <span class="s2">&quot;unlabeled&quot;</span><span class="p">:</span> <span class="n">unlabeled_data</span>
+    <span class="p">}</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="payn.Splitting.spysplitting.SpySplitting.spy_infiltration" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">spy_infiltration</span><span class="p">(</span><span class="n">true_pos_train_data</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">,</span> <span class="n">meta_column_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">application_mode</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Infiltrate spies into the unlabeled data, returning a new spy-infused training set.</p>
+<p>Selects a subset of the True Positive training data, re-labels them as "Spy",
+sets their label to 0 (Negative), and mixes them into the Unlabeled pool.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>true_pos_train_data</code>
+            </td>
+            <td>
+                  <code><span title="pandas.DataFrame">DataFrame</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Known positive training data.</p>
               </div>
             </td>
             <td>
@@ -1286,11 +2579,59 @@
             </td>
             <td>
               <div class="doc-md-description">
-                <p>The unlabeled data to infiltrate.</p>
+                <p>Unlabeled data to be infiltrated with spies.</p>
               </div>
             </td>
             <td>
                 <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>meta_column_name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Column name to assign spy role labels.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>application_mode</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Application mode for schema validation.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>schema</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="payn.DataSchema.dataschema.DataSchema" href="../payn.data_schema/#payn.DataSchema.DataSchema">DataSchema</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Optional DataSchema instance for validating output.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
             </td>
           </tr>
       </tbody>
@@ -1308,11 +2649,11 @@
       <tbody>
           <tr class="doc-section-item">
             <td>
-                  <code>Tuple[<span title="pandas.DataFrame">DataFrame</span>, <span title="pandas.DataFrame">DataFrame</span>]</code>
+                  <code><span title="pandas.DataFrame">DataFrame</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>Tuple[pd.DataFrame, pd.DataFrame]: Training data with spies, and true labels.</p>
+                <p>pd.DataFrame: The spy-infused training dataset (Positives + Unlabeled w/ Spies).</p>
               </div>
             </td>
           </tr>
@@ -1321,69 +2662,115 @@
 
             <details class="quote">
               <summary>Source code in <code>payn\Splitting\spysplitting.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 70</span>
-<span class="normal"> 71</span>
-<span class="normal"> 72</span>
-<span class="normal"> 73</span>
-<span class="normal"> 74</span>
-<span class="normal"> 75</span>
-<span class="normal"> 76</span>
-<span class="normal"> 77</span>
-<span class="normal"> 78</span>
-<span class="normal"> 79</span>
-<span class="normal"> 80</span>
-<span class="normal"> 81</span>
-<span class="normal"> 82</span>
-<span class="normal"> 83</span>
-<span class="normal"> 84</span>
-<span class="normal"> 85</span>
-<span class="normal"> 86</span>
-<span class="normal"> 87</span>
-<span class="normal"> 88</span>
-<span class="normal"> 89</span>
-<span class="normal"> 90</span>
-<span class="normal"> 91</span>
-<span class="normal"> 92</span>
-<span class="normal"> 93</span>
-<span class="normal"> 94</span>
-<span class="normal"> 95</span>
-<span class="normal"> 96</span>
-<span class="normal"> 97</span>
-<span class="normal"> 98</span>
-<span class="normal"> 99</span>
-<span class="normal">100</span>
-<span class="normal">101</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span> <span class="nf">spy_infiltration</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">train_data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">]:</span>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">229</span>
+<span class="normal">230</span>
+<span class="normal">231</span>
+<span class="normal">232</span>
+<span class="normal">233</span>
+<span class="normal">234</span>
+<span class="normal">235</span>
+<span class="normal">236</span>
+<span class="normal">237</span>
+<span class="normal">238</span>
+<span class="normal">239</span>
+<span class="normal">240</span>
+<span class="normal">241</span>
+<span class="normal">242</span>
+<span class="normal">243</span>
+<span class="normal">244</span>
+<span class="normal">245</span>
+<span class="normal">246</span>
+<span class="normal">247</span>
+<span class="normal">248</span>
+<span class="normal">249</span>
+<span class="normal">250</span>
+<span class="normal">251</span>
+<span class="normal">252</span>
+<span class="normal">253</span>
+<span class="normal">254</span>
+<span class="normal">255</span>
+<span class="normal">256</span>
+<span class="normal">257</span>
+<span class="normal">258</span>
+<span class="normal">259</span>
+<span class="normal">260</span>
+<span class="normal">261</span>
+<span class="normal">262</span>
+<span class="normal">263</span>
+<span class="normal">264</span>
+<span class="normal">265</span>
+<span class="normal">266</span>
+<span class="normal">267</span>
+<span class="normal">268</span>
+<span class="normal">269</span>
+<span class="normal">270</span>
+<span class="normal">271</span>
+<span class="normal">272</span>
+<span class="normal">273</span>
+<span class="normal">274</span>
+<span class="normal">275</span>
+<span class="normal">276</span>
+<span class="normal">277</span>
+<span class="normal">278</span>
+<span class="normal">279</span>
+<span class="normal">280</span>
+<span class="normal">281</span>
+<span class="normal">282</span>
+<span class="normal">283</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">spy_infiltration</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">true_pos_train_data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span>
+                     <span class="n">meta_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">application_mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                     <span class="n">schema</span><span class="p">:</span> <span class="n">Any</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Infiltrate spies into the unlabeled data, returning modified train and spy data.</span>
+<span class="sd">    Infiltrate spies into the unlabeled data, returning a new spy-infused training set.</span>
+
+<span class="sd">    Selects a subset of the True Positive training data, re-labels them as &quot;Spy&quot;,</span>
+<span class="sd">    sets their label to 0 (Negative), and mixes them into the Unlabeled pool.</span>
 
 <span class="sd">    Args:</span>
-<span class="sd">        train_data (pd.DataFrame): The known positive training data.</span>
-<span class="sd">        unlabeled_data (pd.DataFrame): The unlabeled data to infiltrate.</span>
+<span class="sd">        true_pos_train_data (pd.DataFrame): Known positive training data.</span>
+<span class="sd">        unlabeled_data (pd.DataFrame): Unlabeled data to be infiltrated with spies.</span>
+<span class="sd">        meta_column_name (str, optional): Column name to assign spy role labels.</span>
+<span class="sd">        application_mode (str, optional): Application mode for schema validation.</span>
+<span class="sd">        schema (DataSchema, optional): Optional DataSchema instance for validating output.</span>
 
 <span class="sd">    Returns:</span>
-<span class="sd">        Tuple[pd.DataFrame, pd.DataFrame]: Training data with spies, and true labels.</span>
+<span class="sd">        pd.DataFrame: The spy-infused training dataset (Positives + Unlabeled w/ Spies).</span>
 <span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">meta_column_name</span> <span class="o">=</span> <span class="n">meta_column_name</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">modified_role_column_name</span>
+    <span class="n">application_mode</span> <span class="o">=</span> <span class="n">application_mode</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">application_mode</span>
+
     <span class="c1"># Sample a subset of spies from positive training data</span>
-    <span class="n">spies</span> <span class="o">=</span> <span class="n">train_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">spy_rate</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-    <span class="n">train_data</span> <span class="o">=</span> <span class="n">train_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">spies</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+    <span class="n">number_spies</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">spy_rate</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">true_pos_train_data</span><span class="p">))</span>
 
-    <span class="c1"># Mark spies in unlabeled data</span>
-    <span class="n">spies</span><span class="p">[</span><span class="s2">&quot;Spy_Infiltrated_Bin&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>  <span class="c1"># Spy label</span>
-    <span class="n">unlabeled_data</span><span class="p">[</span><span class="s2">&quot;Spy_Infiltrated_Bin&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>  <span class="c1"># Regular unlabeled data</span>
+    <span class="n">spies</span> <span class="o">=</span> <span class="n">true_pos_train_data</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="n">number_spies</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+    <span class="c1"># Remove spies from the clean Positive set (creating the final &quot;P&quot; set)</span>
+    <span class="n">true_pos_train_data</span> <span class="o">=</span> <span class="n">true_pos_train_data</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">spies</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
 
-    <span class="c1"># Combine spies with unlabeled data</span>
-    <span class="n">spy_infiltrated_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">spies</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
+    <span class="n">spies</span> <span class="o">=</span> <span class="n">spies</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="c1"># Mark spies as negatives (Label = 0) to simulate unlabeled status</span>
+    <span class="n">spies</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">modified_label_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">spies</span><span class="p">[</span><span class="n">meta_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;unlabeled spy&quot;</span>
 
-    <span class="c1"># Generate semi-true labels (ground truth for testing scenario)</span>
-    <span class="n">spies</span><span class="p">[</span><span class="s2">&quot;Semitrue_Bin&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>  <span class="c1"># Label for actual spies</span>
-    <span class="n">unlabeled_data</span><span class="p">[</span><span class="s2">&quot;Semitrue_Bin&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>  <span class="c1"># Non-spy unlabeled data</span>
+    <span class="c1"># Ensure unlabeled data remains marked as negative.</span>
+    <span class="n">unlabeled_data</span> <span class="o">=</span> <span class="n">unlabeled_data</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="n">unlabeled_data</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">modified_label_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>
 
-    <span class="c1"># Combine to create training data and true labels for testing</span>
-    <span class="n">true_training_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">train_data</span><span class="p">,</span> <span class="n">spies</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
-    <span class="n">true_training_data</span> <span class="o">=</span> <span class="n">true_training_data</span><span class="o">.</span><span class="n">drop</span><span class="p">([</span><span class="s2">&quot;Spy_Infiltrated_Bin&quot;</span><span class="p">],</span>
-                                                 <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>  <span class="c1"># Remove spy indicator for regular training</span>
+    <span class="c1"># Combine spies with unlabeled data to create the spy-infiltrated dataset</span>
+    <span class="n">spy_inf_train_data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">spies</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">,</span> <span class="n">true_pos_train_data</span><span class="p">])</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
+                                                                                        <span class="n">random_state</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">random_state</span><span class="p">)</span>
 
-    <span class="k">return</span> <span class="n">spy_infiltrated_data</span><span class="p">,</span> <span class="n">true_training_data</span>
+    <span class="c1"># Validate spy-infused data if a schema is provided.</span>
+    <span class="k">if</span> <span class="n">schema</span><span class="p">:</span>
+        <span class="n">validate_dataframe</span><span class="p">(</span><span class="n">df</span><span class="o">=</span><span class="n">spy_inf_train_data</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="n">schema</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="n">application_mode</span><span class="p">)</span>
+        <span class="n">validate_split_integrity</span><span class="p">(</span><span class="n">input_dfs</span><span class="o">=</span><span class="p">[</span><span class="n">true_pos_train_data</span><span class="p">,</span> <span class="n">spies</span><span class="p">,</span> <span class="n">unlabeled_data</span><span class="p">],</span>
+                                 <span class="n">output_dfs</span><span class="o">=</span><span class="p">[</span><span class="n">spy_inf_train_data</span><span class="p">])</span>
+
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_message</span><span class="p">(</span><span class="s2">&quot;Spy infiltration output validated against schema in SpySplitting.&quot;</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">log_spy_infiltrated_data</span><span class="p">(</span><span class="n">spy_inf_train_data</span><span class="p">,</span> <span class="n">spies</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">spy_inf_train_data</span>
 </code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -1443,10 +2830,12 @@
     </div>
     
     
-    <script id="__config" type="application/json">{"base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.expand", "content.code.copy"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      <script src="../../assets/javascripts/bundle.13a4f30d.min.js"></script>
       
     
   </body>

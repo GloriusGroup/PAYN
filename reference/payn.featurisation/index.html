@@ -6,23 +6,23 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Documentation for the Positivity Is All You Need (PAYN) project">
+        <meta name="description" content="Documentation for the Positivity Is All You Need (PAYN) framework.">
       
       
-        <meta name="author" content="Florian Boser and Jan C. Spieß from the Glorius Group, University of Münster">
+        <meta name="author" content="Florian Boser, Jan C. Spies, Frank Glorius">
       
       
-        <link rel="canonical" href="https://florianboser.github.io/PAYN/reference/payn.featurisation/">
+        <link rel="canonical" href="https://GloriusGroup.github.io/PAYN/reference/payn.featurisation/">
       
       
-        <link rel="prev" href="../payn.configloader/">
+        <link rel="prev" href="../payn.data_schema/">
       
       
-        <link rel="next" href="../payn.visualisation/">
+        <link rel="next" href="../payn.splitting/">
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.44">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.14">
     
     
       
@@ -30,7 +30,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.0253249f.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
       
       
 
@@ -61,7 +64,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="purple">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -70,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#featurisation-module" class="md-skip">
+        <a href="#featurization-paynfeaturisationfeaturisation" class="md-skip">
           Skip to content
         </a>
       
@@ -113,16 +123,44 @@
       </div>
     </div>
     
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="lime"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
     
-      <label class="md-header__button md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-      </label>
-      <div class="md-search" data-md-component="search" role="dialog">
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
@@ -154,6 +192,7 @@
     </div>
   </div>
 </div>
+      
     
     
   </nav>
@@ -202,8 +241,10 @@
       <a href="../.." class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     Home
+    
   </span>
   
 
@@ -222,18 +263,23 @@
     
     
     
+    
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
+  
   <span class="md-ellipsis">
     Usage Guide
+    
   </span>
   
 
@@ -257,8 +303,10 @@
       <a href="../../usage/install/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     Installation
+    
   </span>
   
 
@@ -278,8 +326,10 @@
       <a href="../../usage/config/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     Configuration
+    
   </span>
   
 
@@ -288,48 +338,6 @@
   
 
               
-            
-          </ul>
-        </nav>
-      
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    
-    
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
-        
-          
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
-            
-  
-  <span class="md-ellipsis">
-    Developer Guide
-  </span>
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            Developer Guide
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
             
               
                 
@@ -338,11 +346,13 @@
   
   
     <li class="md-nav__item">
-      <a href="../../developer_guide/naming_conventions/" class="md-nav__link">
+      <a href="../../usage/naming_convention/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Naming Conventions
+    Naming Convention
+    
   </span>
   
 
@@ -371,26 +381,29 @@
     
     
     
+    
     <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
+  
   
   <span class="md-ellipsis">
     API Reference
+    
   </span>
   
 
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_4">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             API Reference
           </label>
@@ -406,8 +419,79 @@
       <a href="../payn.configloader/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    ConfigLoader
+    Configuration
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.logging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Logging
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.data_loader/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Data Loader
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.data_schema/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Data Schema
+    
   </span>
   
 
@@ -430,14 +514,14 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
-        
-      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
   
+  
   <span class="md-ellipsis">
     Featurisation
+    
   </span>
   
 
@@ -447,8 +531,10 @@
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
+  
   <span class="md-ellipsis">
     Featurisation
+    
   </span>
   
 
@@ -460,14 +546,36 @@
   
   
   
-    
-  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#featurization-paynfeaturisationfeaturisation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Featurization (payn.Featurisation.Featurisation)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Featurization (payn.Featurisation.Featurisation)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#multi-feature-fingerprinting-mff-reimplementation-paynfeaturisationmfffingerprinter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Multi-Feature Fingerprinting (MFF) Reimplementation (payn.Featurisation.MFFFingerprinter)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#payn.Featurisation.featurisation.Featurisation" class="md-nav__link">
@@ -482,6 +590,15 @@
   <a href="#payn.Featurisation.featurisation.Featurisation.__init__" class="md-nav__link">
     <span class="md-ellipsis">
       __init__
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#payn.Featurisation.featurisation.Featurisation.classify_binary" class="md-nav__link">
+    <span class="md-ellipsis">
+      classify_binary
     </span>
   </a>
   
@@ -506,9 +623,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#payn.Featurisation.featurisation.Featurisation.featurise" class="md-nav__link">
+  <a href="#payn.Featurisation.featurisation.Featurisation.from_config" class="md-nav__link">
     <span class="md-ellipsis">
-      featurise
+      from_config
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#payn.Featurisation.featurisation.Featurisation.transform" class="md-nav__link">
+    <span class="md-ellipsis">
+      transform
     </span>
   </a>
   
@@ -530,32 +656,13 @@
   
   
     <li class="md-nav__item">
-      <a href="../payn.visualisation/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Visualisation
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../payn.splitting/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Data Splitting
+    Splitting Strategy
+    
   </span>
   
 
@@ -575,8 +682,148 @@
       <a href="../payn.spysplitting/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
-    Spy Splitting
+    Spy Injection
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.augmentation_models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Augmentation Models
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.optimization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Optimization
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.recombination/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Data Recombination
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.reg_model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Regression Model
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.evaluator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Evaluation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../payn.visualisation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Visualisation
+    
   </span>
   
 
@@ -600,31 +847,13 @@
   
   
     <li class="md-nav__item">
-      <a href="../../faq/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    FAQ
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-    
-      
-      
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../license/" class="md-nav__link">
         
   
+  
   <span class="md-ellipsis">
     License
+    
   </span>
   
 
@@ -650,14 +879,36 @@
   
   
   
-    
-  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#featurization-paynfeaturisationfeaturisation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Featurization (payn.Featurisation.Featurisation)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Featurization (payn.Featurisation.Featurisation)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#multi-feature-fingerprinting-mff-reimplementation-paynfeaturisationmfffingerprinter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Multi-Feature Fingerprinting (MFF) Reimplementation (payn.Featurisation.MFFFingerprinter)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#payn.Featurisation.featurisation.Featurisation" class="md-nav__link">
@@ -672,6 +923,15 @@
   <a href="#payn.Featurisation.featurisation.Featurisation.__init__" class="md-nav__link">
     <span class="md-ellipsis">
       __init__
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#payn.Featurisation.featurisation.Featurisation.classify_binary" class="md-nav__link">
+    <span class="md-ellipsis">
+      classify_binary
     </span>
   </a>
   
@@ -696,9 +956,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#payn.Featurisation.featurisation.Featurisation.featurise" class="md-nav__link">
+  <a href="#payn.Featurisation.featurisation.Featurisation.from_config" class="md-nav__link">
     <span class="md-ellipsis">
-      featurise
+      from_config
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#payn.Featurisation.featurisation.Featurisation.transform" class="md-nav__link">
+    <span class="md-ellipsis">
+      transform
     </span>
   </a>
   
@@ -719,7 +988,26 @@
                   
 
 
-<h1 id="featurisation-module">Featurisation Module</h1>
+
+  <h1>Featurisation</h1>
+
+<h2 id="featurization-paynfeaturisationfeaturisation">Featurization (<code>payn.Featurisation.Featurisation</code>)</h2>
+<p>Orchestrates the transformation of raw chemical identifiers (SMILES) into machine-readable numerical vectors. It supports a hybrid approach, allowing the generation of new fingerprints (ECFP, MFF) alongside the ingestion of pre-calculated molecular descriptors (e.g., DFT properties).</p>
+<ul>
+<li><strong>Bit Condensation:</strong> Implements a <code>condensed_bits</code> function that automatically identifies and removes bit positions with zero variance across the dataset, reducing feature sparsity and dimensionality without information loss.</li>
+<li><strong>Deterministic Featurization:</strong> The explicit transform pipeline ensures that feature vectors are generated identically for every run given the same configuration.</li>
+<li><strong>Binary Classification:</strong> The pipeline includes a binary classification wrapper (<code>classify_binary</code>) that strictly maps continuous regression targets (e.g., yield %) to binary labels (Negative/Positive) based on a fixed threshold.</li>
+</ul>
+<h3 id="multi-feature-fingerprinting-mff-reimplementation-paynfeaturisationmfffingerprinter">Multi-Feature Fingerprinting (MFF) Reimplementation (<code>payn.Featurisation.MFFFingerprinter</code>)</h3>
+<p>Reimplementation of the feature generation strategy from <em>EasyChemML</em>, designed to maximize information capture by stacking diverse cheminformatics descriptors. </p>
+<p>The MFF vector is a concatenation of the following molecular representations, computed using RDKit:</p>
+<ul>
+<li><strong>Connectivity:</strong> RDKit Fingerprints (branched and linear paths, lengths 2, 4, 6, 8).</li>
+<li><strong>Circular:</strong> Morgan/ECFP fingerprints (radii 0, 2, 4, 6), computed both with standard invariants and feature-based invariants (FCFP).</li>
+<li><strong>Substructure:</strong> Layered Fingerprints (max paths 2, 4, 6, 8) and MACCS Keys (167 bits).</li>
+<li><strong>Topology:</strong> Avalon, Atom Pairs, and Topological Torsion descriptors.</li>
+</ul>
+<p>The final vector length is dynamic, determined by the base <code>bit_length</code> parameter (default 2048) multiplied by the 22 variable-length components, plus the fixed-length MACCS keys. A local caching mechanism (<code>_fingerprint_cache</code>) ensures that identical SMILES strings within a dataset yield identical vectors without redundant computation. Missing data (flagged via <code>absence_flag</code>) is deterministically mapped to a zero-vector of the exact expected length, preserving matrix shape integrity.</p>
 
 
 <div class="doc doc-object doc-class">
@@ -731,6 +1019,132 @@
 
 
         <p>Class for featurising the raw input data.</p>
+<p>Orchestrates the conversion of SMILES strings into numerical vectors (fingerprints)
+and initializes metadata columns based on the configuration.</p>
+
+
+<p><span class="doc-section-title">Attributes:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td><code><span title="payn.Featurisation.featurisation.Featurisation.input_file_path">input_file_path</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Path to the input file.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="payn.Featurisation.featurisation.Featurisation.sheet_name">sheet_name</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Name of the sheet in the input file.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="payn.Featurisation.featurisation.Featurisation.columns">columns</span></code></td>
+            <td>
+                  <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Columns with SMILES to be processed into fingerprints.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="payn.Featurisation.featurisation.Featurisation.method">method</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Fingerprinting method ('ECFP' or 'MFF').</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="payn.Featurisation.featurisation.Featurisation.bit_length">bit_length</span></code></td>
+            <td>
+                  <code><span title="int">int</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Length of fingerprint vector.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="payn.Featurisation.featurisation.Featurisation.radius">radius</span></code></td>
+            <td>
+                  <code><span title="int">int</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Radius of ECFP fingerprint.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="payn.Featurisation.featurisation.Featurisation.condensed_bits">condensed_bits</span></code></td>
+            <td>
+                  <code><span title="bool">bool</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If True, removes invariable bits (all 0s or all 1s).</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="payn.Featurisation.featurisation.Featurisation.combined_features_column_name">combined_features_column_name</span></code></td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Name for the final concatenated feature column.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="payn.Featurisation.featurisation.Featurisation.meta_columns">meta_columns</span></code></td>
+            <td>
+                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Mapping of internal meta keys to column names.</p>
+              </div>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td><code><span title="payn.Featurisation.featurisation.Featurisation.raw_data">raw_data</span></code></td>
+            <td>
+                  <code><span title="pandas.DataFrame">DataFrame</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The loaded raw dataset.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
 
 
 
@@ -739,7 +1153,10 @@
 
               <details class="quote">
                 <summary>Source code in <code>payn\Featurisation\featurisation.py</code></summary>
-                <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 15</span>
+                <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 12</span>
+<span class="normal"> 13</span>
+<span class="normal"> 14</span>
+<span class="normal"> 15</span>
 <span class="normal"> 16</span>
 <span class="normal"> 17</span>
 <span class="normal"> 18</span>
@@ -870,138 +1287,639 @@
 <span class="normal">143</span>
 <span class="normal">144</span>
 <span class="normal">145</span>
-<span class="normal">146</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">class</span> <span class="nc">Featurisation</span><span class="p">:</span>
+<span class="normal">146</span>
+<span class="normal">147</span>
+<span class="normal">148</span>
+<span class="normal">149</span>
+<span class="normal">150</span>
+<span class="normal">151</span>
+<span class="normal">152</span>
+<span class="normal">153</span>
+<span class="normal">154</span>
+<span class="normal">155</span>
+<span class="normal">156</span>
+<span class="normal">157</span>
+<span class="normal">158</span>
+<span class="normal">159</span>
+<span class="normal">160</span>
+<span class="normal">161</span>
+<span class="normal">162</span>
+<span class="normal">163</span>
+<span class="normal">164</span>
+<span class="normal">165</span>
+<span class="normal">166</span>
+<span class="normal">167</span>
+<span class="normal">168</span>
+<span class="normal">169</span>
+<span class="normal">170</span>
+<span class="normal">171</span>
+<span class="normal">172</span>
+<span class="normal">173</span>
+<span class="normal">174</span>
+<span class="normal">175</span>
+<span class="normal">176</span>
+<span class="normal">177</span>
+<span class="normal">178</span>
+<span class="normal">179</span>
+<span class="normal">180</span>
+<span class="normal">181</span>
+<span class="normal">182</span>
+<span class="normal">183</span>
+<span class="normal">184</span>
+<span class="normal">185</span>
+<span class="normal">186</span>
+<span class="normal">187</span>
+<span class="normal">188</span>
+<span class="normal">189</span>
+<span class="normal">190</span>
+<span class="normal">191</span>
+<span class="normal">192</span>
+<span class="normal">193</span>
+<span class="normal">194</span>
+<span class="normal">195</span>
+<span class="normal">196</span>
+<span class="normal">197</span>
+<span class="normal">198</span>
+<span class="normal">199</span>
+<span class="normal">200</span>
+<span class="normal">201</span>
+<span class="normal">202</span>
+<span class="normal">203</span>
+<span class="normal">204</span>
+<span class="normal">205</span>
+<span class="normal">206</span>
+<span class="normal">207</span>
+<span class="normal">208</span>
+<span class="normal">209</span>
+<span class="normal">210</span>
+<span class="normal">211</span>
+<span class="normal">212</span>
+<span class="normal">213</span>
+<span class="normal">214</span>
+<span class="normal">215</span>
+<span class="normal">216</span>
+<span class="normal">217</span>
+<span class="normal">218</span>
+<span class="normal">219</span>
+<span class="normal">220</span>
+<span class="normal">221</span>
+<span class="normal">222</span>
+<span class="normal">223</span>
+<span class="normal">224</span>
+<span class="normal">225</span>
+<span class="normal">226</span>
+<span class="normal">227</span>
+<span class="normal">228</span>
+<span class="normal">229</span>
+<span class="normal">230</span>
+<span class="normal">231</span>
+<span class="normal">232</span>
+<span class="normal">233</span>
+<span class="normal">234</span>
+<span class="normal">235</span>
+<span class="normal">236</span>
+<span class="normal">237</span>
+<span class="normal">238</span>
+<span class="normal">239</span>
+<span class="normal">240</span>
+<span class="normal">241</span>
+<span class="normal">242</span>
+<span class="normal">243</span>
+<span class="normal">244</span>
+<span class="normal">245</span>
+<span class="normal">246</span>
+<span class="normal">247</span>
+<span class="normal">248</span>
+<span class="normal">249</span>
+<span class="normal">250</span>
+<span class="normal">251</span>
+<span class="normal">252</span>
+<span class="normal">253</span>
+<span class="normal">254</span>
+<span class="normal">255</span>
+<span class="normal">256</span>
+<span class="normal">257</span>
+<span class="normal">258</span>
+<span class="normal">259</span>
+<span class="normal">260</span>
+<span class="normal">261</span>
+<span class="normal">262</span>
+<span class="normal">263</span>
+<span class="normal">264</span>
+<span class="normal">265</span>
+<span class="normal">266</span>
+<span class="normal">267</span>
+<span class="normal">268</span>
+<span class="normal">269</span>
+<span class="normal">270</span>
+<span class="normal">271</span>
+<span class="normal">272</span>
+<span class="normal">273</span>
+<span class="normal">274</span>
+<span class="normal">275</span>
+<span class="normal">276</span>
+<span class="normal">277</span>
+<span class="normal">278</span>
+<span class="normal">279</span>
+<span class="normal">280</span>
+<span class="normal">281</span>
+<span class="normal">282</span>
+<span class="normal">283</span>
+<span class="normal">284</span>
+<span class="normal">285</span>
+<span class="normal">286</span>
+<span class="normal">287</span>
+<span class="normal">288</span>
+<span class="normal">289</span>
+<span class="normal">290</span>
+<span class="normal">291</span>
+<span class="normal">292</span>
+<span class="normal">293</span>
+<span class="normal">294</span>
+<span class="normal">295</span>
+<span class="normal">296</span>
+<span class="normal">297</span>
+<span class="normal">298</span>
+<span class="normal">299</span>
+<span class="normal">300</span>
+<span class="normal">301</span>
+<span class="normal">302</span>
+<span class="normal">303</span>
+<span class="normal">304</span>
+<span class="normal">305</span>
+<span class="normal">306</span>
+<span class="normal">307</span>
+<span class="normal">308</span>
+<span class="normal">309</span>
+<span class="normal">310</span>
+<span class="normal">311</span>
+<span class="normal">312</span>
+<span class="normal">313</span>
+<span class="normal">314</span>
+<span class="normal">315</span>
+<span class="normal">316</span>
+<span class="normal">317</span>
+<span class="normal">318</span>
+<span class="normal">319</span>
+<span class="normal">320</span>
+<span class="normal">321</span>
+<span class="normal">322</span>
+<span class="normal">323</span>
+<span class="normal">324</span>
+<span class="normal">325</span>
+<span class="normal">326</span>
+<span class="normal">327</span>
+<span class="normal">328</span>
+<span class="normal">329</span>
+<span class="normal">330</span>
+<span class="normal">331</span>
+<span class="normal">332</span>
+<span class="normal">333</span>
+<span class="normal">334</span>
+<span class="normal">335</span>
+<span class="normal">336</span>
+<span class="normal">337</span>
+<span class="normal">338</span>
+<span class="normal">339</span>
+<span class="normal">340</span>
+<span class="normal">341</span>
+<span class="normal">342</span>
+<span class="normal">343</span>
+<span class="normal">344</span>
+<span class="normal">345</span>
+<span class="normal">346</span>
+<span class="normal">347</span>
+<span class="normal">348</span>
+<span class="normal">349</span>
+<span class="normal">350</span>
+<span class="normal">351</span>
+<span class="normal">352</span>
+<span class="normal">353</span>
+<span class="normal">354</span>
+<span class="normal">355</span>
+<span class="normal">356</span>
+<span class="normal">357</span>
+<span class="normal">358</span>
+<span class="normal">359</span>
+<span class="normal">360</span>
+<span class="normal">361</span>
+<span class="normal">362</span>
+<span class="normal">363</span>
+<span class="normal">364</span>
+<span class="normal">365</span>
+<span class="normal">366</span>
+<span class="normal">367</span>
+<span class="normal">368</span>
+<span class="normal">369</span>
+<span class="normal">370</span>
+<span class="normal">371</span>
+<span class="normal">372</span>
+<span class="normal">373</span>
+<span class="normal">374</span>
+<span class="normal">375</span>
+<span class="normal">376</span>
+<span class="normal">377</span>
+<span class="normal">378</span>
+<span class="normal">379</span>
+<span class="normal">380</span>
+<span class="normal">381</span>
+<span class="normal">382</span>
+<span class="normal">383</span>
+<span class="normal">384</span>
+<span class="normal">385</span>
+<span class="normal">386</span>
+<span class="normal">387</span>
+<span class="normal">388</span>
+<span class="normal">389</span>
+<span class="normal">390</span>
+<span class="normal">391</span>
+<span class="normal">392</span>
+<span class="normal">393</span>
+<span class="normal">394</span>
+<span class="normal">395</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Featurisation</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
 <span class="sd">    Class for featurising the raw input data.</span>
+
+<span class="sd">    Orchestrates the conversion of SMILES strings into numerical vectors (fingerprints)</span>
+<span class="sd">    and initializes metadata columns based on the configuration.</span>
+
+<span class="sd">    Attributes:</span>
+<span class="sd">        input_file_path (str): Path to the input file.</span>
+<span class="sd">        sheet_name (str): Name of the sheet in the input file.</span>
+<span class="sd">        columns (List[str]): Columns with SMILES to be processed into fingerprints.</span>
+<span class="sd">        method (str): Fingerprinting method (&#39;ECFP&#39; or &#39;MFF&#39;).</span>
+<span class="sd">        bit_length (int): Length of fingerprint vector.</span>
+<span class="sd">        radius (int): Radius of ECFP fingerprint.</span>
+<span class="sd">        condensed_bits (bool): If True, removes invariable bits (all 0s or all 1s).</span>
+<span class="sd">        combined_features_column_name (str): Name for the final concatenated feature column.</span>
+<span class="sd">        meta_columns (Dict[str, str]): Mapping of internal meta keys to column names.</span>
+<span class="sd">        raw_data (pd.DataFrame): The loaded raw dataset.</span>
 <span class="sd">    &quot;&quot;&quot;</span>
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_file_path</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">columns</span><span class="p">:</span> <span class="nb">list</span><span class="p">,</span> <span class="n">method</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;ECFP&#39;</span><span class="p">,</span> <span class="n">bit_length</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1024</span><span class="p">,</span> <span class="n">radius</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">2</span><span class="p">,</span> <span class="n">condensed_bits</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span> <span class="n">n_jobs</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">10</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_file_path</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+                 <span class="n">sheet_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+                 <span class="n">columns</span><span class="p">:</span> <span class="nb">list</span><span class="p">,</span>
+                 <span class="n">combined_feature_column_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+                 <span class="n">method</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;ECFP&#39;</span><span class="p">,</span>
+                 <span class="n">bit_length</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">2048</span><span class="p">,</span>
+                 <span class="n">radius</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">2</span><span class="p">,</span>
+                 <span class="n">condensed_bits</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
+                 <span class="n">meta_columns</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                 <span class="n">regression_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                 <span class="n">classification_threshold</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                 <span class="n">yield_limit</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                 <span class="n">absence_flag</span><span class="p">:</span> <span class="nb">list</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                 <span class="n">bin_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                 <span class="n">application_mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                 <span class="n">existing_feature_columns</span><span class="p">:</span> <span class="nb">list</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+                 <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
 <span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
 <span class="sd">        Initialize the Featurisation class.</span>
 <span class="sd">        Args:</span>
 <span class="sd">            input_file_path (str): Path to the input file.</span>
-<span class="sd">            columns (list): Columns with SMILES to be processed to fingerprints.</span>
+<span class="sd">            sheet_name (str): Name of the sheet in the input file.</span>
+<span class="sd">            columns (list): Columns with SMILES to be processed into fingerprints.</span>
+<span class="sd">            combined_feature_column_name (str): Name for the final concatenated feature column.</span>
 <span class="sd">            method (str): Fingerprinting method (&#39;ECFP&#39; or &#39;MFF&#39;).</span>
-<span class="sd">            bit_length (int, optional): Length of ECFP fingerprint or parts of MFF fingerprint.</span>
+<span class="sd">            bit_length (int, optional): Length of ECFP fingerprint.</span>
 <span class="sd">            radius (int, optional): Radius of ECFP fingerprint.</span>
-<span class="sd">            condensed_bits (bool, optional): Deletion of invariable bits.</span>
-<span class="sd">            n_jobs (int, optional): Number of parallel jobs.</span>
-<span class="sd">            **kwargs: Additional keyword arguments for the data importer (e.g. sheet_name, header, etc. for Excel files).</span>
+<span class="sd">            condensed_bits (bool, optional): Remove invariable bits across the dataset.</span>
+<span class="sd">            meta_columns (dict, optional): Dictionary of meta column names. Defaults to standard keys if None.</span>
+<span class="sd">            regression_column_name (str, optional): Column name for regression target.</span>
+<span class="sd">            classification_threshold (float, optional): Threshold for binary classification.</span>
+<span class="sd">            yield_limit (float, optional): Yield limit for classification.</span>
+<span class="sd">            absence_flag (str, optional): Values indicationg missing / invalid data.</span>
+<span class="sd">            bin_column_name (str, optional): Column name for binary classification.</span>
+<span class="sd">            application_mode (str, optional): Application mode (e.g. &#39;training&#39; or &#39;inference&#39;).</span>
+<span class="sd">            existing_feature_columns (str, optional): Use of existing (DFT) features instead of generating new within this featurisation.</span>
+<span class="sd">            **kwargs: Additional parameters for DataLoader.</span>
 <span class="sd">        Raises:</span>
 <span class="sd">            ValueError: If the method is not &#39;ECFP&#39; or &#39;MFF&#39;.</span>
 
-
 <span class="sd">        &quot;&quot;&quot;</span>
+
         <span class="bp">self</span><span class="o">.</span><span class="n">input_file_path</span> <span class="o">=</span> <span class="n">input_file_path</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">sheet_name</span> <span class="o">=</span> <span class="n">sheet_name</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">columns</span> <span class="o">=</span> <span class="n">columns</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">method</span> <span class="o">=</span> <span class="n">method</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">bit_length</span> <span class="o">=</span> <span class="n">bit_length</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">radius</span> <span class="o">=</span> <span class="n">radius</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">condensed_bits</span> <span class="o">=</span> <span class="n">condensed_bits</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">n_jobs</span> <span class="o">=</span> <span class="n">n_jobs</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">combined_features_column_name</span> <span class="o">=</span> <span class="n">combined_feature_column_name</span>
+        <span class="k">if</span> <span class="n">meta_columns</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">meta_columns</span> <span class="o">=</span> <span class="p">{</span>
+                <span class="s2">&quot;meta_true_label_bin&quot;</span><span class="p">:</span> <span class="s2">&quot;true_bin&quot;</span><span class="p">,</span>
+                <span class="s2">&quot;meta_mod_label_bin&quot;</span><span class="p">:</span> <span class="s2">&quot;mod_bin&quot;</span><span class="p">,</span>
+                <span class="s2">&quot;meta_data_point_role&quot;</span><span class="p">:</span> <span class="s2">&quot;augm_role&quot;</span><span class="p">,</span>
+                <span class="s2">&quot;meta_data_point_reg_role&quot;</span><span class="p">:</span> <span class="s2">&quot;reg_role&quot;</span><span class="p">,</span>
+            <span class="p">}</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">meta_columns</span> <span class="o">=</span> <span class="n">meta_columns</span>
+
+        <span class="c1"># Optional parameters for classification; if not provided, they can be set later.</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">regression_column_name</span> <span class="o">=</span> <span class="n">regression_column_name</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">classification_threshold</span> <span class="o">=</span> <span class="n">classification_threshold</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">yield_limit</span> <span class="o">=</span> <span class="n">yield_limit</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">absence_flag</span> <span class="o">=</span> <span class="n">absence_flag</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">bin_column_name</span> <span class="o">=</span> <span class="n">bin_column_name</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">application_mode</span> <span class="o">=</span> <span class="n">application_mode</span>
+        <span class="c1"># Load raw data immediately</span>
         <span class="n">data_loader</span> <span class="o">=</span> <span class="n">DataLoader</span><span class="p">(</span><span class="n">input_file_path</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">raw_data</span> <span class="o">=</span> <span class="n">data_loader</span><span class="o">.</span><span class="n">load_data</span><span class="p">()</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">featurised_df</span> <span class="o">=</span> <span class="kc">None</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">featurise</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">existing_feature_columns</span> <span class="o">=</span> <span class="n">existing_feature_columns</span>
 
-
-
-    <span class="k">def</span> <span class="nf">featurise</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">from_config</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">config</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">&quot;Featurisation&quot;</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Determine the featurisation method and process the imported data.</span>
+<span class="sd">        Alternative constructor that extracts parameters from a config object.</span>
 
-<span class="sd">        Returns:</span>
-<span class="sd">            pd.DataFrame: Featurised data.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;ecfp&#39;</span><span class="p">:</span>
-            <span class="bp">self</span><span class="o">.</span><span class="n">featurised_df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_featurise_ECFP</span><span class="p">()</span>
-        <span class="k">elif</span> <span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;mff&#39;</span><span class="p">:</span>
-            <span class="bp">self</span><span class="o">.</span><span class="n">featurised_df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_featurise_MFF</span><span class="p">()</span>
-        <span class="k">else</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Invalid method: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="si">}</span><span class="s2">. Please choose &#39;ECFP&#39; or &#39;MFF&#39;.&quot;</span><span class="p">)</span>
+<span class="sd">        This factory method promotes the &quot;Config as Code&quot; pattern, ensuring</span>
+<span class="sd">        consistent initialization from the central configuration dictionary.</span>
 
-
-    <span class="k">def</span> <span class="nf">_featurise_ECFP</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Featurise the input data as SMILES with the ECFP fingerprint.</span>
 <span class="sd">        Args:</span>
-<span class="sd">            None.</span>
+<span class="sd">            config: The global configuration dictionary.</span>
+<span class="sd">            **kwargs: Additional overrides.</span>
 
 <span class="sd">        Returns:</span>
-<span class="sd">            pd.DataFrame: Featurised data.</span>
-
-<span class="sd">        Raises:</span>
-<span class="sd">            ValueError: If a specified column is not found in the dataset.</span>
+<span class="sd">            An instance of Featurisation initialized from the config.</span>
 <span class="sd">        &quot;&quot;&quot;</span>
-
-        <span class="n">featurised_df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">raw_data</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
-
-        <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
-            <span class="k">if</span> <span class="n">col</span> <span class="ow">not</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">raw_data</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
-                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Column </span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2"> not found in the input data.&quot;</span><span class="p">)</span>
-
-            <span class="n">fingerprint_series</span> <span class="o">=</span> <span class="n">featurised_df</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
-            <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="nb">list</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">convert_to_morgan_fingerprints</span><span class="p">(</span><span class="n">Chem</span><span class="o">.</span><span class="n">MolFromSmiles</span><span class="p">(</span><span class="n">x</span><span class="p">),</span> <span class="n">radius</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">radius</span><span class="p">,</span> <span class="n">bit_length</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">bit_length</span><span class="p">)))</span>
-
-            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">condensed_bits</span><span class="p">:</span>
-                <span class="n">featurised_df</span><span class="p">[</span><span class="s1">&#39;FP_&#39;</span> <span class="o">+</span> <span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">condense_bits</span><span class="p">(</span><span class="n">fingerprint_series</span><span class="p">)</span>
-            <span class="k">else</span><span class="p">:</span>
-                <span class="n">featurised_df</span><span class="p">[</span><span class="s1">&#39;FP_&#39;</span> <span class="o">+</span> <span class="n">col</span><span class="p">]</span> <span class="o">=</span> <span class="n">fingerprint_series</span>
-
-        <span class="c1"># Combine all fingerprints into a single &quot;combined_FP&quot; column</span>
-        <span class="n">featurised_df</span><span class="p">[</span><span class="s1">&#39;FP_combined&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">featurised_df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
-            <span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="nb">sum</span><span class="p">([</span><span class="n">row</span><span class="p">[</span><span class="s1">&#39;FP_&#39;</span> <span class="o">+</span> <span class="n">col</span><span class="p">]</span> <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">columns</span><span class="p">],</span> <span class="p">[]),</span>
-            <span class="n">axis</span><span class="o">=</span><span class="mi">1</span>
+        <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span>
+            <span class="n">input_file_path</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">][</span><span class="s2">&quot;file_path&quot;</span><span class="p">],</span>
+            <span class="n">sheet_name</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">][</span><span class="s2">&quot;sheet_name&quot;</span><span class="p">],</span>
+            <span class="n">columns</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">][</span><span class="s2">&quot;input_columns&quot;</span><span class="p">],</span>
+            <span class="n">method</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">][</span><span class="s2">&quot;method&quot;</span><span class="p">],</span>
+            <span class="n">bit_length</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">][</span><span class="s2">&quot;ECFP_bit_length&quot;</span><span class="p">],</span>
+            <span class="n">radius</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">][</span><span class="s2">&quot;ECFP_radius&quot;</span><span class="p">],</span>
+            <span class="n">condensed_bits</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">][</span><span class="s2">&quot;condense_bits&quot;</span><span class="p">],</span>
+            <span class="n">combined_feature_column_name</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">][</span><span class="s2">&quot;combined_features_column_name&quot;</span><span class="p">],</span>
+            <span class="n">meta_columns</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;meta_columns&quot;</span><span class="p">],</span>
+            <span class="n">regression_column_name</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;target_column&quot;</span><span class="p">),</span>
+            <span class="n">classification_threshold</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;yield_classification_threshold&quot;</span><span class="p">),</span>
+            <span class="n">yield_limit</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">][</span><span class="s2">&quot;yield_limit&quot;</span><span class="p">],</span>
+            <span class="n">absence_flag</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">][</span><span class="s2">&quot;absence_flag&quot;</span><span class="p">],</span>
+            <span class="n">bin_column_name</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;meta_columns&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;meta_true_label_bin&quot;</span><span class="p">),</span>
+            <span class="n">application_mode</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;general&quot;</span><span class="p">][</span><span class="s2">&quot;usage_mode&quot;</span><span class="p">],</span>
+            <span class="n">existing_feature_columns</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;existing_feature_columns&quot;</span><span class="p">,</span> <span class="p">[]),</span>
+            <span class="o">**</span><span class="n">kwargs</span>
         <span class="p">)</span>
 
-        <span class="k">return</span> <span class="n">featurised_df</span>
-
-    <span class="k">def</span> <span class="nf">_featurise_MFF</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">transform</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
 <span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Placeholder for the MFF featurisation method.</span>
-<span class="sd">        # Implement the MFF logic here</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">raise</span> <span class="ne">NotImplementedError</span>
-        <span class="k">pass</span>  <span class="c1"># Implement this based on EasyChemML requirements or logic</span>
+<span class="sd">        Orchestrate the complete featurisation pipeline.</span>
 
-    <span class="k">def</span> <span class="nf">condense_bits</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fingerprint_series</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Condense the fingerprint data by removing invariable bits (bits that are always 0 or 1).</span>
-<span class="sd">        Args:</span>
-<span class="sd">            fingerprint_series (pd.Series): Series where each entry is a list representing a fingerprint.</span>
+<span class="sd">        1. Identifies columns needing feature generation vs. existing features.</span>
+<span class="sd">        2. Applies the selected method (ECFP/MFF) to generate fingerprints.</span>
+<span class="sd">        3. Parses existing feature columns (e.g. from string representations).</span>
+<span class="sd">        4. Combines all feature vectors into a single column.</span>
+<span class="sd">        5. Initializes metadata columns.</span>
+
 <span class="sd">        Returns:</span>
-<span class="sd">            pd.Series: A new Series with invariable bits removed from each list/vector.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">            The fully featurised DataFrame.</span>
 
-        <span class="c1"># Expand fingerprint lists into indicvidual columns</span>
+<span class="sd">        Raises:</span>
+<span class="sd">            ValueError: If the configured default featurisation method is unknown.</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="c1"># Step 1: Initialization</span>
+        <span class="n">df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">raw_data</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+        <span class="n">all_fp_columns</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+
+        <span class="c1"># Step 2: Determine which columns to process with which method.</span>
+        <span class="n">generated_cols</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">columns</span>
+        <span class="n">existing_cols</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">existing_feature_columns</span>
+
+        <span class="c1"># Step 3: Process Existing Features</span>
+        <span class="k">if</span> <span class="n">existing_cols</span><span class="p">:</span>
+            <span class="n">df</span><span class="p">,</span> <span class="n">existing_fp_cols</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_apply_existing_features</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">columns_to_process</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="n">existing_cols</span><span class="p">))</span>
+            <span class="n">all_fp_columns</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">existing_fp_cols</span><span class="p">)</span>
+
+        <span class="c1"># Step 4: Process Generated Features</span>
+        <span class="k">if</span> <span class="n">generated_cols</span><span class="p">:</span>
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;ecfp&#39;</span><span class="p">:</span>
+                <span class="n">df</span><span class="p">,</span> <span class="n">generated_fp_cols</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_featurise_ECFP</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">columns_to_process</span><span class="o">=</span><span class="n">generated_cols</span><span class="p">)</span>
+                <span class="n">all_fp_columns</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">generated_fp_cols</span><span class="p">)</span>
+            <span class="k">elif</span> <span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;mff&#39;</span><span class="p">:</span>
+                <span class="n">df</span><span class="p">,</span> <span class="n">generated_fp_cols</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_featurise_MFF</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">columns_to_process</span><span class="o">=</span><span class="n">generated_cols</span><span class="p">)</span>
+                <span class="n">all_fp_columns</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">generated_fp_cols</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Invalid method: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="si">}</span><span class="s2">. Please choose &#39;ECFP&#39; or &#39;MFF&#39;.&quot;</span><span class="p">)</span>
+
+        <span class="c1"># Combination of all Fingerprints</span>
+        <span class="k">if</span> <span class="n">all_fp_columns</span><span class="p">:</span>
+            <span class="n">df</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">combined_features_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
+                <span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="nb">sum</span><span class="p">([</span><span class="n">row</span><span class="p">[</span><span class="n">fp_col</span><span class="p">]</span> <span class="k">for</span> <span class="n">fp_col</span> <span class="ow">in</span> <span class="n">all_fp_columns</span><span class="p">],</span> <span class="p">[]),</span>
+                <span class="n">axis</span><span class="o">=</span><span class="mi">1</span>
+            <span class="p">)</span>
+
+        <span class="c1"># Step 6: Final initializations</span>
+        <span class="n">df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_initialize_meta_columns</span><span class="p">(</span><span class="n">df</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">df</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_initialize_meta_columns</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">df</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Initializes the metadata columns for the featurised data.</span>
+<span class="sd">        For each meta column specified in the config, if it is not present,</span>
+<span class="sd">        it is added and initialized with NaN.</span>
+<span class="sd">        Args:</span>
+<span class="sd">            df (pd.DataFrame): DataFrame to update.</span>
+<span class="sd">        Returns:</span>
+<span class="sd">            pd.DataFrame: New DataFrame with meta columns initialized.</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">column_name</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">meta_columns</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="k">if</span> <span class="n">column_name</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+                <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="o">**</span><span class="p">{</span><span class="n">column_name</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">})</span>
+        <span class="k">return</span> <span class="n">df</span>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_featurise_ECFP</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">df</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">columns_to_process</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]]:</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Featurise the input data using ECFP fingerprinting.</span>
+<span class="sd">        Args:</span>
+<span class="sd">            df: The input DataFrame to which new feature columns will be added.</span>
+<span class="sd">            columns_to_process: List of column names containing SMILES to featurise.</span>
+
+<span class="sd">        Returns:</span>
+<span class="sd">            Tuple containing the modified DataFrame and a list of new feature column names.</span>
+
+<span class="sd">        Raises:</span>
+<span class="sd">            ValueError: If a specified column is not found.</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">new_fp_columns</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">columns_to_process</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">col</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Column </span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2"> not found in the input data.&quot;</span><span class="p">)</span>
+
+            <span class="n">fingerprint_series</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="nb">list</span><span class="p">(</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">convert_to_morgan_fingerprints</span><span class="p">(</span><span class="n">smile</span><span class="o">=</span><span class="n">x</span><span class="p">,</span> <span class="n">radius</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">radius</span><span class="p">,</span> <span class="n">bit_length</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">bit_length</span><span class="p">)))</span>
+            <span class="n">fp_col_name</span> <span class="o">=</span> <span class="s1">&#39;FP_&#39;</span> <span class="o">+</span> <span class="n">col</span>
+
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">condensed_bits</span><span class="p">:</span>
+                <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="o">**</span><span class="p">{</span><span class="n">fp_col_name</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">condense_bits</span><span class="p">(</span><span class="n">fingerprint_series</span><span class="p">)})</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="o">**</span><span class="p">{</span><span class="n">fp_col_name</span><span class="p">:</span> <span class="n">fingerprint_series</span><span class="p">})</span>
+            <span class="n">new_fp_columns</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">fp_col_name</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="n">df</span><span class="p">,</span> <span class="n">new_fp_columns</span>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_featurise_MFF</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">df</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">columns_to_process</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]]:</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Featurise the input data using the custom RDKit-based MFF implementation.</span>
+
+<span class="sd">        Args:</span>
+<span class="sd">            df: The input DataFrame.</span>
+<span class="sd">            columns_to_process: List of column names containing SMILES.</span>
+
+<span class="sd">        Returns:</span>
+<span class="sd">            Tuple containing the modified DataFrame and a list of new feature column names.</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">new_fp_columns</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="n">fingerprinter</span> <span class="o">=</span> <span class="n">MFFFingerprinter</span><span class="p">(</span><span class="n">bit_length</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">bit_length</span><span class="p">,</span> <span class="n">absence_flag</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">absence_flag</span><span class="p">)</span>
+
+        <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">columns_to_process</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">col</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Column &#39;</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2">&#39; not found in input data.&quot;</span><span class="p">)</span>
+
+            <span class="n">smiles_list</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+            <span class="n">fingerprints</span> <span class="o">=</span> <span class="n">fingerprinter</span><span class="o">.</span><span class="n">featurise</span><span class="p">(</span><span class="n">smiles_list</span><span class="p">)</span>
+            <span class="n">fp_col_name</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;FP_</span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2">&quot;</span>
+
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">condensed_bits</span><span class="p">:</span>
+                <span class="n">fp_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">fingerprints</span><span class="p">)</span>
+                <span class="c1"># Keep columns that are not all 0s AND not all 1s</span>
+                <span class="n">fp_df</span> <span class="o">=</span> <span class="n">fp_df</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="p">(</span><span class="n">fp_df</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">fp_df</span> <span class="o">!=</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)]</span>
+                <span class="n">df</span><span class="p">[</span><span class="n">fp_col_name</span><span class="p">]</span> <span class="o">=</span> <span class="n">fp_df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="nb">list</span><span class="p">(</span><span class="n">row</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">df</span><span class="p">[</span><span class="n">fp_col_name</span><span class="p">]</span> <span class="o">=</span> <span class="n">fingerprints</span>
+
+            <span class="n">new_fp_columns</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">fp_col_name</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">df</span><span class="p">,</span> <span class="n">new_fp_columns</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">condense_bits</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fingerprint_series</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Condense the fingerprint data by removing invariable bits.</span>
+
+<span class="sd">        Removes bits (columns in the feature vector) that are constant (all 0 or all 1)</span>
+<span class="sd">        across the entire provided Series.</span>
+
+<span class="sd">        Args:</span>
+<span class="sd">            fingerprint_series: Series where each entry is a list representing a fingerprint.</span>
+
+<span class="sd">        Returns:</span>
+<span class="sd">            A new Series with invariable bits removed.</span>
+
+<span class="sd">        Warning:</span>
+<span class="sd">            If this method is applied to separate data splits (e.g., train vs test)</span>
+<span class="sd">            independently, it may result in feature vectors of different lengths.</span>
+<span class="sd">            Ensure this is called on the global dataset before splitting.</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="c1"># Expand fingerprint lists into separate columns</span>
         <span class="n">expanded_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">fingerprint_series</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
-
-        <span class="c1"># Remove columns that are invariant (all are 0s or 1s)</span>
+        <span class="c1"># Remove columns that are invariant (all 0s or all 1s)</span>
         <span class="n">variable_bits_df</span> <span class="o">=</span> <span class="n">expanded_df</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="p">(</span><span class="n">expanded_df</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">expanded_df</span> <span class="o">!=</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)]</span>
+        <span class="c1"># Convert rows back to lists</span>
+        <span class="k">return</span> <span class="n">variable_bits_df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="nb">list</span><span class="p">(</span><span class="n">row</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
 
-        <span class="c1"># variable_bits_df = expanded_df.loc[:, (expanded_df != 0).any(axis=0)]  # Remove all-zero columns</span>
-        <span class="c1"># variable_bits_df = variable_bits_df.loc[:, (variable_bits_df != 1).any(axis=0)]  # Remove all-one columns</span>
-
-        <span class="c1"># Reconvert rows to lists or vectors</span>
-        <span class="n">condensed_df</span> <span class="o">=</span> <span class="n">variable_bits_df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="nb">list</span><span class="p">(</span><span class="n">row</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-
-        <span class="k">return</span> <span class="n">condensed_df</span>
-
-    <span class="k">def</span> <span class="nf">convert_to_morgan_fingerprints</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">mol</span><span class="p">:</span> <span class="n">Chem</span><span class="o">.</span><span class="n">Mol</span><span class="p">,</span> <span class="n">radius</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">bit_length</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">:</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">convert_to_morgan_fingerprints</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">smile</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">radius</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">bit_length</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="nb">int</span><span class="p">]:</span>
 <span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">        Convert a molecule to Morgan fingerprints.</span>
+<span class="sd">        Convert a SMILES string to Morgan fingerprints.</span>
 <span class="sd">        Args:</span>
-<span class="sd">            mol (Chem.Mol): RDKit molecule object.</span>
-<span class="sd">            radius (int): Radius of the fingerprint.</span>
-<span class="sd">            bit_length (int): Length of the fingerprint.</span>
+<span class="sd">            smile (str): SMILES string.</span>
+<span class="sd">            radius (int): Fingerprint radius.</span>
+<span class="sd">            bit_length (int): Fingerprint size.</span>
 <span class="sd">        Returns:</span>
-<span class="sd">            list: List of Morgan fingerprints.</span>
+<span class="sd">            list: List representation of the fingerprint.</span>
+<span class="sd">        Raises:</span>
+<span class="sd">            ValueError: If the molecule is invalid.</span>
 <span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">if</span> <span class="n">mol</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
-            <span class="n">mfpgen</span> <span class="o">=</span> <span class="n">rdFingerprintGenerator</span><span class="o">.</span><span class="n">GetMorganGenerator</span><span class="p">(</span><span class="n">radius</span><span class="o">=</span><span class="n">radius</span><span class="p">,</span> <span class="n">fpSize</span><span class="o">=</span><span class="n">bit_length</span><span class="p">)</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">absence_flag</span> <span class="ow">and</span> <span class="n">smile</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">absence_flag</span><span class="p">:</span>
+            <span class="k">return</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">bit_length</span>
 
-        <span class="k">else</span><span class="p">:</span>
+        <span class="n">mol</span> <span class="o">=</span> <span class="n">Chem</span><span class="o">.</span><span class="n">MolFromSmiles</span><span class="p">(</span><span class="n">smile</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">mol</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Invalid molecule object.&quot;</span><span class="p">)</span>
+        <span class="n">mfpgen</span> <span class="o">=</span> <span class="n">rdFingerprintGenerator</span><span class="o">.</span><span class="n">GetMorganGenerator</span><span class="p">(</span><span class="n">radius</span><span class="o">=</span><span class="n">radius</span><span class="p">,</span> <span class="n">fpSize</span><span class="o">=</span><span class="n">bit_length</span><span class="p">)</span>
         <span class="k">return</span> <span class="nb">list</span><span class="p">(</span><span class="n">mfpgen</span><span class="o">.</span><span class="n">GetFingerprint</span><span class="p">(</span><span class="n">mol</span><span class="p">))</span>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">classify_binary</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span>
+        <span class="n">regression_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">classification_threshold</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">bin_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">labels</span><span class="p">:</span> <span class="nb">list</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+        <span class="n">schema</span><span class="p">:</span> <span class="n">DataSchema</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+        <span class="n">mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Convert regression target values into binary classification labels.</span>
+
+<span class="sd">        Assumes regression values are mapped to a binary outcome based on a threshold.</span>
+
+<span class="sd">        Args:</span>
+<span class="sd">            regression_column_name: Column containing target values.</span>
+<span class="sd">            classification_threshold: Fraction threshold (e.g. 0.2 for 20% yield).</span>
+<span class="sd">            bin_column_name: Column name to store binary labels.</span>
+<span class="sd">            labels: Two labels corresponding to the bins [negative, positive].</span>
+<span class="sd">            schema: Data schema for validating operations on dataframes.</span>
+<span class="sd">            mode: Application mode (&#39;training&#39; or &#39;inference&#39;).</span>
+
+<span class="sd">        Returns:</span>
+<span class="sd">            A new DataFrame with an added binary classification column.</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">regression_column_name</span> <span class="o">=</span> <span class="n">regression_column_name</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">regression_column_name</span>
+        <span class="n">classification_threshold</span> <span class="o">=</span> <span class="n">classification_threshold</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">classification_threshold</span>
+        <span class="n">bin_column_name</span> <span class="o">=</span> <span class="n">bin_column_name</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">bin_column_name</span>
+
+        <span class="k">if</span> <span class="n">regression_column_name</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">classification_threshold</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Regression column or threshold not specified for binary classification.&quot;</span><span class="p">)</span>
+        <span class="n">df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">transform</span><span class="p">()</span>  <span class="c1"># Get the immutable featurised dataframe</span>
+
+        <span class="n">threshold_value</span> <span class="o">=</span> <span class="n">classification_threshold</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">yield_limit</span>  <span class="c1"># Convert fraction to percentage scale</span>
+
+        <span class="c1"># Create binary bins and assign labels</span>
+        <span class="n">max_yield</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="n">regression_column_name</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+        <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="o">**</span><span class="p">{</span>
+            <span class="n">bin_column_name</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">cut</span><span class="p">(</span>
+                <span class="n">df</span><span class="p">[</span><span class="n">regression_column_name</span><span class="p">],</span>
+                <span class="n">bins</span><span class="o">=</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="n">threshold_value</span><span class="p">,</span> <span class="n">max_yield</span><span class="p">],</span>
+                <span class="n">labels</span><span class="o">=</span><span class="n">labels</span><span class="p">,</span>
+                <span class="n">right</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                <span class="n">include_lowest</span><span class="o">=</span><span class="kc">True</span>
+            <span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+        <span class="p">})</span>
+        <span class="k">if</span> <span class="n">schema</span><span class="p">:</span>
+            <span class="n">validate_dataframe</span><span class="p">(</span><span class="n">df</span><span class="o">=</span><span class="n">df</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="n">schema</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="n">mode</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="n">df</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_apply_existing_features</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">df</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">columns_to_process</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]]:</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">        Process columns that contain pre-computed features.</span>
+
+<span class="sd">        Parses string-literals of lists (e.g., &quot;[0, 1, 0...]&quot;) into actual list objects.</span>
+
+<span class="sd">        Args:</span>
+<span class="sd">            df: The input DataFrame.</span>
+<span class="sd">            columns_to_process: List of column names containing features strings.</span>
+
+<span class="sd">        Returns:</span>
+<span class="sd">            Tuple containing the modified DataFrame and a list of new feature column names.</span>
+
+<span class="sd">        Raises:</span>
+<span class="sd">            ValueError: If a specified column is not found.</span>
+<span class="sd">        &quot;&quot;&quot;</span>
+        <span class="n">new_fp_columns</span><span class="o">=</span><span class="p">[]</span>
+
+        <span class="c1"># Process each column specified in the config</span>
+        <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">columns_to_process</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">col</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">df</span><span class="o">.</span><span class="n">columns</span><span class="p">:</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Column </span><span class="si">{</span><span class="n">col</span><span class="si">}</span><span class="s2"> not found in the input data.&quot;</span><span class="p">)</span>
+
+            <span class="n">fp_col_name</span> <span class="o">=</span> <span class="s1">&#39;FP_&#39;</span> <span class="o">+</span> <span class="n">col</span>
+            <span class="n">df</span><span class="p">[</span><span class="n">fp_col_name</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="n">ast</span><span class="o">.</span><span class="n">literal_eval</span><span class="p">)</span>
+            <span class="n">new_fp_columns</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">fp_col_name</span><span class="p">)</span>
+
+        <span class="k">return</span> <span class="n">df</span><span class="p">,</span> <span class="n">new_fp_columns</span>
 </code></pre></div></td></tr></table></div>
               </details>
 
@@ -1021,7 +1939,7 @@
 
 
 <h2 id="payn.Featurisation.featurisation.Featurisation.__init__" class="doc doc-heading">
-            <code class="highlight language-python"><span class="fm">__init__</span><span class="p">(</span><span class="n">input_file_path</span><span class="p">,</span> <span class="n">columns</span><span class="p">,</span> <span class="n">method</span><span class="o">=</span><span class="s1">&#39;ECFP&#39;</span><span class="p">,</span> <span class="n">bit_length</span><span class="o">=</span><span class="mi">1024</span><span class="p">,</span> <span class="n">radius</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">condensed_bits</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">n_jobs</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span></code>
+            <code class="highlight language-python"><span class="fm">__init__</span><span class="p">(</span><span class="n">input_file_path</span><span class="p">,</span> <span class="n">sheet_name</span><span class="p">,</span> <span class="n">columns</span><span class="p">,</span> <span class="n">combined_feature_column_name</span><span class="p">,</span> <span class="n">method</span><span class="o">=</span><span class="s1">&#39;ECFP&#39;</span><span class="p">,</span> <span class="n">bit_length</span><span class="o">=</span><span class="mi">2048</span><span class="p">,</span> <span class="n">radius</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">condensed_bits</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">meta_columns</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">regression_column_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">classification_threshold</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">yield_limit</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">absence_flag</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">bin_column_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">application_mode</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">existing_feature_columns</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span></code>
 
 </h2>
 
@@ -1031,73 +1949,423 @@
         <p>Initialize the Featurisation class.
 Args:
     input_file_path (str): Path to the input file.
-    columns (list): Columns with SMILES to be processed to fingerprints.
+    sheet_name (str): Name of the sheet in the input file.
+    columns (list): Columns with SMILES to be processed into fingerprints.
+    combined_feature_column_name (str): Name for the final concatenated feature column.
     method (str): Fingerprinting method ('ECFP' or 'MFF').
-    bit_length (int, optional): Length of ECFP fingerprint or parts of MFF fingerprint.
+    bit_length (int, optional): Length of ECFP fingerprint.
     radius (int, optional): Radius of ECFP fingerprint.
-    condensed_bits (bool, optional): Deletion of invariable bits.
-    n_jobs (int, optional): Number of parallel jobs.
-    **kwargs: Additional keyword arguments for the data importer (e.g. sheet_name, header, etc. for Excel files).
+    condensed_bits (bool, optional): Remove invariable bits across the dataset.
+    meta_columns (dict, optional): Dictionary of meta column names. Defaults to standard keys if None.
+    regression_column_name (str, optional): Column name for regression target.
+    classification_threshold (float, optional): Threshold for binary classification.
+    yield_limit (float, optional): Yield limit for classification.
+    absence_flag (str, optional): Values indicationg missing / invalid data.
+    bin_column_name (str, optional): Column name for binary classification.
+    application_mode (str, optional): Application mode (e.g. 'training' or 'inference').
+    existing_feature_columns (str, optional): Use of existing (DFT) features instead of generating new within this featurisation.
+    **kwargs: Additional parameters for DataLoader.
 Raises:
     ValueError: If the method is not 'ECFP' or 'MFF'.</p>
 
             <details class="quote">
               <summary>Source code in <code>payn\Featurisation\featurisation.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">19</span>
-<span class="normal">20</span>
-<span class="normal">21</span>
-<span class="normal">22</span>
-<span class="normal">23</span>
-<span class="normal">24</span>
-<span class="normal">25</span>
-<span class="normal">26</span>
-<span class="normal">27</span>
-<span class="normal">28</span>
-<span class="normal">29</span>
-<span class="normal">30</span>
-<span class="normal">31</span>
-<span class="normal">32</span>
-<span class="normal">33</span>
-<span class="normal">34</span>
-<span class="normal">35</span>
-<span class="normal">36</span>
-<span class="normal">37</span>
-<span class="normal">38</span>
-<span class="normal">39</span>
-<span class="normal">40</span>
-<span class="normal">41</span>
-<span class="normal">42</span>
-<span class="normal">43</span>
-<span class="normal">44</span>
-<span class="normal">45</span>
-<span class="normal">46</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_file_path</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">columns</span><span class="p">:</span> <span class="nb">list</span><span class="p">,</span> <span class="n">method</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;ECFP&#39;</span><span class="p">,</span> <span class="n">bit_length</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1024</span><span class="p">,</span> <span class="n">radius</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">2</span><span class="p">,</span> <span class="n">condensed_bits</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span> <span class="n">n_jobs</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">10</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 32</span>
+<span class="normal"> 33</span>
+<span class="normal"> 34</span>
+<span class="normal"> 35</span>
+<span class="normal"> 36</span>
+<span class="normal"> 37</span>
+<span class="normal"> 38</span>
+<span class="normal"> 39</span>
+<span class="normal"> 40</span>
+<span class="normal"> 41</span>
+<span class="normal"> 42</span>
+<span class="normal"> 43</span>
+<span class="normal"> 44</span>
+<span class="normal"> 45</span>
+<span class="normal"> 46</span>
+<span class="normal"> 47</span>
+<span class="normal"> 48</span>
+<span class="normal"> 49</span>
+<span class="normal"> 50</span>
+<span class="normal"> 51</span>
+<span class="normal"> 52</span>
+<span class="normal"> 53</span>
+<span class="normal"> 54</span>
+<span class="normal"> 55</span>
+<span class="normal"> 56</span>
+<span class="normal"> 57</span>
+<span class="normal"> 58</span>
+<span class="normal"> 59</span>
+<span class="normal"> 60</span>
+<span class="normal"> 61</span>
+<span class="normal"> 62</span>
+<span class="normal"> 63</span>
+<span class="normal"> 64</span>
+<span class="normal"> 65</span>
+<span class="normal"> 66</span>
+<span class="normal"> 67</span>
+<span class="normal"> 68</span>
+<span class="normal"> 69</span>
+<span class="normal"> 70</span>
+<span class="normal"> 71</span>
+<span class="normal"> 72</span>
+<span class="normal"> 73</span>
+<span class="normal"> 74</span>
+<span class="normal"> 75</span>
+<span class="normal"> 76</span>
+<span class="normal"> 77</span>
+<span class="normal"> 78</span>
+<span class="normal"> 79</span>
+<span class="normal"> 80</span>
+<span class="normal"> 81</span>
+<span class="normal"> 82</span>
+<span class="normal"> 83</span>
+<span class="normal"> 84</span>
+<span class="normal"> 85</span>
+<span class="normal"> 86</span>
+<span class="normal"> 87</span>
+<span class="normal"> 88</span>
+<span class="normal"> 89</span>
+<span class="normal"> 90</span>
+<span class="normal"> 91</span>
+<span class="normal"> 92</span>
+<span class="normal"> 93</span>
+<span class="normal"> 94</span>
+<span class="normal"> 95</span>
+<span class="normal"> 96</span>
+<span class="normal"> 97</span>
+<span class="normal"> 98</span>
+<span class="normal"> 99</span>
+<span class="normal">100</span>
+<span class="normal">101</span>
+<span class="normal">102</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_file_path</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+             <span class="n">sheet_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+             <span class="n">columns</span><span class="p">:</span> <span class="nb">list</span><span class="p">,</span>
+             <span class="n">combined_feature_column_name</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
+             <span class="n">method</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;ECFP&#39;</span><span class="p">,</span>
+             <span class="n">bit_length</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">2048</span><span class="p">,</span>
+             <span class="n">radius</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">2</span><span class="p">,</span>
+             <span class="n">condensed_bits</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
+             <span class="n">meta_columns</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+             <span class="n">regression_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+             <span class="n">classification_threshold</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+             <span class="n">yield_limit</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+             <span class="n">absence_flag</span><span class="p">:</span> <span class="nb">list</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+             <span class="n">bin_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+             <span class="n">application_mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+             <span class="n">existing_feature_columns</span><span class="p">:</span> <span class="nb">list</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+             <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
 <span class="sd">    Initialize the Featurisation class.</span>
 <span class="sd">    Args:</span>
 <span class="sd">        input_file_path (str): Path to the input file.</span>
-<span class="sd">        columns (list): Columns with SMILES to be processed to fingerprints.</span>
+<span class="sd">        sheet_name (str): Name of the sheet in the input file.</span>
+<span class="sd">        columns (list): Columns with SMILES to be processed into fingerprints.</span>
+<span class="sd">        combined_feature_column_name (str): Name for the final concatenated feature column.</span>
 <span class="sd">        method (str): Fingerprinting method (&#39;ECFP&#39; or &#39;MFF&#39;).</span>
-<span class="sd">        bit_length (int, optional): Length of ECFP fingerprint or parts of MFF fingerprint.</span>
+<span class="sd">        bit_length (int, optional): Length of ECFP fingerprint.</span>
 <span class="sd">        radius (int, optional): Radius of ECFP fingerprint.</span>
-<span class="sd">        condensed_bits (bool, optional): Deletion of invariable bits.</span>
-<span class="sd">        n_jobs (int, optional): Number of parallel jobs.</span>
-<span class="sd">        **kwargs: Additional keyword arguments for the data importer (e.g. sheet_name, header, etc. for Excel files).</span>
+<span class="sd">        condensed_bits (bool, optional): Remove invariable bits across the dataset.</span>
+<span class="sd">        meta_columns (dict, optional): Dictionary of meta column names. Defaults to standard keys if None.</span>
+<span class="sd">        regression_column_name (str, optional): Column name for regression target.</span>
+<span class="sd">        classification_threshold (float, optional): Threshold for binary classification.</span>
+<span class="sd">        yield_limit (float, optional): Yield limit for classification.</span>
+<span class="sd">        absence_flag (str, optional): Values indicationg missing / invalid data.</span>
+<span class="sd">        bin_column_name (str, optional): Column name for binary classification.</span>
+<span class="sd">        application_mode (str, optional): Application mode (e.g. &#39;training&#39; or &#39;inference&#39;).</span>
+<span class="sd">        existing_feature_columns (str, optional): Use of existing (DFT) features instead of generating new within this featurisation.</span>
+<span class="sd">        **kwargs: Additional parameters for DataLoader.</span>
 <span class="sd">    Raises:</span>
 <span class="sd">        ValueError: If the method is not &#39;ECFP&#39; or &#39;MFF&#39;.</span>
 
-
 <span class="sd">    &quot;&quot;&quot;</span>
+
     <span class="bp">self</span><span class="o">.</span><span class="n">input_file_path</span> <span class="o">=</span> <span class="n">input_file_path</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">sheet_name</span> <span class="o">=</span> <span class="n">sheet_name</span>
     <span class="bp">self</span><span class="o">.</span><span class="n">columns</span> <span class="o">=</span> <span class="n">columns</span>
     <span class="bp">self</span><span class="o">.</span><span class="n">method</span> <span class="o">=</span> <span class="n">method</span>
     <span class="bp">self</span><span class="o">.</span><span class="n">bit_length</span> <span class="o">=</span> <span class="n">bit_length</span>
     <span class="bp">self</span><span class="o">.</span><span class="n">radius</span> <span class="o">=</span> <span class="n">radius</span>
     <span class="bp">self</span><span class="o">.</span><span class="n">condensed_bits</span> <span class="o">=</span> <span class="n">condensed_bits</span>
-    <span class="bp">self</span><span class="o">.</span><span class="n">n_jobs</span> <span class="o">=</span> <span class="n">n_jobs</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">combined_features_column_name</span> <span class="o">=</span> <span class="n">combined_feature_column_name</span>
+    <span class="k">if</span> <span class="n">meta_columns</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">meta_columns</span> <span class="o">=</span> <span class="p">{</span>
+            <span class="s2">&quot;meta_true_label_bin&quot;</span><span class="p">:</span> <span class="s2">&quot;true_bin&quot;</span><span class="p">,</span>
+            <span class="s2">&quot;meta_mod_label_bin&quot;</span><span class="p">:</span> <span class="s2">&quot;mod_bin&quot;</span><span class="p">,</span>
+            <span class="s2">&quot;meta_data_point_role&quot;</span><span class="p">:</span> <span class="s2">&quot;augm_role&quot;</span><span class="p">,</span>
+            <span class="s2">&quot;meta_data_point_reg_role&quot;</span><span class="p">:</span> <span class="s2">&quot;reg_role&quot;</span><span class="p">,</span>
+        <span class="p">}</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">meta_columns</span> <span class="o">=</span> <span class="n">meta_columns</span>
+
+    <span class="c1"># Optional parameters for classification; if not provided, they can be set later.</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">regression_column_name</span> <span class="o">=</span> <span class="n">regression_column_name</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">classification_threshold</span> <span class="o">=</span> <span class="n">classification_threshold</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">yield_limit</span> <span class="o">=</span> <span class="n">yield_limit</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">absence_flag</span> <span class="o">=</span> <span class="n">absence_flag</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">bin_column_name</span> <span class="o">=</span> <span class="n">bin_column_name</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">application_mode</span> <span class="o">=</span> <span class="n">application_mode</span>
+    <span class="c1"># Load raw data immediately</span>
     <span class="n">data_loader</span> <span class="o">=</span> <span class="n">DataLoader</span><span class="p">(</span><span class="n">input_file_path</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
     <span class="bp">self</span><span class="o">.</span><span class="n">raw_data</span> <span class="o">=</span> <span class="n">data_loader</span><span class="o">.</span><span class="n">load_data</span><span class="p">()</span>
-    <span class="bp">self</span><span class="o">.</span><span class="n">featurised_df</span> <span class="o">=</span> <span class="kc">None</span>
-    <span class="bp">self</span><span class="o">.</span><span class="n">featurise</span><span class="p">()</span>
+    <span class="bp">self</span><span class="o">.</span><span class="n">existing_feature_columns</span> <span class="o">=</span> <span class="n">existing_feature_columns</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="payn.Featurisation.featurisation.Featurisation.classify_binary" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">classify_binary</span><span class="p">(</span><span class="n">regression_column_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">classification_threshold</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">bin_column_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">labels</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span> <span class="n">schema</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Convert regression target values into binary classification labels.</p>
+<p>Assumes regression values are mapped to a binary outcome based on a threshold.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>regression_column_name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Column containing target values.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>classification_threshold</code>
+            </td>
+            <td>
+                  <code><span title="float">float</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Fraction threshold (e.g. 0.2 for 20% yield).</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>bin_column_name</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Column name to store binary labels.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>labels</code>
+            </td>
+            <td>
+                  <code><span title="list">list</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Two labels corresponding to the bins [negative, positive].</p>
+              </div>
+            </td>
+            <td>
+                  <code>[0, 1]</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>schema</code>
+            </td>
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="payn.DataSchema.dataschema.DataSchema" href="../payn.data_schema/#payn.DataSchema.DataSchema">DataSchema</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Data schema for validating operations on dataframes.</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>mode</code>
+            </td>
+            <td>
+                  <code><span title="str">str</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Application mode ('training' or 'inference').</p>
+              </div>
+            </td>
+            <td>
+                  <code>None</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="pandas.DataFrame">DataFrame</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>A new DataFrame with an added binary classification column.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+            <details class="quote">
+              <summary>Source code in <code>payn\Featurisation\featurisation.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">317</span>
+<span class="normal">318</span>
+<span class="normal">319</span>
+<span class="normal">320</span>
+<span class="normal">321</span>
+<span class="normal">322</span>
+<span class="normal">323</span>
+<span class="normal">324</span>
+<span class="normal">325</span>
+<span class="normal">326</span>
+<span class="normal">327</span>
+<span class="normal">328</span>
+<span class="normal">329</span>
+<span class="normal">330</span>
+<span class="normal">331</span>
+<span class="normal">332</span>
+<span class="normal">333</span>
+<span class="normal">334</span>
+<span class="normal">335</span>
+<span class="normal">336</span>
+<span class="normal">337</span>
+<span class="normal">338</span>
+<span class="normal">339</span>
+<span class="normal">340</span>
+<span class="normal">341</span>
+<span class="normal">342</span>
+<span class="normal">343</span>
+<span class="normal">344</span>
+<span class="normal">345</span>
+<span class="normal">346</span>
+<span class="normal">347</span>
+<span class="normal">348</span>
+<span class="normal">349</span>
+<span class="normal">350</span>
+<span class="normal">351</span>
+<span class="normal">352</span>
+<span class="normal">353</span>
+<span class="normal">354</span>
+<span class="normal">355</span>
+<span class="normal">356</span>
+<span class="normal">357</span>
+<span class="normal">358</span>
+<span class="normal">359</span>
+<span class="normal">360</span>
+<span class="normal">361</span>
+<span class="normal">362</span>
+<span class="normal">363</span>
+<span class="normal">364</span>
+<span class="normal">365</span>
+<span class="normal">366</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">classify_binary</span><span class="p">(</span>
+    <span class="bp">self</span><span class="p">,</span>
+    <span class="n">regression_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">classification_threshold</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">bin_column_name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">labels</span><span class="p">:</span> <span class="nb">list</span> <span class="o">=</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+    <span class="n">schema</span><span class="p">:</span> <span class="n">DataSchema</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+    <span class="n">mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Convert regression target values into binary classification labels.</span>
+
+<span class="sd">    Assumes regression values are mapped to a binary outcome based on a threshold.</span>
+
+<span class="sd">    Args:</span>
+<span class="sd">        regression_column_name: Column containing target values.</span>
+<span class="sd">        classification_threshold: Fraction threshold (e.g. 0.2 for 20% yield).</span>
+<span class="sd">        bin_column_name: Column name to store binary labels.</span>
+<span class="sd">        labels: Two labels corresponding to the bins [negative, positive].</span>
+<span class="sd">        schema: Data schema for validating operations on dataframes.</span>
+<span class="sd">        mode: Application mode (&#39;training&#39; or &#39;inference&#39;).</span>
+
+<span class="sd">    Returns:</span>
+<span class="sd">        A new DataFrame with an added binary classification column.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">regression_column_name</span> <span class="o">=</span> <span class="n">regression_column_name</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">regression_column_name</span>
+    <span class="n">classification_threshold</span> <span class="o">=</span> <span class="n">classification_threshold</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">classification_threshold</span>
+    <span class="n">bin_column_name</span> <span class="o">=</span> <span class="n">bin_column_name</span> <span class="ow">or</span> <span class="bp">self</span><span class="o">.</span><span class="n">bin_column_name</span>
+
+    <span class="k">if</span> <span class="n">regression_column_name</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">classification_threshold</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Regression column or threshold not specified for binary classification.&quot;</span><span class="p">)</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">transform</span><span class="p">()</span>  <span class="c1"># Get the immutable featurised dataframe</span>
+
+    <span class="n">threshold_value</span> <span class="o">=</span> <span class="n">classification_threshold</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">yield_limit</span>  <span class="c1"># Convert fraction to percentage scale</span>
+
+    <span class="c1"># Create binary bins and assign labels</span>
+    <span class="n">max_yield</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="n">regression_column_name</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="o">**</span><span class="p">{</span>
+        <span class="n">bin_column_name</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">cut</span><span class="p">(</span>
+            <span class="n">df</span><span class="p">[</span><span class="n">regression_column_name</span><span class="p">],</span>
+            <span class="n">bins</span><span class="o">=</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="n">threshold_value</span><span class="p">,</span> <span class="n">max_yield</span><span class="p">],</span>
+            <span class="n">labels</span><span class="o">=</span><span class="n">labels</span><span class="p">,</span>
+            <span class="n">right</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+            <span class="n">include_lowest</span><span class="o">=</span><span class="kc">True</span>
+        <span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+    <span class="p">})</span>
+    <span class="k">if</span> <span class="n">schema</span><span class="p">:</span>
+        <span class="n">validate_dataframe</span><span class="p">(</span><span class="n">df</span><span class="o">=</span><span class="n">df</span><span class="p">,</span> <span class="n">schema</span><span class="o">=</span><span class="n">schema</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="n">mode</span><span class="p">)</span>
+
+    <span class="k">return</span> <span class="n">df</span>
 </code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -1115,15 +2383,290 @@ Raises:
 
     <div class="doc doc-contents ">
 
-        <p>Condense the fingerprint data by removing invariable bits (bits that are always 0 or 1).
+        <p>Condense the fingerprint data by removing invariable bits.</p>
+<p>Removes bits (columns in the feature vector) that are constant (all 0 or all 1)
+across the entire provided Series.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>fingerprint_series</code>
+            </td>
+            <td>
+                  <code><span title="pandas.Series">Series</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Series where each entry is a list representing a fingerprint.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="pandas.Series">Series</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>A new Series with invariable bits removed.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<details class="warning" open>
+  <summary>Warning</summary>
+  <p>If this method is applied to separate data splits (e.g., train vs test)
+independently, it may result in feature vectors of different lengths.
+Ensure this is called on the global dataset before splitting.</p>
+</details>
+            <details class="quote">
+              <summary>Source code in <code>payn\Featurisation\featurisation.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">270</span>
+<span class="normal">271</span>
+<span class="normal">272</span>
+<span class="normal">273</span>
+<span class="normal">274</span>
+<span class="normal">275</span>
+<span class="normal">276</span>
+<span class="normal">277</span>
+<span class="normal">278</span>
+<span class="normal">279</span>
+<span class="normal">280</span>
+<span class="normal">281</span>
+<span class="normal">282</span>
+<span class="normal">283</span>
+<span class="normal">284</span>
+<span class="normal">285</span>
+<span class="normal">286</span>
+<span class="normal">287</span>
+<span class="normal">288</span>
+<span class="normal">289</span>
+<span class="normal">290</span>
+<span class="normal">291</span>
+<span class="normal">292</span>
+<span class="normal">293</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">condense_bits</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fingerprint_series</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Condense the fingerprint data by removing invariable bits.</span>
+
+<span class="sd">    Removes bits (columns in the feature vector) that are constant (all 0 or all 1)</span>
+<span class="sd">    across the entire provided Series.</span>
+
+<span class="sd">    Args:</span>
+<span class="sd">        fingerprint_series: Series where each entry is a list representing a fingerprint.</span>
+
+<span class="sd">    Returns:</span>
+<span class="sd">        A new Series with invariable bits removed.</span>
+
+<span class="sd">    Warning:</span>
+<span class="sd">        If this method is applied to separate data splits (e.g., train vs test)</span>
+<span class="sd">        independently, it may result in feature vectors of different lengths.</span>
+<span class="sd">        Ensure this is called on the global dataset before splitting.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="c1"># Expand fingerprint lists into separate columns</span>
+    <span class="n">expanded_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">fingerprint_series</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+    <span class="c1"># Remove columns that are invariant (all 0s or all 1s)</span>
+    <span class="n">variable_bits_df</span> <span class="o">=</span> <span class="n">expanded_df</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="p">(</span><span class="n">expanded_df</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">expanded_df</span> <span class="o">!=</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)]</span>
+    <span class="c1"># Convert rows back to lists</span>
+    <span class="k">return</span> <span class="n">variable_bits_df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="nb">list</span><span class="p">(</span><span class="n">row</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="payn.Featurisation.featurisation.Featurisation.convert_to_morgan_fingerprints" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">convert_to_morgan_fingerprints</span><span class="p">(</span><span class="n">smile</span><span class="p">,</span> <span class="n">radius</span><span class="p">,</span> <span class="n">bit_length</span><span class="p">)</span></code>
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Convert a SMILES string to Morgan fingerprints.
 Args:
-    fingerprint_series (pd.Series): Series where each entry is a list representing a fingerprint.
+    smile (str): SMILES string.
+    radius (int): Fingerprint radius.
+    bit_length (int): Fingerprint size.
 Returns:
-    pd.Series: A new Series with invariable bits removed from each list/vector.</p>
+    list: List representation of the fingerprint.
+Raises:
+    ValueError: If the molecule is invalid.</p>
 
             <details class="quote">
               <summary>Source code in <code>payn\Featurisation\featurisation.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">108</span>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">295</span>
+<span class="normal">296</span>
+<span class="normal">297</span>
+<span class="normal">298</span>
+<span class="normal">299</span>
+<span class="normal">300</span>
+<span class="normal">301</span>
+<span class="normal">302</span>
+<span class="normal">303</span>
+<span class="normal">304</span>
+<span class="normal">305</span>
+<span class="normal">306</span>
+<span class="normal">307</span>
+<span class="normal">308</span>
+<span class="normal">309</span>
+<span class="normal">310</span>
+<span class="normal">311</span>
+<span class="normal">312</span>
+<span class="normal">313</span>
+<span class="normal">314</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">convert_to_morgan_fingerprints</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">smile</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">radius</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">bit_length</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="nb">int</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">    Convert a SMILES string to Morgan fingerprints.</span>
+<span class="sd">    Args:</span>
+<span class="sd">        smile (str): SMILES string.</span>
+<span class="sd">        radius (int): Fingerprint radius.</span>
+<span class="sd">        bit_length (int): Fingerprint size.</span>
+<span class="sd">    Returns:</span>
+<span class="sd">        list: List representation of the fingerprint.</span>
+<span class="sd">    Raises:</span>
+<span class="sd">        ValueError: If the molecule is invalid.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">absence_flag</span> <span class="ow">and</span> <span class="n">smile</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">absence_flag</span><span class="p">:</span>
+        <span class="k">return</span> <span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="bp">self</span><span class="o">.</span><span class="n">bit_length</span>
+
+    <span class="n">mol</span> <span class="o">=</span> <span class="n">Chem</span><span class="o">.</span><span class="n">MolFromSmiles</span><span class="p">(</span><span class="n">smile</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">mol</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Invalid molecule object.&quot;</span><span class="p">)</span>
+    <span class="n">mfpgen</span> <span class="o">=</span> <span class="n">rdFingerprintGenerator</span><span class="o">.</span><span class="n">GetMorganGenerator</span><span class="p">(</span><span class="n">radius</span><span class="o">=</span><span class="n">radius</span><span class="p">,</span> <span class="n">fpSize</span><span class="o">=</span><span class="n">bit_length</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">list</span><span class="p">(</span><span class="n">mfpgen</span><span class="o">.</span><span class="n">GetFingerprint</span><span class="p">(</span><span class="n">mol</span><span class="p">))</span>
+</code></pre></div></td></tr></table></div>
+            </details>
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="payn.Featurisation.featurisation.Featurisation.from_config" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">from_config</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span></code>
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-classmethod"><code>classmethod</code></small>
+  </span>
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Alternative constructor that extracts parameters from a config object.</p>
+<p>This factory method promotes the "Config as Code" pattern, ensuring
+consistent initialization from the central configuration dictionary.</p>
+
+
+<p><span class="doc-section-title">Parameters:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Description</th>
+          <th>Default</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                <code>config</code>
+            </td>
+            <td>
+                  <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>The global configuration dictionary.</p>
+              </div>
+            </td>
+            <td>
+                <em>required</em>
+            </td>
+          </tr>
+          <tr class="doc-section-item">
+            <td>
+                <code>**kwargs</code>
+            </td>
+            <td>
+                  <code><span title="typing.Any">Any</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>Additional overrides.</p>
+              </div>
+            </td>
+            <td>
+                  <code>{}</code>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+    <p><span class="doc-section-title">Returns:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><a class="autorefs autorefs-internal" title="payn.Featurisation.featurisation.Featurisation" href="#payn.Featurisation.featurisation.Featurisation">Featurisation</a></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>An instance of Featurisation initialized from the config.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+            <details class="quote">
+              <summary>Source code in <code>payn\Featurisation\featurisation.py</code></summary>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">104</span>
+<span class="normal">105</span>
+<span class="normal">106</span>
+<span class="normal">107</span>
+<span class="normal">108</span>
 <span class="normal">109</span>
 <span class="normal">110</span>
 <span class="normal">111</span>
@@ -1144,86 +2687,48 @@ Returns:
 <span class="normal">126</span>
 <span class="normal">127</span>
 <span class="normal">128</span>
-<span class="normal">129</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span> <span class="nf">condense_bits</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">fingerprint_series</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Condense the fingerprint data by removing invariable bits (bits that are always 0 or 1).</span>
-<span class="sd">    Args:</span>
-<span class="sd">        fingerprint_series (pd.Series): Series where each entry is a list representing a fingerprint.</span>
-<span class="sd">    Returns:</span>
-<span class="sd">        pd.Series: A new Series with invariable bits removed from each list/vector.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
-
-    <span class="c1"># Expand fingerprint lists into indicvidual columns</span>
-    <span class="n">expanded_df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">fingerprint_series</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
-
-    <span class="c1"># Remove columns that are invariant (all are 0s or 1s)</span>
-    <span class="n">variable_bits_df</span> <span class="o">=</span> <span class="n">expanded_df</span><span class="o">.</span><span class="n">loc</span><span class="p">[:,</span> <span class="p">(</span><span class="n">expanded_df</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">expanded_df</span> <span class="o">!=</span> <span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">any</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)]</span>
-
-    <span class="c1"># variable_bits_df = expanded_df.loc[:, (expanded_df != 0).any(axis=0)]  # Remove all-zero columns</span>
-    <span class="c1"># variable_bits_df = variable_bits_df.loc[:, (variable_bits_df != 1).any(axis=0)]  # Remove all-one columns</span>
-
-    <span class="c1"># Reconvert rows to lists or vectors</span>
-    <span class="n">condensed_df</span> <span class="o">=</span> <span class="n">variable_bits_df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="nb">list</span><span class="p">(</span><span class="n">row</span><span class="p">),</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-
-    <span class="k">return</span> <span class="n">condensed_df</span>
-</code></pre></div></td></tr></table></div>
-            </details>
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="payn.Featurisation.featurisation.Featurisation.convert_to_morgan_fingerprints" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">convert_to_morgan_fingerprints</span><span class="p">(</span><span class="n">mol</span><span class="p">,</span> <span class="n">radius</span><span class="p">,</span> <span class="n">bit_length</span><span class="p">)</span></code>
-
-</h2>
-
-
-    <div class="doc doc-contents ">
-
-        <p>Convert a molecule to Morgan fingerprints.
-Args:
-    mol (Chem.Mol): RDKit molecule object.
-    radius (int): Radius of the fingerprint.
-    bit_length (int): Length of the fingerprint.
-Returns:
-    list: List of Morgan fingerprints.</p>
-
-            <details class="quote">
-              <summary>Source code in <code>payn\Featurisation\featurisation.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">131</span>
+<span class="normal">129</span>
+<span class="normal">130</span>
+<span class="normal">131</span>
 <span class="normal">132</span>
 <span class="normal">133</span>
 <span class="normal">134</span>
 <span class="normal">135</span>
 <span class="normal">136</span>
-<span class="normal">137</span>
-<span class="normal">138</span>
-<span class="normal">139</span>
-<span class="normal">140</span>
-<span class="normal">141</span>
-<span class="normal">142</span>
-<span class="normal">143</span>
-<span class="normal">144</span>
-<span class="normal">145</span>
-<span class="normal">146</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span> <span class="nf">convert_to_morgan_fingerprints</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">mol</span><span class="p">:</span> <span class="n">Chem</span><span class="o">.</span><span class="n">Mol</span><span class="p">,</span> <span class="n">radius</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">bit_length</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">:</span>
+<span class="normal">137</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="nd">@classmethod</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">from_config</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">config</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Any</span><span class="p">],</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n">Any</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">&quot;Featurisation&quot;</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Convert a molecule to Morgan fingerprints.</span>
-<span class="sd">    Args:</span>
-<span class="sd">        mol (Chem.Mol): RDKit molecule object.</span>
-<span class="sd">        radius (int): Radius of the fingerprint.</span>
-<span class="sd">        bit_length (int): Length of the fingerprint.</span>
-<span class="sd">    Returns:</span>
-<span class="sd">        list: List of Morgan fingerprints.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
-    <span class="k">if</span> <span class="n">mol</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
-        <span class="n">mfpgen</span> <span class="o">=</span> <span class="n">rdFingerprintGenerator</span><span class="o">.</span><span class="n">GetMorganGenerator</span><span class="p">(</span><span class="n">radius</span><span class="o">=</span><span class="n">radius</span><span class="p">,</span> <span class="n">fpSize</span><span class="o">=</span><span class="n">bit_length</span><span class="p">)</span>
+<span class="sd">    Alternative constructor that extracts parameters from a config object.</span>
 
-    <span class="k">else</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Invalid molecule object.&quot;</span><span class="p">)</span>
-    <span class="k">return</span> <span class="nb">list</span><span class="p">(</span><span class="n">mfpgen</span><span class="o">.</span><span class="n">GetFingerprint</span><span class="p">(</span><span class="n">mol</span><span class="p">))</span>
+<span class="sd">    This factory method promotes the &quot;Config as Code&quot; pattern, ensuring</span>
+<span class="sd">    consistent initialization from the central configuration dictionary.</span>
+
+<span class="sd">    Args:</span>
+<span class="sd">        config: The global configuration dictionary.</span>
+<span class="sd">        **kwargs: Additional overrides.</span>
+
+<span class="sd">    Returns:</span>
+<span class="sd">        An instance of Featurisation initialized from the config.</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span>
+        <span class="n">input_file_path</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">][</span><span class="s2">&quot;file_path&quot;</span><span class="p">],</span>
+        <span class="n">sheet_name</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">][</span><span class="s2">&quot;sheet_name&quot;</span><span class="p">],</span>
+        <span class="n">columns</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">][</span><span class="s2">&quot;input_columns&quot;</span><span class="p">],</span>
+        <span class="n">method</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">][</span><span class="s2">&quot;method&quot;</span><span class="p">],</span>
+        <span class="n">bit_length</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">][</span><span class="s2">&quot;ECFP_bit_length&quot;</span><span class="p">],</span>
+        <span class="n">radius</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">][</span><span class="s2">&quot;ECFP_radius&quot;</span><span class="p">],</span>
+        <span class="n">condensed_bits</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">][</span><span class="s2">&quot;condense_bits&quot;</span><span class="p">],</span>
+        <span class="n">combined_feature_column_name</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">][</span><span class="s2">&quot;combined_features_column_name&quot;</span><span class="p">],</span>
+        <span class="n">meta_columns</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;meta_columns&quot;</span><span class="p">],</span>
+        <span class="n">regression_column_name</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;target_column&quot;</span><span class="p">),</span>
+        <span class="n">classification_threshold</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;yield_classification_threshold&quot;</span><span class="p">),</span>
+        <span class="n">yield_limit</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">][</span><span class="s2">&quot;yield_limit&quot;</span><span class="p">],</span>
+        <span class="n">absence_flag</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;dataset&quot;</span><span class="p">][</span><span class="s2">&quot;absence_flag&quot;</span><span class="p">],</span>
+        <span class="n">bin_column_name</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;meta_columns&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;meta_true_label_bin&quot;</span><span class="p">),</span>
+        <span class="n">application_mode</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;general&quot;</span><span class="p">][</span><span class="s2">&quot;usage_mode&quot;</span><span class="p">],</span>
+        <span class="n">existing_feature_columns</span><span class="o">=</span><span class="n">config</span><span class="p">[</span><span class="s2">&quot;featurisation&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;existing_feature_columns&quot;</span><span class="p">,</span> <span class="p">[]),</span>
+        <span class="o">**</span><span class="n">kwargs</span>
+    <span class="p">)</span>
 </code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -1233,15 +2738,22 @@ Returns:
 <div class="doc doc-object doc-function">
 
 
-<h2 id="payn.Featurisation.featurisation.Featurisation.featurise" class="doc doc-heading">
-            <code class="highlight language-python"><span class="n">featurise</span><span class="p">()</span></code>
+<h2 id="payn.Featurisation.featurisation.Featurisation.transform" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">transform</span><span class="p">()</span></code>
 
 </h2>
 
 
     <div class="doc doc-contents ">
 
-        <p>Determine the featurisation method and process the imported data.</p>
+        <p>Orchestrate the complete featurisation pipeline.</p>
+<ol>
+<li>Identifies columns needing feature generation vs. existing features.</li>
+<li>Applies the selected method (ECFP/MFF) to generate fingerprints.</li>
+<li>Parses existing feature columns (e.g. from string representations).</li>
+<li>Combines all feature vectors into a single column.</li>
+<li>Initializes metadata columns.</li>
+</ol>
 
 
     <p><span class="doc-section-title">Returns:</span></p>
@@ -1255,10 +2767,34 @@ Returns:
       <tbody>
           <tr class="doc-section-item">
             <td>
+                  <code><span title="pandas.DataFrame">DataFrame</span></code>
             </td>
             <td>
               <div class="doc-md-description">
-                <p>pd.DataFrame: Featurised data.</p>
+                <p>The fully featurised DataFrame.</p>
+              </div>
+            </td>
+          </tr>
+      </tbody>
+    </table>
+
+
+<p><span class="doc-section-title">Raises:</span></p>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="doc-section-item">
+            <td>
+                  <code><span title="ValueError">ValueError</span></code>
+            </td>
+            <td>
+              <div class="doc-md-description">
+                <p>If the configured default featurisation method is unknown.</p>
               </div>
             </td>
           </tr>
@@ -1267,31 +2803,105 @@ Returns:
 
             <details class="quote">
               <summary>Source code in <code>payn\Featurisation\featurisation.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">50</span>
-<span class="normal">51</span>
-<span class="normal">52</span>
-<span class="normal">53</span>
-<span class="normal">54</span>
-<span class="normal">55</span>
-<span class="normal">56</span>
-<span class="normal">57</span>
-<span class="normal">58</span>
-<span class="normal">59</span>
-<span class="normal">60</span>
-<span class="normal">61</span>
-<span class="normal">62</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span> <span class="nf">featurise</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">139</span>
+<span class="normal">140</span>
+<span class="normal">141</span>
+<span class="normal">142</span>
+<span class="normal">143</span>
+<span class="normal">144</span>
+<span class="normal">145</span>
+<span class="normal">146</span>
+<span class="normal">147</span>
+<span class="normal">148</span>
+<span class="normal">149</span>
+<span class="normal">150</span>
+<span class="normal">151</span>
+<span class="normal">152</span>
+<span class="normal">153</span>
+<span class="normal">154</span>
+<span class="normal">155</span>
+<span class="normal">156</span>
+<span class="normal">157</span>
+<span class="normal">158</span>
+<span class="normal">159</span>
+<span class="normal">160</span>
+<span class="normal">161</span>
+<span class="normal">162</span>
+<span class="normal">163</span>
+<span class="normal">164</span>
+<span class="normal">165</span>
+<span class="normal">166</span>
+<span class="normal">167</span>
+<span class="normal">168</span>
+<span class="normal">169</span>
+<span class="normal">170</span>
+<span class="normal">171</span>
+<span class="normal">172</span>
+<span class="normal">173</span>
+<span class="normal">174</span>
+<span class="normal">175</span>
+<span class="normal">176</span>
+<span class="normal">177</span>
+<span class="normal">178</span>
+<span class="normal">179</span>
+<span class="normal">180</span>
+<span class="normal">181</span>
+<span class="normal">182</span>
+<span class="normal">183</span>
+<span class="normal">184</span>
+<span class="normal">185</span>
+<span class="normal">186</span>
+<span class="normal">187</span>
+<span class="normal">188</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">transform</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Determine the featurisation method and process the imported data.</span>
+<span class="sd">    Orchestrate the complete featurisation pipeline.</span>
+
+<span class="sd">    1. Identifies columns needing feature generation vs. existing features.</span>
+<span class="sd">    2. Applies the selected method (ECFP/MFF) to generate fingerprints.</span>
+<span class="sd">    3. Parses existing feature columns (e.g. from string representations).</span>
+<span class="sd">    4. Combines all feature vectors into a single column.</span>
+<span class="sd">    5. Initializes metadata columns.</span>
 
 <span class="sd">    Returns:</span>
-<span class="sd">        pd.DataFrame: Featurised data.</span>
+<span class="sd">        The fully featurised DataFrame.</span>
+
+<span class="sd">    Raises:</span>
+<span class="sd">        ValueError: If the configured default featurisation method is unknown.</span>
 <span class="sd">    &quot;&quot;&quot;</span>
-    <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;ecfp&#39;</span><span class="p">:</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">featurised_df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_featurise_ECFP</span><span class="p">()</span>
-    <span class="k">elif</span> <span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;mff&#39;</span><span class="p">:</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">featurised_df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_featurise_MFF</span><span class="p">()</span>
-    <span class="k">else</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Invalid method: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="si">}</span><span class="s2">. Please choose &#39;ECFP&#39; or &#39;MFF&#39;.&quot;</span><span class="p">)</span>
+    <span class="c1"># Step 1: Initialization</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">raw_data</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="n">all_fp_columns</span><span class="p">:</span> <span class="n">List</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="c1"># Step 2: Determine which columns to process with which method.</span>
+    <span class="n">generated_cols</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">columns</span>
+    <span class="n">existing_cols</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">existing_feature_columns</span>
+
+    <span class="c1"># Step 3: Process Existing Features</span>
+    <span class="k">if</span> <span class="n">existing_cols</span><span class="p">:</span>
+        <span class="n">df</span><span class="p">,</span> <span class="n">existing_fp_cols</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_apply_existing_features</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">columns_to_process</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="n">existing_cols</span><span class="p">))</span>
+        <span class="n">all_fp_columns</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">existing_fp_cols</span><span class="p">)</span>
+
+    <span class="c1"># Step 4: Process Generated Features</span>
+    <span class="k">if</span> <span class="n">generated_cols</span><span class="p">:</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;ecfp&#39;</span><span class="p">:</span>
+            <span class="n">df</span><span class="p">,</span> <span class="n">generated_fp_cols</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_featurise_ECFP</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">columns_to_process</span><span class="o">=</span><span class="n">generated_cols</span><span class="p">)</span>
+            <span class="n">all_fp_columns</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">generated_fp_cols</span><span class="p">)</span>
+        <span class="k">elif</span> <span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;mff&#39;</span><span class="p">:</span>
+            <span class="n">df</span><span class="p">,</span> <span class="n">generated_fp_cols</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_featurise_MFF</span><span class="p">(</span><span class="n">df</span><span class="p">,</span> <span class="n">columns_to_process</span><span class="o">=</span><span class="n">generated_cols</span><span class="p">)</span>
+            <span class="n">all_fp_columns</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">generated_fp_cols</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Invalid method: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">method</span><span class="si">}</span><span class="s2">. Please choose &#39;ECFP&#39; or &#39;MFF&#39;.&quot;</span><span class="p">)</span>
+
+    <span class="c1"># Combination of all Fingerprints</span>
+    <span class="k">if</span> <span class="n">all_fp_columns</span><span class="p">:</span>
+        <span class="n">df</span><span class="p">[</span><span class="bp">self</span><span class="o">.</span><span class="n">combined_features_column_name</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
+            <span class="k">lambda</span> <span class="n">row</span><span class="p">:</span> <span class="nb">sum</span><span class="p">([</span><span class="n">row</span><span class="p">[</span><span class="n">fp_col</span><span class="p">]</span> <span class="k">for</span> <span class="n">fp_col</span> <span class="ow">in</span> <span class="n">all_fp_columns</span><span class="p">],</span> <span class="p">[]),</span>
+            <span class="n">axis</span><span class="o">=</span><span class="mi">1</span>
+        <span class="p">)</span>
+
+    <span class="c1"># Step 6: Final initializations</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_initialize_meta_columns</span><span class="p">(</span><span class="n">df</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">df</span>
 </code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -1351,10 +2961,12 @@ Returns:
     </div>
     
     
-    <script id="__config" type="application/json">{"base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.expand", "content.code.copy"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      <script src="../../assets/javascripts/bundle.13a4f30d.min.js"></script>
       
     
   </body>
