@@ -154,8 +154,9 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Citation
 Preprint is available free of charge:
+[https://doi.org/10.26434/chemrxiv-2025-hq4rx](https://doi.org/10.26434/chemrxiv-2025-hq4rx)
 
-```bash
+```
 @article{Boser2025,
   title = {Positivity is All You Need (PAYN): A PU Learning Framework for Yield Prediction in Organic Chemistry},
   author = {Boser, Florian and Spies, Jan Christoph and Glorius, Frank},
