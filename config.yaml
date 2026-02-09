@@ -41,7 +41,7 @@ splitting:
 spy_splitting:
   spy_rate: 0.2                                   # Percentage of positive training data to use as "Spies"
   spy_tolerance: 0.05                             # Tolerance for spies being detected as positives in the Spy Model predictions
-  ratio_positives_to_unlabeled: 0.5               # Target ratio of Positives / Unlabeled
+  ratio_positives_to_unlabeled: 1.0               # Target ratio of Positives / Unlabeled
 
 spy_model:
   eval_metric: "MCC"                              # Metric to optimise in Spy Model
