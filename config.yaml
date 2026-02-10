@@ -64,7 +64,7 @@ optimisation:
 
 catboost:
   max_depth: 12
-  max_iterations: 10000
+  max_iterations: 1000
   min_learning_rate: 0.00001
   max_bin: 254
 
