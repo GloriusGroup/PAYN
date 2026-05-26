@@ -153,6 +153,27 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 
 ## Citation
+Publication is available in Open Access at Journal of the American Chemical Society:
+[https://doi.org/10.1021/jacs.6c00127](https://doi.org/10.1021/jacs.6c00127)
+
+```
+@article{doi:10.1021/jacs.6c00127,
+author = {Boser, Florian and Spies, Jan C. and Glorius, Frank},
+title = {Yield Prediction of Organic Reactions in Biased Data Sets via Positive-Unlabeled Learning},
+journal = {Journal of the American Chemical Society},
+volume = {148},
+number = {14},
+pages = {15066-15075},
+year = {2026},
+doi = {10.1021/jacs.6c00127},
+    note ={PMID: 41921974},
+URL = {https://doi.org/10.1021/jacs.6c00127},
+eprint = {https://doi.org/10.1021/jacs.6c00127}
+}
+
+```
+
+
 Preprint is available free of charge:
 [https://doi.org/10.26434/chemrxiv-2025-hq4rx](https://doi.org/10.26434/chemrxiv-2025-hq4rx)
 
